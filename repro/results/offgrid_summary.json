@@ -1,0 +1,4682 @@
+{
+  "seed": 2026120307,
+  "audit_seed": 38271241,
+  "n_train": 16384,
+  "n_test": 32768,
+  "alpha": 0.01,
+  "qnm_version": "0.4.4",
+  "noise": "i.i.d. standard Gaussian after exact retained-covariance whitening",
+  "seed_sequence": "[2026120307, integer case, mask index (none,tau), family index (core,extended), stream]. 0/1 train noise/mixture labels; 2/3 test noise/mixture labels; 4 numerical checks.",
+  "source_geometry": "16 reference remnant masses after peak, sky 0, inclination 60 degrees, fixed 0.5 M cadence",
+  "mask_definition": "Shared A/E gap [3 tau_ref,4 tau_ref); held fixed as injected mass/spin changes. tau_ref=-1/Im(2 omega_220) at the source reference spin.",
+  "amplitude": "Each component shares a distance. The four/nine complex linear excitations and candidate are fitted at the reference point. At every truth the full-data linear norm equals its own central value with the NR strain normalized to full A/E SNR 200. The positive adds the native fitted quadratic excitation at frequency 2 omega_220 of the injected mass and spin.",
+  "threshold_definition": "central and mixture use ceil((n+1)*0.99); the mixture independently samples one uniform calibration stratum for each independent noise draw. The envelope is the maximum over calibration strata of order statistic 1+Binom.ppf(1-0.05/K,n,0.99). Bonferroni gives at least 95% training confidence that all K listed conditional FAPs are <=1%. This confidence statement covers those finite calibration means only.",
+  "validation": "Strata and banks use common Gaussian draws within each setting. All validation draws are independent of threshold training. Marginal 95% intervals are exact binomial; validation simultaneous one-sided bounds use tail 0.05/(calibration plus holdout strata) separately in each source, mask, family, bank and threshold. No pooling of common-noise counts.",
+  "paired_contrasts": "Differences are updated minus reference rates on paired Gaussian trials and mixture assignments. For nested cutoffs the exact 95% interval is for the probability in the threshold band. For different banks, the difference of simultaneous marginal 97.5% Clopper--Pearson bounds on gained/lost gives conservative 95% coverage.",
+  "bank_definition": "Both banks cover [0.96,1.04] x [-0.06,+0.06]. Steps are 0.02 and 0.03 (5x5) or 0.01 and 0.015 (9x9). Profile the two maxima independently.",
+  "coordinates_per_excitation": {
+    "calibration": 77,
+    "holdout": 32
+  },
+  "input_sha256": {
+    "data/extcce/ext_0001_high.npz": "2c4dba00f6dcc18e1f8f13ecb277dde400d21e0c5a9356c806040c1975ee1963",
+    "data/extcce/ext_0010_high.npz": "60b977bddd44b93a9da1ffbda50ccbc02a7b8379b5d13b54bd4bc472912ee2bd",
+    "data/extcce/offgrid_frequencies.npz": "9e80d5c2aed15bd76f75ec60651a24378323cd0dda12eade2b5e4ce7ddf0c95d",
+    "data/extcce/search_frequencies.npz": "b3746e0e2e3989807a34dc4eee1ba970144c5f50e313ed23f0185a35fed7a7ef",
+    "results/search.csv": "04143156e1c0c4840fb45db01231fb6c60b32add30acbc622601c05fae039277"
+  },
+  "settings": [
+    {
+      "case": "0001",
+      "mask": "none",
+      "family": "core",
+      "reference_spin": 0.686441922817,
+      "tau_mf": 6.150889555131153,
+      "tau_seconds": 90.88845251474406,
+      "removed_per_channel": 0,
+      "available_whitened_coordinates": 384,
+      "union_rank": 62,
+      "max_template_row_error": 2.8092837371584456e-12,
+      "max_basis_orthogonality_error": 2.623595785067323e-14,
+      "max_direct_statistic_error": 2.7338131758369855e-10,
+      "cross_term_ranks": [
+        60,
+        60
+      ],
+      "max_cross_term_coefficient_error": 4.643414954051788e-13,
+      "per_input_excitations": {
+        "4": {
+          "complex_fit_real_imag": [
+            [
+              0.3901085902981846,
+              0.11229124717452359
+            ],
+            [
+              -0.0793923203552285,
+              -0.19496562640039128
+            ],
+            [
+              -0.00980040351851079,
+              0.008763248642791844
+            ],
+            [
+              -0.01668740006366294,
+              -0.013410819661448234
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.046503101058506566,
+              0.0069140992567634785
+            ]
+          ],
+          "full_parent_snr": 207.6528646185716
+        }
+      },
+      "n_calibration_strata": 77,
+      "n_holdout_strata": 32,
+      "nominal_quantile_rank": 16222,
+      "tolerance_rank": 16261,
+      "tolerance_error_bound": 0.037484941616176874,
+      "banks": {
+        "5x5": {
+          "thresholds": {
+            "published_central": 9.68251910131221,
+            "central": 9.570324961520013,
+            "mixture": 13.365517892374596,
+            "envelope": 17.73844559990887
+          },
+          "envelope_training_stratum": {
+            "excitation_modes": 4,
+            "mass_ratio": 0.96,
+            "spin_offset": 0.015,
+            "location": "edge_half"
+          },
+          "validation": {
+            "published_central": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.015,
+                  "location": "edge_half",
+                  "null_hits": 3480,
+                  "null_rate": 0.106201171875,
+                  "null_lo95": 0.10288506309872418,
+                  "null_hi95": 0.10958726516280284
+                },
+                "n_point_estimates_above_1pct": 59,
+                "n_simultaneous_lower_above_1pct": 52,
+                "simultaneous_upper_for_max": 0.11195030612359824,
+                "min_median_max_power": [
+                  0.477203369140625,
+                  0.82958984375,
+                  0.980499267578125
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.985,
+                  "spin_offset": -0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 2706,
+                  "null_rate": 0.08258056640625,
+                  "null_lo95": 0.07962219682066597,
+                  "null_hi95": 0.08561317140277777
+                },
+                "n_point_estimates_above_1pct": 26,
+                "n_simultaneous_lower_above_1pct": 24,
+                "simultaneous_upper_for_max": 0.08773396129894853,
+                "min_median_max_power": [
+                  0.5712890625,
+                  0.8278350830078125,
+                  0.963592529296875
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 1410,
+                "null_rate": 0.04302978515625,
+                "null_lo95": 0.04085798401343308,
+                "null_hi95": 0.04528304973252554,
+                "positive_hits": 26037,
+                "power": 0.794586181640625,
+                "power_lo95": 0.7901706017394053,
+                "power_hi95": 0.798949483404413
+              },
+              "four_mode_center": {
+                "null_hits": 283,
+                "null_rate": 0.008636474609375,
+                "null_lo95": 0.007663101395903051,
+                "null_hi95": 0.009698384562835892,
+                "positive_hits": 27758,
+                "power": 0.84710693359375,
+                "power_lo95": 0.8431643288552817,
+                "power_hi95": 0.8509879050493087
+              }
+            },
+            "central": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.015,
+                  "location": "edge_half",
+                  "null_hits": 3607,
+                  "null_rate": 0.110076904296875,
+                  "null_lo95": 0.10670750055049842,
+                  "null_hi95": 0.11351559727275662
+                },
+                "n_point_estimates_above_1pct": 60,
+                "n_simultaneous_lower_above_1pct": 52,
+                "simultaneous_upper_for_max": 0.11591465592915938,
+                "min_median_max_power": [
+                  0.484375,
+                  0.83447265625,
+                  0.98114013671875
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.985,
+                  "spin_offset": -0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 2818,
+                  "null_rate": 0.08599853515625,
+                  "null_lo95": 0.08298448511911631,
+                  "null_hi95": 0.08908620372576194
+                },
+                "n_point_estimates_above_1pct": 27,
+                "n_simultaneous_lower_above_1pct": 24,
+                "simultaneous_upper_for_max": 0.0912447509628826,
+                "min_median_max_power": [
+                  0.577056884765625,
+                  0.831756591796875,
+                  0.96490478515625
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 1472,
+                "null_rate": 0.044921875,
+                "null_lo95": 0.042704339914391605,
+                "null_hi95": 0.047220521282396434,
+                "positive_hits": 26202,
+                "power": 0.79962158203125,
+                "power_lo95": 0.7952458301982659,
+                "power_hi95": 0.8039441598612711
+              },
+              "four_mode_center": {
+                "null_hits": 297,
+                "null_rate": 0.009063720703125,
+                "null_lo95": 0.008066042979957288,
+                "null_hi95": 0.010149817484812841,
+                "positive_hits": 27908,
+                "power": 0.8516845703125,
+                "power_lo95": 0.8477899726334506,
+                "power_hi95": 0.8555167178458646
+              }
+            },
+            "mixture": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.015,
+                  "location": "edge_half",
+                  "null_hits": 985,
+                  "null_rate": 0.030059814453125,
+                  "null_lo95": 0.028237512264553042,
+                  "null_hi95": 0.03196603512699922
+                },
+                "n_point_estimates_above_1pct": 33,
+                "n_simultaneous_lower_above_1pct": 31,
+                "simultaneous_upper_for_max": 0.033313083088584175,
+                "min_median_max_power": [
+                  0.29296875,
+                  0.6580810546875,
+                  0.940216064453125
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.985,
+                  "spin_offset": -0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 741,
+                  "null_rate": 0.022613525390625,
+                  "null_lo95": 0.02103100749036738,
+                  "null_hi95": 0.02428142729279353
+                },
+                "n_point_estimates_above_1pct": 10,
+                "n_simultaneous_lower_above_1pct": 9,
+                "simultaneous_upper_for_max": 0.025464500756220736,
+                "min_median_max_power": [
+                  0.3759765625,
+                  0.661529541015625,
+                  0.8946533203125
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 348,
+                "null_rate": 0.0106201171875,
+                "null_lo95": 0.009538543154510372,
+                "null_hi95": 0.011789703438946067,
+                "positive_hits": 20787,
+                "power": 0.634368896484375,
+                "power_lo95": 0.6291273741538564,
+                "power_hi95": 0.6395865909559086
+              },
+              "four_mode_center": {
+                "null_hits": 50,
+                "null_rate": 0.00152587890625,
+                "null_lo95": 0.0011327422972880073,
+                "null_hi95": 0.0020111923724654944,
+                "positive_hits": 22214,
+                "power": 0.67791748046875,
+                "power_lo95": 0.6728272637323462,
+                "power_hi95": 0.6829761430721575
+              }
+            },
+            "envelope": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": -0.015,
+                  "location": "edge_half",
+                  "null_hits": 189,
+                  "null_rate": 0.005767822265625,
+                  "null_lo95": 0.004976699655140339,
+                  "null_hi95": 0.006648382059051646
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.007289437334394383,
+                "min_median_max_power": [
+                  0.153717041015625,
+                  0.450164794921875,
+                  0.849456787109375
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.035,
+                  "spin_offset": 0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 135,
+                  "null_rate": 0.004119873046875,
+                  "null_lo95": 0.003455343351075034,
+                  "null_hi95": 0.004874522500515144
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.005428944197014693,
+                "min_median_max_power": [
+                  0.1884765625,
+                  0.4592437744140625,
+                  0.760406494140625
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 60,
+                "null_rate": 0.0018310546875,
+                "null_lo95": 0.0013975695256474667,
+                "null_hi95": 0.002356310450387257,
+                "positive_hits": 14543,
+                "power": 0.443817138671875,
+                "power_lo95": 0.4384276579830845,
+                "power_hi95": 0.44921658118301816
+              },
+              "four_mode_center": {
+                "null_hits": 7,
+                "null_rate": 0.000213623046875,
+                "null_lo95": 8.589171956770639e-05,
+                "null_hi95": 0.00044009527216981576,
+                "positive_hits": 14982,
+                "power": 0.45721435546875,
+                "power_lo95": 0.4518092599239589,
+                "power_hi95": 0.4626270372901614
+              }
+            }
+          }
+        },
+        "9x9": {
+          "thresholds": {
+            "central": 9.400200153052952,
+            "mixture": 10.119504007435147,
+            "envelope": 12.019524645399517
+          },
+          "envelope_training_stratum": {
+            "excitation_modes": 4,
+            "mass_ratio": 0.96,
+            "spin_offset": 0.0525,
+            "location": "edge_quarter"
+          },
+          "validation": {
+            "central": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.0525,
+                  "location": "edge_quarter",
+                  "null_hits": 694,
+                  "null_rate": 0.02117919921875,
+                  "null_lo95": 0.01964755503596905,
+                  "null_hi95": 0.022796518193289834
+                },
+                "n_point_estimates_above_1pct": 34,
+                "n_simultaneous_lower_above_1pct": 16,
+                "simultaneous_upper_for_max": 0.023944779452529635,
+                "min_median_max_power": [
+                  0.69464111328125,
+                  0.80682373046875,
+                  0.939605712890625
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.0375,
+                  "location": "edge_quarter",
+                  "null_hits": 671,
+                  "null_rate": 0.020477294921875,
+                  "null_lo95": 0.01897121566774404,
+                  "null_hi95": 0.022069192647975
+                },
+                "n_point_estimates_above_1pct": 23,
+                "n_simultaneous_lower_above_1pct": 16,
+                "simultaneous_upper_for_max": 0.0231999574504921,
+                "min_median_max_power": [
+                  0.695587158203125,
+                  0.805877685546875,
+                  0.936920166015625
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 346,
+                "null_rate": 0.01055908203125,
+                "null_lo95": 0.00948067375270362,
+                "null_hi95": 0.011725517935406911,
+                "positive_hits": 26800,
+                "power": 0.81787109375,
+                "power_lo95": 0.8136488905090293,
+                "power_hi95": 0.8220368745325177
+              },
+              "four_mode_center": {
+                "null_hits": 320,
+                "null_rate": 0.009765625,
+                "null_lo95": 0.008729262376268948,
+                "null_hi95": 0.010890219367517546,
+                "positive_hits": 25986,
+                "power": 0.79302978515625,
+                "power_lo95": 0.7886021066390327,
+                "power_hi95": 0.7974054624047751
+              }
+            },
+            "mixture": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.0525,
+                  "location": "edge_quarter",
+                  "null_hits": 489,
+                  "null_rate": 0.014923095703125,
+                  "null_lo95": 0.013638203835590227,
+                  "null_hi95": 0.01629498788601731
+                },
+                "n_point_estimates_above_1pct": 16,
+                "n_simultaneous_lower_above_1pct": 7,
+                "simultaneous_upper_for_max": 0.017274306725713878,
+                "min_median_max_power": [
+                  0.652435302734375,
+                  0.77178955078125,
+                  0.924835205078125
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.0375,
+                  "location": "edge_quarter",
+                  "null_hits": 487,
+                  "null_rate": 0.014862060546875,
+                  "null_lo95": 0.013579821187401473,
+                  "null_hi95": 0.016231313802908185
+                },
+                "n_point_estimates_above_1pct": 16,
+                "n_simultaneous_lower_above_1pct": 11,
+                "simultaneous_upper_for_max": 0.017208815851547495,
+                "min_median_max_power": [
+                  0.653564453125,
+                  0.77191162109375,
+                  0.9197998046875
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 231,
+                "null_rate": 0.007049560546875,
+                "null_lo95": 0.006172342577220919,
+                "null_hi95": 0.008015784096352736,
+                "positive_hits": 25691,
+                "power": 0.784027099609375,
+                "power_lo95": 0.7795313483394243,
+                "power_hi95": 0.7884724508007086
+              },
+              "four_mode_center": {
+                "null_hits": 235,
+                "null_rate": 0.007171630859375,
+                "null_lo95": 0.006286646406954219,
+                "null_hi95": 0.008145582670895013,
+                "positive_hits": 24867,
+                "power": 0.758880615234375,
+                "power_lo95": 0.7542109849593345,
+                "power_hi95": 0.7635043155026491
+              }
+            },
+            "envelope": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.0525,
+                  "location": "edge_quarter",
+                  "null_hits": 217,
+                  "null_rate": 0.006622314453125,
+                  "null_lo95": 0.005772834280165917,
+                  "null_hi95": 0.007560937507336025
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.00824195788951593,
+                "min_median_max_power": [
+                  0.54119873046875,
+                  0.672332763671875,
+                  0.873138427734375
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.0375,
+                  "location": "edge_quarter",
+                  "null_hits": 212,
+                  "null_rate": 0.0064697265625,
+                  "null_lo95": 0.005630372992734673,
+                  "null_hi95": 0.007398273498291855
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.008072358009756763,
+                "min_median_max_power": [
+                  0.541046142578125,
+                  0.6760406494140625,
+                  0.8656005859375
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 91,
+                "null_rate": 0.002777099609375,
+                "null_lo95": 0.0022365187539436873,
+                "null_hi95": 0.003408584018959196,
+                "positive_hits": 22707,
+                "power": 0.692962646484375,
+                "power_lo95": 0.6879361554078556,
+                "power_hi95": 0.6979549133565648
+              },
+              "four_mode_center": {
+                "null_hits": 86,
+                "null_rate": 0.00262451171875,
+                "null_lo95": 0.0020997903229211133,
+                "null_hi95": 0.0032402506900316135,
+                "positive_hits": 21581,
+                "power": 0.658599853515625,
+                "power_lo95": 0.6534365937610099,
+                "power_hi95": 0.6637349867967905
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "0001",
+      "mask": "none",
+      "family": "extended",
+      "reference_spin": 0.686441922817,
+      "tau_mf": 6.150889555131153,
+      "tau_seconds": 90.88845251474406,
+      "removed_per_channel": 0,
+      "available_whitened_coordinates": 384,
+      "union_rank": 112,
+      "max_template_row_error": 7.888103852134229e-13,
+      "max_basis_orthogonality_error": 7.096059850830727e-14,
+      "max_direct_statistic_error": 4.816307352939475e-10,
+      "cross_term_ranks": [
+        109,
+        110
+      ],
+      "max_cross_term_coefficient_error": 2.0703233351510203e-11,
+      "per_input_excitations": {
+        "4": {
+          "complex_fit_real_imag": [
+            [
+              0.3901085902981846,
+              0.11229124717452359
+            ],
+            [
+              -0.0793923203552285,
+              -0.19496562640039128
+            ],
+            [
+              -0.00980040351851079,
+              0.008763248642791844
+            ],
+            [
+              -0.01668740006366294,
+              -0.013410819661448234
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.046503101058506566,
+              0.0069140992567634785
+            ]
+          ],
+          "full_parent_snr": 207.6528646185716
+        },
+        "9": {
+          "complex_fit_real_imag": [
+            [
+              0.38492618391138683,
+              0.12545010483587699
+            ],
+            [
+              -0.05255883331554695,
+              -0.2717339925252794
+            ],
+            [
+              -0.00980040351851079,
+              0.008763248642791844
+            ],
+            [
+              -0.01668740006366294,
+              -0.013410819661448234
+            ],
+            [
+              -0.024002898690715285,
+              0.07502303236573146
+            ],
+            [
+              1.939082803111541e-08,
+              -4.4734564169613705e-08
+            ],
+            [
+              -6.189315182212252e-10,
+              2.5084727152324107e-08
+            ],
+            [
+              0.01055256855439886,
+              0.01824461325839932
+            ],
+            [
+              2.495516569492313e-09,
+              6.799192007041957e-10
+            ],
+            [
+              0.046503101058506566,
+              0.0069140992567634785
+            ]
+          ],
+          "full_parent_snr": 209.35798198699797
+        }
+      },
+      "n_calibration_strata": 154,
+      "n_holdout_strata": 64,
+      "nominal_quantile_rank": 16222,
+      "tolerance_rank": 16263,
+      "tolerance_error_bound": 0.0399763722653978,
+      "banks": {
+        "5x5": {
+          "thresholds": {
+            "published_central": 9.378485933077172,
+            "central": 9.647337759186236,
+            "mixture": 9.80108786063969,
+            "envelope": 10.708686698489341
+          },
+          "envelope_training_stratum": {
+            "excitation_modes": 9,
+            "mass_ratio": 1.04,
+            "spin_offset": 0.0075,
+            "location": "edge_quarter"
+          },
+          "validation": {
+            "published_central": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 0.97,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 399,
+                  "null_rate": 0.012176513671875,
+                  "null_lo95": 0.011017176055024608,
+                  "null_hi95": 0.01342348245188019
+                },
+                "n_point_estimates_above_1pct": 85,
+                "n_simultaneous_lower_above_1pct": 2,
+                "simultaneous_upper_for_max": 0.014444454784110085,
+                "min_median_max_power": [
+                  0.13946533203125,
+                  0.201507568359375,
+                  0.276153564453125
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.035,
+                  "spin_offset": -0.0225,
+                  "location": "cell_quarter",
+                  "null_hits": 379,
+                  "null_rate": 0.011566162109375,
+                  "null_lo95": 0.010436670072228944,
+                  "null_hi95": 0.01278343222680823
+                },
+                "n_point_estimates_above_1pct": 44,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.01378110928709498,
+                "min_median_max_power": [
+                  0.14501953125,
+                  0.2078857421875,
+                  0.27423095703125
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 363,
+                "null_rate": 0.011077880859375,
+                "null_lo95": 0.009972856915520172,
+                "null_hi95": 0.012270802675353461,
+                "positive_hits": 6831,
+                "power": 0.208465576171875,
+                "power_lo95": 0.20407810164299198,
+                "power_hi95": 0.21290478597342757
+              },
+              "four_mode_center": {
+                "null_hits": 290,
+                "null_rate": 0.00885009765625,
+                "null_lo95": 0.007864496935409086,
+                "null_hi95": 0.009924175900234014,
+                "positive_hits": 6597,
+                "power": 0.201324462890625,
+                "power_lo95": 0.19699415315890656,
+                "power_hi95": 0.2057077782976061
+              }
+            },
+            "central": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.045,
+                  "location": "edge_half",
+                  "null_hits": 360,
+                  "null_rate": 0.010986328125,
+                  "null_lo95": 0.009885953566803387,
+                  "null_hi95": 0.012174623259641382
+                },
+                "n_point_estimates_above_1pct": 11,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.013149572583980862,
+                "min_median_max_power": [
+                  0.1292724609375,
+                  0.188568115234375,
+                  0.260955810546875
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.035,
+                  "spin_offset": -0.0225,
+                  "location": "cell_quarter",
+                  "null_hits": 338,
+                  "null_rate": 0.01031494140625,
+                  "null_lo95": 0.009249291459302228,
+                  "null_hi95": 0.011468681009248973
+                },
+                "n_point_estimates_above_1pct": 4,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.012416525285815794,
+                "min_median_max_power": [
+                  0.134429931640625,
+                  0.195068359375,
+                  0.258544921875
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 316,
+                "null_rate": 0.0096435546875,
+                "null_lo95": 0.008613814645905635,
+                "null_hi95": 0.010761558558570283,
+                "positive_hits": 6370,
+                "power": 0.19439697265625,
+                "power_lo95": 0.1901241631783401,
+                "power_hi95": 0.19872402055487015
+              },
+              "four_mode_center": {
+                "null_hits": 255,
+                "null_rate": 0.007781982421875,
+                "null_lo95": 0.0068591412688955855,
+                "null_hi95": 0.008793605711813092,
+                "positive_hits": 6158,
+                "power": 0.18792724609375,
+                "power_lo95": 0.18371002895608496,
+                "power_hi95": 0.19219985327487804
+              }
+            },
+            "mixture": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.045,
+                  "location": "edge_half",
+                  "null_hits": 336,
+                  "null_rate": 0.01025390625,
+                  "null_lo95": 0.009191470131885954,
+                  "null_hi95": 0.011404447635191004
+                },
+                "n_point_estimates_above_1pct": 1,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.012349783266912167,
+                "min_median_max_power": [
+                  0.12384033203125,
+                  0.1817474365234375,
+                  0.25384521484375
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.035,
+                  "spin_offset": -0.0225,
+                  "location": "cell_quarter",
+                  "null_hits": 318,
+                  "null_rate": 0.00970458984375,
+                  "null_lo95": 0.008671533155602179,
+                  "null_hi95": 0.010825894294113627
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.011748296940394311,
+                "min_median_max_power": [
+                  0.128173828125,
+                  0.1885528564453125,
+                  0.249969482421875
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 295,
+                "null_rate": 0.009002685546875,
+                "null_lo95": 0.00800844334989584,
+                "null_hi95": 0.010085363432383532,
+                "positive_hits": 6131,
+                "power": 0.187103271484375,
+                "power_lo95": 0.1828932693917673,
+                "power_hi95": 0.19136881031418218
+              },
+              "four_mode_center": {
+                "null_hits": 231,
+                "null_rate": 0.007049560546875,
+                "null_lo95": 0.006172342577220919,
+                "null_hi95": 0.008015784096352736,
+                "positive_hits": 5937,
+                "power": 0.181182861328125,
+                "power_lo95": 0.17702562147365764,
+                "power_hi95": 0.18539669211627569
+              }
+            },
+            "envelope": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.045,
+                  "location": "edge_half",
+                  "null_hits": 212,
+                  "null_rate": 0.0064697265625,
+                  "null_lo95": 0.005630372992734673,
+                  "null_hi95": 0.007398273498291855
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.008169497527477846,
+                "min_median_max_power": [
+                  0.09503173828125,
+                  0.144989013671875,
+                  0.208526611328125
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.04,
+                  "spin_offset": -0.0225,
+                  "location": "edge_quarter",
+                  "null_hits": 202,
+                  "null_rate": 0.00616455078125,
+                  "null_lo95": 0.00534582219990421,
+                  "null_hi95": 0.00707257625376167
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.007827708806138634,
+                "min_median_max_power": [
+                  0.09930419921875,
+                  0.15130615234375,
+                  0.205841064453125
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 191,
+                "null_rate": 0.005828857421875,
+                "null_lo95": 0.005033426222938916,
+                "null_hi95": 0.006713703762415075,
+                "positive_hits": 4921,
+                "power": 0.150177001953125,
+                "power_lo95": 0.14632484960993916,
+                "power_hi95": 0.1540912722138344
+              },
+              "four_mode_center": {
+                "null_hits": 146,
+                "null_rate": 0.00445556640625,
+                "null_lo95": 0.0037634118057277123,
+                "null_hi95": 0.00523768462724788,
+                "positive_hits": 4755,
+                "power": 0.145111083984375,
+                "power_lo95": 0.1413138621953215,
+                "power_hi95": 0.14897132791230364
+              }
+            }
+          }
+        },
+        "9x9": {
+          "thresholds": {
+            "central": 9.41786697322079,
+            "mixture": 9.362055927456446,
+            "envelope": 10.438838298032572
+          },
+          "envelope_training_stratum": {
+            "excitation_modes": 9,
+            "mass_ratio": 0.965,
+            "spin_offset": -0.06,
+            "location": "edge_quarter"
+          },
+          "validation": {
+            "central": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.06,
+                  "location": "corner",
+                  "null_hits": 325,
+                  "null_rate": 0.009918212890625,
+                  "null_lo95": 0.008873631640363415,
+                  "null_hi95": 0.011050986047326121
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.011982384532621005,
+                "min_median_max_power": [
+                  0.134246826171875,
+                  0.1962432861328125,
+                  0.2666015625
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.005,
+                  "spin_offset": 0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 327,
+                  "null_rate": 0.009979248046875,
+                  "null_lo95": 0.008931397577224458,
+                  "null_hi95": 0.011115274569611071
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.012049224942518618,
+                "min_median_max_power": [
+                  0.138397216796875,
+                  0.199188232421875,
+                  0.26171875
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 308,
+                "null_rate": 0.0093994140625,
+                "null_lo95": 0.008383049759155072,
+                "null_hi95": 0.010504106968343812,
+                "positive_hits": 6527,
+                "power": 0.199188232421875,
+                "power_lo95": 0.19487543549941647,
+                "power_hi95": 0.20355441512355732
+              },
+              "four_mode_center": {
+                "null_hits": 293,
+                "null_rate": 0.008941650390625,
+                "null_lo95": 0.007950855695538614,
+                "null_hi95": 0.010020897463082646,
+                "positive_hits": 6407,
+                "power": 0.195526123046875,
+                "power_lo95": 0.1912438005023308,
+                "power_hi95": 0.1998624830554859
+              }
+            },
+            "mixture": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.06,
+                  "location": "corner",
+                  "null_hits": 336,
+                  "null_rate": 0.01025390625,
+                  "null_lo95": 0.009191470131885954,
+                  "null_hi95": 0.011404447635191004
+                },
+                "n_point_estimates_above_1pct": 5,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.012349783266912167,
+                "min_median_max_power": [
+                  0.136474609375,
+                  0.19879150390625,
+                  0.269561767578125
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.005,
+                  "spin_offset": 0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 332,
+                  "null_rate": 0.0101318359375,
+                  "null_lo95": 0.009075857174063657,
+                  "null_hi95": 0.011275951318480092
+                },
+                "n_point_estimates_above_1pct": 1,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.012216246474087925,
+                "min_median_max_power": [
+                  0.140167236328125,
+                  0.2022247314453125,
+                  0.26513671875
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 316,
+                "null_rate": 0.0096435546875,
+                "null_lo95": 0.008613814645905635,
+                "null_hi95": 0.010761558558570283,
+                "positive_hits": 6625,
+                "power": 0.202178955078125,
+                "power_lo95": 0.19784169399367182,
+                "power_hi95": 0.2065690698053878
+              },
+              "four_mode_center": {
+                "null_hits": 298,
+                "null_rate": 0.00909423828125,
+                "null_lo95": 0.008094847248381687,
+                "null_hi95": 0.010182040079389432,
+                "positive_hits": 6501,
+                "power": 0.198394775390625,
+                "power_lo95": 0.19408853248471344,
+                "power_hi95": 0.20275454526567196
+              }
+            },
+            "envelope": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.03,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 204,
+                  "null_rate": 0.0062255859375,
+                  "null_lo95": 0.005402691459587252,
+                  "null_hi95": 0.007137756314652213
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.00789613892757436,
+                "min_median_max_power": [
+                  0.10125732421875,
+                  0.1531982421875,
+                  0.21307373046875
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.015,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 206,
+                  "null_rate": 0.00628662109375,
+                  "null_lo95": 0.005459581464882602,
+                  "null_hi95": 0.007202915776833216
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.007964532339754835,
+                "min_median_max_power": [
+                  0.10443115234375,
+                  0.154693603515625,
+                  0.21051025390625
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 187,
+                "null_rate": 0.005706787109375,
+                "null_lo95": 0.004919996337176128,
+                "null_hi95": 0.006583037283381554,
+                "positive_hits": 5114,
+                "power": 0.15606689453125,
+                "power_lo95": 0.15215278898419116,
+                "power_hi95": 0.16004206717881425
+              },
+              "four_mode_center": {
+                "null_hits": 164,
+                "null_rate": 0.0050048828125,
+                "null_lo95": 0.004269708856686355,
+                "null_hi95": 0.005829786149473073,
+                "positive_hits": 5012,
+                "power": 0.1529541015625,
+                "power_lo95": 0.1490724874435099,
+                "power_hi95": 0.15689733807495315
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "0001",
+      "mask": "tau",
+      "family": "core",
+      "reference_spin": 0.686441922817,
+      "tau_mf": 6.150889555131153,
+      "tau_seconds": 90.88845251474406,
+      "removed_per_channel": 13,
+      "available_whitened_coordinates": 358,
+      "union_rank": 62,
+      "max_template_row_error": 2.8043429279366433e-12,
+      "max_basis_orthogonality_error": 3.3724759096465107e-14,
+      "max_direct_statistic_error": 4.1537440154115757e-10,
+      "cross_term_ranks": [
+        60,
+        60
+      ],
+      "max_cross_term_coefficient_error": 1.024013646677753e-12,
+      "per_input_excitations": {
+        "4": {
+          "complex_fit_real_imag": [
+            [
+              0.3901085902981846,
+              0.11229124717452359
+            ],
+            [
+              -0.0793923203552285,
+              -0.19496562640039128
+            ],
+            [
+              -0.00980040351851079,
+              0.008763248642791844
+            ],
+            [
+              -0.01668740006366294,
+              -0.013410819661448234
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.046503101058506566,
+              0.0069140992567634785
+            ]
+          ],
+          "full_parent_snr": 207.6528646185716
+        }
+      },
+      "n_calibration_strata": 77,
+      "n_holdout_strata": 32,
+      "nominal_quantile_rank": 16222,
+      "tolerance_rank": 16261,
+      "tolerance_error_bound": 0.037484941616176874,
+      "banks": {
+        "5x5": {
+          "thresholds": {
+            "published_central": 9.39879724738421,
+            "central": 9.474776677478491,
+            "mixture": 12.246007224466961,
+            "envelope": 17.614011173265055
+          },
+          "envelope_training_stratum": {
+            "excitation_modes": 4,
+            "mass_ratio": 0.96,
+            "spin_offset": 0.045,
+            "location": "edge_half"
+          },
+          "validation": {
+            "published_central": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.97,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 3847,
+                  "null_rate": 0.117401123046875,
+                  "null_lo95": 0.11393457895504147,
+                  "null_hi95": 0.12093564373002667
+                },
+                "n_point_estimates_above_1pct": 69,
+                "n_simultaneous_lower_above_1pct": 56,
+                "simultaneous_upper_for_max": 0.12340029873819823,
+                "min_median_max_power": [
+                  0.37359619140625,
+                  0.692047119140625,
+                  0.93536376953125
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.985,
+                  "spin_offset": -0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 1840,
+                  "null_rate": 0.05615234375,
+                  "null_lo95": 0.053683883259484394,
+                  "null_hi95": 0.0586998432987465
+                },
+                "n_point_estimates_above_1pct": 31,
+                "n_simultaneous_lower_above_1pct": 25,
+                "simultaneous_upper_for_max": 0.0604876970670223,
+                "min_median_max_power": [
+                  0.42327880859375,
+                  0.697021484375,
+                  0.941741943359375
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 1074,
+                "null_rate": 0.03277587890625,
+                "null_lo95": 0.030874319813136663,
+                "null_hi95": 0.03476083475930718,
+                "positive_hits": 21877,
+                "power": 0.667633056640625,
+                "power_lo95": 0.662502748781298,
+                "power_hi95": 0.6727336352863782
+              },
+              "four_mode_center": {
+                "null_hits": 368,
+                "null_rate": 0.01123046875,
+                "null_lo95": 0.010117739710582056,
+                "null_hi95": 0.012431057996004712,
+                "positive_hits": 23307,
+                "power": 0.711273193359375,
+                "power_lo95": 0.7063327108434883,
+                "power_hi95": 0.7161762013853497
+              }
+            },
+            "central": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.97,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 3769,
+                  "null_rate": 0.115020751953125,
+                  "null_lo95": 0.11158528309407142,
+                  "null_hi95": 0.11852462383884407
+                },
+                "n_point_estimates_above_1pct": 66,
+                "n_simultaneous_lower_above_1pct": 54,
+                "simultaneous_upper_for_max": 0.120968302148165,
+                "min_median_max_power": [
+                  0.368988037109375,
+                  0.687652587890625,
+                  0.933624267578125
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.985,
+                  "spin_offset": -0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 1790,
+                  "null_rate": 0.05462646484375,
+                  "null_lo95": 0.0521902535250413,
+                  "null_hi95": 0.05714199522895015
+                },
+                "n_point_estimates_above_1pct": 29,
+                "n_simultaneous_lower_above_1pct": 24,
+                "simultaneous_upper_for_max": 0.05890789086783809,
+                "min_median_max_power": [
+                  0.418670654296875,
+                  0.6923675537109375,
+                  0.940155029296875
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 1047,
+                "null_rate": 0.031951904296875,
+                "null_lo95": 0.030073994888188637,
+                "null_hi95": 0.033913368195149673,
+                "positive_hits": 21730,
+                "power": 0.66314697265625,
+                "power_lo95": 0.6580000387120959,
+                "power_hi95": 0.6682649733596526
+              },
+              "four_mode_center": {
+                "null_hits": 358,
+                "null_rate": 0.01092529296875,
+                "null_lo95": 0.00982802912179501,
+                "null_hi95": 0.012110492573122593,
+                "positive_hits": 23151,
+                "power": 0.706512451171875,
+                "power_lo95": 0.7015486896857147,
+                "power_hi95": 0.71143958332406
+              }
+            },
+            "mixture": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.97,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 1485,
+                  "null_rate": 0.045318603515625,
+                  "null_lo95": 0.04309161961808198,
+                  "null_hi95": 0.047626624890621694
+                },
+                "n_point_estimates_above_1pct": 35,
+                "n_simultaneous_lower_above_1pct": 34,
+                "simultaneous_upper_for_max": 0.04924994610386453,
+                "min_median_max_power": [
+                  0.240325927734375,
+                  0.522216796875,
+                  0.8629150390625
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.985,
+                  "spin_offset": -0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 614,
+                  "null_rate": 0.01873779296875,
+                  "null_lo95": 0.017297148055950683,
+                  "null_hi95": 0.020264616992165082
+                },
+                "n_point_estimates_above_1pct": 13,
+                "n_simultaneous_lower_above_1pct": 9,
+                "simultaneous_upper_for_max": 0.0213505911448254,
+                "min_median_max_power": [
+                  0.264312744140625,
+                  0.5302886962890625,
+                  0.871673583984375
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 350,
+                "null_rate": 0.01068115234375,
+                "null_lo95": 0.009596421924905911,
+                "null_hi95": 0.011853879612936376,
+                "positive_hits": 17058,
+                "power": 0.52056884765625,
+                "power_lo95": 0.5151428622697688,
+                "power_hi95": 0.5259911860408752
+              },
+              "four_mode_center": {
+                "null_hits": 87,
+                "null_rate": 0.002655029296875,
+                "null_lo95": 0.0021270995312833133,
+                "null_hi95": 0.00327395324493782,
+                "positive_hits": 17831,
+                "power": 0.544158935546875,
+                "power_lo95": 0.5387474295801895,
+                "power_hi95": 0.5495626117331609
+              }
+            },
+            "envelope": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.045,
+                  "location": "edge_half",
+                  "null_hits": 207,
+                  "null_rate": 0.006317138671875,
+                  "null_lo95": 0.005488034153182883,
+                  "null_hi95": 0.007235487876257763
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.007902552982558118,
+                "min_median_max_power": [
+                  0.09210205078125,
+                  0.25982666015625,
+                  0.65728759765625
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.985,
+                  "spin_offset": 0.0225,
+                  "location": "cell_quarter",
+                  "null_hits": 77,
+                  "null_rate": 0.002349853515625,
+                  "null_lo95": 0.0018548990165845722,
+                  "null_hi95": 0.002936051318381325
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.003374699169407555,
+                "min_median_max_power": [
+                  0.09228515625,
+                  0.277496337890625,
+                  0.668304443359375
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 43,
+                "null_rate": 0.001312255859375,
+                "null_lo95": 0.0009498438159409786,
+                "null_hi95": 0.0017671975325532921,
+                "positive_hits": 9331,
+                "power": 0.284759521484375,
+                "power_lo95": 0.279877120056384,
+                "power_hi95": 0.28968010174603
+              },
+              "four_mode_center": {
+                "null_hits": 6,
+                "null_rate": 0.00018310546875,
+                "null_lo95": 6.719934912220543e-05,
+                "null_hi95": 0.0003985005893376184,
+                "positive_hits": 9015,
+                "power": 0.275115966796875,
+                "power_lo95": 0.2702855998095144,
+                "power_hi95": 0.27998622490493547
+              }
+            }
+          }
+        },
+        "9x9": {
+          "thresholds": {
+            "central": 9.347402960374854,
+            "mixture": 9.517587496106117,
+            "envelope": 11.630580737180894
+          },
+          "envelope_training_stratum": {
+            "excitation_modes": 4,
+            "mass_ratio": 0.96,
+            "spin_offset": 0.0525,
+            "location": "edge_quarter"
+          },
+          "validation": {
+            "central": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.0525,
+                  "location": "edge_quarter",
+                  "null_hits": 718,
+                  "null_rate": 0.02191162109375,
+                  "null_lo95": 0.020353776787862026,
+                  "null_hi95": 0.023554991255910714
+                },
+                "n_point_estimates_above_1pct": 69,
+                "n_simultaneous_lower_above_1pct": 18,
+                "simultaneous_upper_for_max": 0.02472118182432047,
+                "min_median_max_power": [
+                  0.53155517578125,
+                  0.6414794921875,
+                  0.84112548828125
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.0375,
+                  "location": "edge_quarter",
+                  "null_hits": 677,
+                  "null_rate": 0.020660400390625,
+                  "null_lo95": 0.01914760768846803,
+                  "null_hi95": 0.022258973988804807
+                },
+                "n_point_estimates_above_1pct": 31,
+                "n_simultaneous_lower_above_1pct": 16,
+                "simultaneous_upper_for_max": 0.023394333599416037,
+                "min_median_max_power": [
+                  0.53271484375,
+                  0.6548309326171875,
+                  0.819183349609375
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 376,
+                "null_rate": 0.011474609375,
+                "null_lo95": 0.01034966384065453,
+                "null_hi95": 0.01268735528997893,
+                "positive_hits": 21701,
+                "power": 0.662261962890625,
+                "power_lo95": 0.6571118100607464,
+                "power_hi95": 0.6673833395042958
+              },
+              "four_mode_center": {
+                "null_hits": 387,
+                "null_rate": 0.011810302734375,
+                "null_lo95": 0.01066877690395297,
+                "null_hi95": 0.013039547521235801,
+                "positive_hits": 20658,
+                "power": 0.63043212890625,
+                "power_lo95": 0.6251792516058445,
+                "power_hi95": 0.6356618766609473
+              }
+            },
+            "mixture": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.0525,
+                  "location": "edge_quarter",
+                  "null_hits": 650,
+                  "null_rate": 0.01983642578125,
+                  "null_lo95": 0.018354098077360256,
+                  "null_hi95": 0.0214047040254301
+                },
+                "n_point_estimates_above_1pct": 45,
+                "n_simultaneous_lower_above_1pct": 12,
+                "simultaneous_upper_for_max": 0.0225192118644506,
+                "min_median_max_power": [
+                  0.520843505859375,
+                  0.6312255859375,
+                  0.834625244140625
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.0375,
+                  "location": "edge_quarter",
+                  "null_hits": 629,
+                  "null_rate": 0.019195556640625,
+                  "null_lo95": 0.017737390824851137,
+                  "null_hi95": 0.020739805978326822
+                },
+                "n_point_estimates_above_1pct": 26,
+                "n_simultaneous_lower_above_1pct": 14,
+                "simultaneous_upper_for_max": 0.021837774487848637,
+                "min_median_max_power": [
+                  0.52130126953125,
+                  0.644775390625,
+                  0.812744140625
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 350,
+                "null_rate": 0.01068115234375,
+                "null_lo95": 0.009596421924905911,
+                "null_hi95": 0.011853879612936376,
+                "positive_hits": 21354,
+                "power": 0.65167236328125,
+                "power_lo95": 0.6464852386376627,
+                "power_hi95": 0.6568325904888026
+              },
+              "four_mode_center": {
+                "null_hits": 356,
+                "null_rate": 0.0108642578125,
+                "null_lo95": 0.009770113659568987,
+                "null_hi95": 0.012046352940210133,
+                "positive_hits": 20296,
+                "power": 0.619384765625,
+                "power_lo95": 0.6141020082822715,
+                "power_hi95": 0.6246463529305248
+              }
+            },
+            "envelope": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.0525,
+                  "location": "edge_quarter",
+                  "null_hits": 262,
+                  "null_rate": 0.00799560546875,
+                  "null_lo95": 0.00705987534263479,
+                  "null_hi95": 0.009020054990786494
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.009760159451792982,
+                "min_median_max_power": [
+                  0.391510009765625,
+                  0.501434326171875,
+                  0.738128662109375
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.0375,
+                  "location": "edge_quarter",
+                  "null_hits": 248,
+                  "null_rate": 0.007568359375,
+                  "null_lo95": 0.006658589462019857,
+                  "null_hi95": 0.008566975201127262
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.009289294502756486,
+                "min_median_max_power": [
+                  0.392181396484375,
+                  0.5158233642578125,
+                  0.713287353515625
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 135,
+                "null_rate": 0.004119873046875,
+                "null_lo95": 0.003455343351075034,
+                "null_hi95": 0.004874522500515144,
+                "positive_hits": 17240,
+                "power": 0.526123046875,
+                "power_lo95": 0.5206993799074469,
+                "power_hi95": 0.5315420820330212
+              },
+              "four_mode_center": {
+                "null_hits": 135,
+                "null_rate": 0.004119873046875,
+                "null_lo95": 0.003455343351075034,
+                "null_hi95": 0.004874522500515144,
+                "positive_hits": 15973,
+                "power": 0.487457275390625,
+                "power_lo95": 0.48203134655217916,
+                "power_hi95": 0.4928854281382662
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "0001",
+      "mask": "tau",
+      "family": "extended",
+      "reference_spin": 0.686441922817,
+      "tau_mf": 6.150889555131153,
+      "tau_seconds": 90.88845251474406,
+      "removed_per_channel": 13,
+      "available_whitened_coordinates": 358,
+      "union_rank": 112,
+      "max_template_row_error": 7.380961606582011e-13,
+      "max_basis_orthogonality_error": 6.359697221869199e-14,
+      "max_direct_statistic_error": 1.7645440664182388e-10,
+      "cross_term_ranks": [
+        109,
+        110
+      ],
+      "max_cross_term_coefficient_error": 1.3532131757323273e-11,
+      "per_input_excitations": {
+        "4": {
+          "complex_fit_real_imag": [
+            [
+              0.3901085902981846,
+              0.11229124717452359
+            ],
+            [
+              -0.0793923203552285,
+              -0.19496562640039128
+            ],
+            [
+              -0.00980040351851079,
+              0.008763248642791844
+            ],
+            [
+              -0.01668740006366294,
+              -0.013410819661448234
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.046503101058506566,
+              0.0069140992567634785
+            ]
+          ],
+          "full_parent_snr": 207.6528646185716
+        },
+        "9": {
+          "complex_fit_real_imag": [
+            [
+              0.38492618391138683,
+              0.12545010483587699
+            ],
+            [
+              -0.05255883331554695,
+              -0.2717339925252794
+            ],
+            [
+              -0.00980040351851079,
+              0.008763248642791844
+            ],
+            [
+              -0.01668740006366294,
+              -0.013410819661448234
+            ],
+            [
+              -0.024002898690715285,
+              0.07502303236573146
+            ],
+            [
+              1.939082803111541e-08,
+              -4.4734564169613705e-08
+            ],
+            [
+              -6.189315182212252e-10,
+              2.5084727152324107e-08
+            ],
+            [
+              0.01055256855439886,
+              0.01824461325839932
+            ],
+            [
+              2.495516569492313e-09,
+              6.799192007041957e-10
+            ],
+            [
+              0.046503101058506566,
+              0.0069140992567634785
+            ]
+          ],
+          "full_parent_snr": 209.35798198699797
+        }
+      },
+      "n_calibration_strata": 154,
+      "n_holdout_strata": 64,
+      "nominal_quantile_rank": 16222,
+      "tolerance_rank": 16263,
+      "tolerance_error_bound": 0.0399763722653978,
+      "banks": {
+        "5x5": {
+          "thresholds": {
+            "published_central": 9.664593104171217,
+            "central": 9.486654723517619,
+            "mixture": 9.339470502633873,
+            "envelope": 10.627636237638036
+          },
+          "envelope_training_stratum": {
+            "excitation_modes": 4,
+            "mass_ratio": 1.035,
+            "spin_offset": 0.0075,
+            "location": "cell_quarter"
+          },
+          "validation": {
+            "published_central": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.04,
+                  "spin_offset": -0.015,
+                  "location": "edge_half",
+                  "null_hits": 351,
+                  "null_rate": 0.010711669921875,
+                  "null_lo95": 0.009625364798478624,
+                  "null_hi95": 0.011885964226023811
+                },
+                "n_point_estimates_above_1pct": 3,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.012849931411217985,
+                "min_median_max_power": [
+                  0.114776611328125,
+                  0.152435302734375,
+                  0.204803466796875
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.035,
+                  "spin_offset": -0.0225,
+                  "location": "cell_quarter",
+                  "null_hits": 336,
+                  "null_rate": 0.01025390625,
+                  "null_lo95": 0.009191470131885954,
+                  "null_hi95": 0.011404447635191004
+                },
+                "n_point_estimates_above_1pct": 2,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.012349783266912167,
+                "min_median_max_power": [
+                  0.11798095703125,
+                  0.1486663818359375,
+                  0.2122802734375
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 252,
+                "null_rate": 0.0076904296875,
+                "null_lo95": 0.00677316773841668,
+                "null_hi95": 0.008696500975287463,
+                "positive_hits": 5002,
+                "power": 0.15264892578125,
+                "power_lo95": 0.1487705271438456,
+                "power_hi95": 0.1565890012598788
+              },
+              "four_mode_center": {
+                "null_hits": 237,
+                "null_rate": 0.007232666015625,
+                "null_lo95": 0.006343823630224124,
+                "null_hi95": 0.008210456806018842,
+                "positive_hits": 4922,
+                "power": 0.15020751953125,
+                "power_lo95": 0.14635504096308166,
+                "power_hi95": 0.1541221105710109
+              }
+            },
+            "central": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.04,
+                  "spin_offset": -0.015,
+                  "location": "edge_half",
+                  "null_hits": 383,
+                  "null_rate": 0.011688232421875,
+                  "null_lo95": 0.01055270723404979,
+                  "null_hi95": 0.01291150606651068
+                },
+                "n_point_estimates_above_1pct": 19,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.013913892233962985,
+                "min_median_max_power": [
+                  0.1201171875,
+                  0.1592864990234375,
+                  0.213653564453125
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.035,
+                  "spin_offset": -0.0225,
+                  "location": "cell_quarter",
+                  "null_hits": 366,
+                  "null_rate": 0.01116943359375,
+                  "null_lo95": 0.010059780063976145,
+                  "null_hi95": 0.012366962370431998
+                },
+                "n_point_estimates_above_1pct": 8,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.013349154491633953,
+                "min_median_max_power": [
+                  0.12396240234375,
+                  0.155853271484375,
+                  0.221771240234375
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 287,
+                "null_rate": 0.008758544921875,
+                "null_lo95": 0.0077781658149926125,
+                "null_hi95": 0.009827426835788411,
+                "positive_hits": 5235,
+                "power": 0.159759521484375,
+                "power_lo95": 0.15580758271991377,
+                "power_hi95": 0.16377186878823616
+              },
+              "four_mode_center": {
+                "null_hits": 262,
+                "null_rate": 0.00799560546875,
+                "null_lo95": 0.00705987534263479,
+                "null_hi95": 0.009020054990786494,
+                "positive_hits": 5146,
+                "power": 0.15704345703125,
+                "power_lo95": 0.1531192718068511,
+                "power_hi95": 0.16102853517380508
+              }
+            },
+            "mixture": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.04,
+                  "spin_offset": -0.015,
+                  "location": "edge_half",
+                  "null_hits": 402,
+                  "null_rate": 0.01226806640625,
+                  "null_lo95": 0.011104319354014366,
+                  "null_hi95": 0.013519422832702669
+                },
+                "n_point_estimates_above_1pct": 63,
+                "n_simultaneous_lower_above_1pct": 2,
+                "simultaneous_upper_for_max": 0.014543836765040107,
+                "min_median_max_power": [
+                  0.125152587890625,
+                  0.1652069091796875,
+                  0.222137451171875
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.035,
+                  "spin_offset": -0.0225,
+                  "location": "cell_quarter",
+                  "null_hits": 387,
+                  "null_rate": 0.011810302734375,
+                  "null_lo95": 0.01066877690395297,
+                  "null_hi95": 0.013039547521235801
+                },
+                "n_point_estimates_above_1pct": 27,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.014046617387808819,
+                "min_median_max_power": [
+                  0.129241943359375,
+                  0.1615447998046875,
+                  0.22796630859375
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 310,
+                "null_rate": 0.00946044921875,
+                "null_lo95": 0.008440724399713688,
+                "null_hi95": 0.010568486369820702,
+                "positive_hits": 5443,
+                "power": 0.166107177734375,
+                "power_lo95": 0.16209194587860418,
+                "power_hi95": 0.1701816864572407
+              },
+              "four_mode_center": {
+                "null_hits": 282,
+                "null_rate": 0.00860595703125,
+                "null_lo95": 0.0076343432113083415,
+                "null_hi95": 0.00966611611482812,
+                "positive_hits": 5382,
+                "power": 0.16424560546875,
+                "power_lo95": 0.16024871183374728,
+                "power_hi95": 0.1683021078053154
+              }
+            },
+            "envelope": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.04,
+                  "spin_offset": -0.015,
+                  "location": "edge_half",
+                  "null_hits": 217,
+                  "null_rate": 0.006622314453125,
+                  "null_lo95": 0.005772834280165917,
+                  "null_hi95": 0.007560937507336025
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.008340062858300613,
+                "min_median_max_power": [
+                  0.0882568359375,
+                  0.1178436279296875,
+                  0.163665771484375
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.035,
+                  "spin_offset": -0.0225,
+                  "location": "cell_quarter",
+                  "null_hits": 206,
+                  "null_rate": 0.00628662109375,
+                  "null_lo95": 0.005459581464882602,
+                  "null_hi95": 0.007202915776833216
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.007964532339754835,
+                "min_median_max_power": [
+                  0.08966064453125,
+                  0.1153564453125,
+                  0.168182373046875
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 158,
+                "null_rate": 0.00482177734375,
+                "null_lo95": 0.004100664191489407,
+                "null_hi95": 0.005632695380212838,
+                "positive_hits": 3907,
+                "power": 0.119232177734375,
+                "power_lo95": 0.11574204318626247,
+                "power_hi95": 0.12278996095219269
+              },
+              "four_mode_center": {
+                "null_hits": 144,
+                "null_rate": 0.00439453125,
+                "null_lo95": 0.003707318851155147,
+                "null_hi95": 0.0051717348411314855,
+                "positive_hits": 3857,
+                "power": 0.117706298828125,
+                "power_lo95": 0.11423580424590174,
+                "power_hi95": 0.12124471534180867
+              }
+            }
+          }
+        },
+        "9x9": {
+          "thresholds": {
+            "central": 9.331087858611955,
+            "mixture": 9.153077701791219,
+            "envelope": 10.256017826543113
+          },
+          "envelope_training_stratum": {
+            "excitation_modes": 4,
+            "mass_ratio": 0.96,
+            "spin_offset": -0.045,
+            "location": "edge_half"
+          },
+          "validation": {
+            "central": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.995,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 321,
+                  "null_rate": 0.009796142578125,
+                  "null_lo95": 0.00875813097211553,
+                  "null_hi95": 0.010922377936781585
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.011848648289662242,
+                "min_median_max_power": [
+                  0.117919921875,
+                  0.15869140625,
+                  0.222930908203125
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": 0.0375,
+                  "location": "edge_quarter",
+                  "null_hits": 332,
+                  "null_rate": 0.0101318359375,
+                  "null_lo95": 0.009075857174063657,
+                  "null_hi95": 0.011275951318480092
+                },
+                "n_point_estimates_above_1pct": 2,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.012216246474087925,
+                "min_median_max_power": [
+                  0.127197265625,
+                  0.1578826904296875,
+                  0.20855712890625
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 285,
+                "null_rate": 0.008697509765625,
+                "null_lo95": 0.007720627302424806,
+                "null_hi95": 0.009762911970290361,
+                "positive_hits": 5190,
+                "power": 0.15838623046875,
+                "power_lo95": 0.15444827311615103,
+                "power_hi95": 0.16238484125938638
+              },
+              "four_mode_center": {
+                "null_hits": 259,
+                "null_rate": 0.007904052734375,
+                "null_lo95": 0.006973824608809983,
+                "null_hi95": 0.008923027022585418,
+                "positive_hits": 5100,
+                "power": 0.1556396484375,
+                "power_lo95": 0.15172996970693867,
+                "power_hi95": 0.15961047047737204
+              }
+            },
+            "mixture": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.995,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 356,
+                  "null_rate": 0.0108642578125,
+                  "null_lo95": 0.009770113659568987,
+                  "null_hi95": 0.012046352940210133
+                },
+                "n_point_estimates_above_1pct": 64,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.013016439027729155,
+                "min_median_max_power": [
+                  0.123504638671875,
+                  0.1663665771484375,
+                  0.23236083984375
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.96,
+                  "spin_offset": -0.0225,
+                  "location": "edge_quarter",
+                  "null_hits": 361,
+                  "null_rate": 0.011016845703125,
+                  "null_lo95": 0.009914919134697843,
+                  "null_hi95": 0.012206685270999702
+                },
+                "n_point_estimates_above_1pct": 28,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.01318284603677214,
+                "min_median_max_power": [
+                  0.133270263671875,
+                  0.1654510498046875,
+                  0.2174072265625
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 314,
+                "null_rate": 0.00958251953125,
+                "null_lo95": 0.008556106948079819,
+                "null_hi95": 0.010697212060757707,
+                "positive_hits": 5441,
+                "power": 0.166046142578125,
+                "power_lo95": 0.16203150907692732,
+                "power_hi95": 0.17012006382559644
+              },
+              "four_mode_center": {
+                "null_hits": 286,
+                "null_rate": 0.00872802734375,
+                "null_lo95": 0.0077493949911603055,
+                "null_hi95": 0.009795170962646132,
+                "positive_hits": 5325,
+                "power": 0.162506103515625,
+                "power_lo95": 0.15852651224647507,
+                "power_hi95": 0.16654561359829248
+              }
+            },
+            "envelope": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.01,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 208,
+                  "null_rate": 0.00634765625,
+                  "null_lo95": 0.00551649191605104,
+                  "null_hi95": 0.007268054936532625
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.008032889569584558,
+                "min_median_max_power": [
+                  0.090728759765625,
+                  0.1230926513671875,
+                  0.1788330078125
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.015,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 206,
+                  "null_rate": 0.00628662109375,
+                  "null_lo95": 0.005459581464882602,
+                  "null_hi95": 0.007202915776833216
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.007964532339754835,
+                "min_median_max_power": [
+                  0.097747802734375,
+                  0.1228485107421875,
+                  0.167755126953125
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 162,
+                "null_rate": 0.00494384765625,
+                "null_lo95": 0.0042133311841753155,
+                "null_hi95": 0.005764118414329012,
+                "positive_hits": 4070,
+                "power": 0.12420654296875,
+                "power_lo95": 0.12065365245133118,
+                "power_hi95": 0.12782619173718876
+              },
+              "four_mode_center": {
+                "null_hits": 169,
+                "null_rate": 0.005157470703125,
+                "null_lo95": 0.004410777635788962,
+                "null_hi95": 0.005993831977233459,
+                "positive_hits": 3962,
+                "power": 0.12091064453125,
+                "power_lo95": 0.11739911981017968,
+                "power_hi95": 0.1244895174046135
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "0010",
+      "mask": "none",
+      "family": "core",
+      "reference_spin": 0.471626482505,
+      "tau_mf": 5.811072495317603,
+      "tau_seconds": 85.86715495644232,
+      "removed_per_channel": 0,
+      "available_whitened_coordinates": 384,
+      "union_rank": 58,
+      "max_template_row_error": 9.590771379675793e-13,
+      "max_basis_orthogonality_error": 2.613881333601853e-14,
+      "max_direct_statistic_error": 4.446700785365465e-10,
+      "cross_term_ranks": [
+        56,
+        56
+      ],
+      "max_cross_term_coefficient_error": 5.122165652597889e-13,
+      "per_input_excitations": {
+        "4": {
+          "complex_fit_real_imag": [
+            [
+              0.05229040056021882,
+              0.13897162499222024
+            ],
+            [
+              0.012873438290636665,
+              -0.018794350336971265
+            ],
+            [
+              0.005497791894824834,
+              0.010880694671187938
+            ],
+            [
+              0.0015200705650388366,
+              -0.002880720463346498
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              -0.0013622079300489023,
+              0.0023205715259142267
+            ]
+          ],
+          "full_parent_snr": 307.277320796132
+        }
+      },
+      "n_calibration_strata": 77,
+      "n_holdout_strata": 32,
+      "nominal_quantile_rank": 16222,
+      "tolerance_rank": 16261,
+      "tolerance_error_bound": 0.037484941616176874,
+      "banks": {
+        "5x5": {
+          "thresholds": {
+            "published_central": 9.34960947012587,
+            "central": 9.162307331496182,
+            "mixture": 9.950814918104031,
+            "envelope": 12.038140060151944
+          },
+          "envelope_training_stratum": {
+            "excitation_modes": 4,
+            "mass_ratio": 0.97,
+            "spin_offset": 0.06,
+            "location": "edge_half"
+          },
+          "validation": {
+            "published_central": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.03,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 870,
+                  "null_rate": 0.02655029296875,
+                  "null_lo95": 0.02483643925976806,
+                  "null_hi95": 0.02834874822070172
+                },
+                "n_point_estimates_above_1pct": 66,
+                "n_simultaneous_lower_above_1pct": 48,
+                "simultaneous_upper_for_max": 0.0296216574546261,
+                "min_median_max_power": [
+                  0.018310546875,
+                  0.025970458984375,
+                  0.04803466796875
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.035,
+                  "spin_offset": 0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 732,
+                  "null_rate": 0.0223388671875,
+                  "null_lo95": 0.020765954781872976,
+                  "null_hi95": 0.023997219005615196
+                },
+                "n_point_estimates_above_1pct": 28,
+                "n_simultaneous_lower_above_1pct": 23,
+                "simultaneous_upper_for_max": 0.025173720121786144,
+                "min_median_max_power": [
+                  0.017303466796875,
+                  0.0251312255859375,
+                  0.045867919921875
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 493,
+                "null_rate": 0.015045166015625,
+                "null_lo95": 0.013754986078465535,
+                "null_hi95": 0.016422319155904405,
+                "positive_hits": 950,
+                "power": 0.02899169921875,
+                "power_lo95": 0.027201637266108573,
+                "power_hi95": 0.030865886364902156
+              },
+              "four_mode_center": {
+                "null_hits": 360,
+                "null_rate": 0.010986328125,
+                "null_lo95": 0.009885953566803387,
+                "null_hi95": 0.012174623259641382,
+                "positive_hits": 694,
+                "power": 0.02117919921875,
+                "power_lo95": 0.01964755503596905,
+                "power_hi95": 0.022796518193289834
+              }
+            },
+            "central": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.01,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 936,
+                  "null_rate": 0.028564453125,
+                  "null_lo95": 0.02678746846543155,
+                  "null_hi95": 0.0304256459333522
+                },
+                "n_point_estimates_above_1pct": 76,
+                "n_simultaneous_lower_above_1pct": 48,
+                "simultaneous_upper_for_max": 0.031741718237562506,
+                "min_median_max_power": [
+                  0.0198974609375,
+                  0.027984619140625,
+                  0.05133056640625
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.035,
+                  "spin_offset": 0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 789,
+                  "null_rate": 0.024078369140625,
+                  "null_lo95": 0.022445645864536515,
+                  "null_hi95": 0.02579618285658598
+                },
+                "n_point_estimates_above_1pct": 32,
+                "n_simultaneous_lower_above_1pct": 24,
+                "simultaneous_upper_for_max": 0.02701360382452322,
+                "min_median_max_power": [
+                  0.0185546875,
+                  0.0272674560546875,
+                  0.049102783203125
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 523,
+                "null_rate": 0.015960693359375,
+                "null_lo95": 0.01463154810038358,
+                "null_hi95": 0.017376610489316366,
+                "positive_hits": 1031,
+                "power": 0.031463623046875,
+                "power_lo95": 0.029599886925369735,
+                "power_hi95": 0.03341100734375118
+              },
+              "four_mode_center": {
+                "null_hits": 389,
+                "null_rate": 0.011871337890625,
+                "null_lo95": 0.010726823773624383,
+                "null_hi95": 0.0131035562590589,
+                "positive_hits": 758,
+                "power": 0.02313232421875,
+                "power_lo95": 0.021531831332708216,
+                "power_hi95": 0.024818096769809388
+              }
+            },
+            "mixture": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.03,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 680,
+                  "null_rate": 0.020751953125,
+                  "null_lo95": 0.019235815553123856,
+                  "null_hi95": 0.022353852830272965
+                },
+                "n_point_estimates_above_1pct": 41,
+                "n_simultaneous_lower_above_1pct": 34,
+                "simultaneous_upper_for_max": 0.023491501686268994,
+                "min_median_max_power": [
+                  0.013671875,
+                  0.02044677734375,
+                  0.038360595703125
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.035,
+                  "spin_offset": 0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 570,
+                  "null_rate": 0.01739501953125,
+                  "null_lo95": 0.016007114281781008,
+                  "null_hi95": 0.018869387509409242
+                },
+                "n_point_estimates_above_1pct": 18,
+                "n_simultaneous_lower_above_1pct": 8,
+                "simultaneous_upper_for_max": 0.019919252972261405,
+                "min_median_max_power": [
+                  0.0135498046875,
+                  0.0197906494140625,
+                  0.036712646484375
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 371,
+                "null_rate": 0.011322021484375,
+                "null_lo95": 0.010204695326931228,
+                "null_hi95": 0.012527185351499699,
+                "positive_hits": 748,
+                "power": 0.0228271484375,
+                "power_lo95": 0.021237202630989407,
+                "power_hi95": 0.024502435232718445
+              },
+              "four_mode_center": {
+                "null_hits": 264,
+                "null_rate": 0.008056640625,
+                "null_lo95": 0.007117260392364096,
+                "null_hi95": 0.009084722508103427,
+                "positive_hits": 527,
+                "power": 0.016082763671875,
+                "power_lo95": 0.01474851237737181,
+                "power_hi95": 0.01750376024489637
+              }
+            },
+            "envelope": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.01,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 280,
+                  "null_rate": 0.008544921875,
+                  "null_lo95": 0.007576836463535438,
+                  "null_hi95": 0.009601569646886606
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.010363841727708904,
+                "min_median_max_power": [
+                  0.005859375,
+                  0.008636474609375,
+                  0.017730712890625
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.035,
+                  "spin_offset": 0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 222,
+                  "null_rate": 0.00677490234375,
+                  "null_lo95": 0.005915413831208114,
+                  "null_hi95": 0.00772348404074869
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.008411359590315496,
+                "min_median_max_power": [
+                  0.005218505859375,
+                  0.008544921875,
+                  0.017578125
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 152,
+                "null_rate": 0.004638671875,
+                "null_lo95": 0.003931893073650192,
+                "null_hi95": 0.005435333556615053,
+                "positive_hits": 327,
+                "power": 0.009979248046875,
+                "power_lo95": 0.008931397577224458,
+                "power_hi95": 0.011115274569611071
+              },
+              "four_mode_center": {
+                "null_hits": 85,
+                "null_rate": 0.002593994140625,
+                "null_lo95": 0.00207249998822663,
+                "null_hi95": 0.0032065295728360504,
+                "positive_hits": 233,
+                "power": 0.007110595703125,
+                "power_lo95": 0.006229485984166044,
+                "power_hi95": 0.008080691838721296
+              }
+            }
+          }
+        },
+        "9x9": {
+          "thresholds": {
+            "central": 9.105330823137539,
+            "mixture": 9.139929736573436,
+            "envelope": 10.313081226910406
+          },
+          "envelope_training_stratum": {
+            "excitation_modes": 4,
+            "mass_ratio": 0.965,
+            "spin_offset": 0.06,
+            "location": "edge_quarter"
+          },
+          "validation": {
+            "central": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.005,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 442,
+                  "null_rate": 0.01348876953125,
+                  "null_lo95": 0.012267786622120193,
+                  "null_hi95": 0.014797076751357458
+                },
+                "n_point_estimates_above_1pct": 76,
+                "n_simultaneous_lower_above_1pct": 28,
+                "simultaneous_upper_for_max": 0.01573261892291344,
+                "min_median_max_power": [
+                  0.020355224609375,
+                  0.023651123046875,
+                  0.030517578125
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.015,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 443,
+                  "null_rate": 0.013519287109375,
+                  "null_lo95": 0.012296908542782243,
+                  "null_hi95": 0.014828982979635617
+                },
+                "n_point_estimates_above_1pct": 32,
+                "n_simultaneous_lower_above_1pct": 11,
+                "simultaneous_upper_for_max": 0.015765481224031284,
+                "min_median_max_power": [
+                  0.021392822265625,
+                  0.0235595703125,
+                  0.03009033203125
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 408,
+                "null_rate": 0.012451171875,
+                "null_lo95": 0.011278656822641923,
+                "null_hi95": 0.013711252906781615,
+                "positive_hits": 807,
+                "power": 0.024627685546875,
+                "power_lo95": 0.02297655915591503,
+                "power_hi95": 0.02636379307741943
+              },
+              "four_mode_center": {
+                "null_hits": 404,
+                "null_rate": 0.0123291015625,
+                "null_lo95": 0.011162424353282302,
+                "null_hi95": 0.01358337365415818,
+                "positive_hits": 771,
+                "power": 0.023529052734375,
+                "power_lo95": 0.021914959418084128,
+                "power_hi95": 0.025228346205496972
+              }
+            },
+            "mixture": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.005,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 435,
+                  "null_rate": 0.013275146484375,
+                  "null_lo95": 0.012063979496490412,
+                  "null_hi95": 0.014573686987065348
+                },
+                "n_point_estimates_above_1pct": 75,
+                "n_simultaneous_lower_above_1pct": 18,
+                "simultaneous_upper_for_max": 0.015502504839938789,
+                "min_median_max_power": [
+                  0.02008056640625,
+                  0.0234375,
+                  0.0299072265625
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.015,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 441,
+                  "null_rate": 0.013458251953125,
+                  "null_lo95": 0.01223866634459431,
+                  "null_hi95": 0.014765168885333847
+                },
+                "n_point_estimates_above_1pct": 32,
+                "n_simultaneous_lower_above_1pct": 10,
+                "simultaneous_upper_for_max": 0.01569975385562155,
+                "min_median_max_power": [
+                  0.021026611328125,
+                  0.0231781005859375,
+                  0.029541015625
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 403,
+                "null_rate": 0.012298583984375,
+                "null_lo95": 0.01113337091163498,
+                "null_hi95": 0.013551399182053666,
+                "positive_hits": 794,
+                "power": 0.02423095703125,
+                "power_lo95": 0.02259309934659658,
+                "power_hi95": 0.02595387475398709
+              },
+              "four_mode_center": {
+                "null_hits": 397,
+                "null_rate": 0.012115478515625,
+                "null_lo95": 0.010959090071067209,
+                "null_hi95": 0.01335951268397606,
+                "positive_hits": 765,
+                "power": 0.023345947265625,
+                "power_lo95": 0.021738115680215903,
+                "power_hi95": 0.025039015673834538
+              }
+            },
+            "envelope": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 0.995,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 258,
+                  "null_rate": 0.00787353515625,
+                  "null_lo95": 0.00694514827057705,
+                  "null_hi95": 0.008890677167181804
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.00962575072178783,
+                "min_median_max_power": [
+                  0.012054443359375,
+                  0.014251708984375,
+                  0.018951416015625
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.015,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 258,
+                  "null_rate": 0.00787353515625,
+                  "null_lo95": 0.00694514827057705,
+                  "null_hi95": 0.008890677167181804
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.00962575072178783,
+                "min_median_max_power": [
+                  0.0126953125,
+                  0.01409912109375,
+                  0.018402099609375
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 230,
+                "null_rate": 0.00701904296875,
+                "null_lo95": 0.0061437773232625266,
+                "null_hi95": 0.007983323815983278,
+                "positive_hits": 478,
+                "power": 0.01458740234375,
+                "power_lo95": 0.01331717024559894,
+                "power_hi95": 0.0159447096661647
+              },
+              "four_mode_center": {
+                "null_hits": 219,
+                "null_rate": 0.006683349609375,
+                "null_lo95": 0.005829852135197774,
+                "null_hi95": 0.007625969994030148,
+                "positive_hits": 462,
+                "power": 0.01409912109375,
+                "power_lo95": 0.012850530113673183,
+                "power_hi95": 0.015434897224100037
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "0010",
+      "mask": "none",
+      "family": "extended",
+      "reference_spin": 0.471626482505,
+      "tau_mf": 5.811072495317603,
+      "tau_seconds": 85.86715495644232,
+      "removed_per_channel": 0,
+      "available_whitened_coordinates": 384,
+      "union_rank": 100,
+      "max_template_row_error": 4.288884303697522e-12,
+      "max_basis_orthogonality_error": 1.0522485660580116e-13,
+      "max_direct_statistic_error": 3.693454431186183e-10,
+      "cross_term_ranks": [
+        98,
+        98
+      ],
+      "max_cross_term_coefficient_error": 5.511858946572023e-13,
+      "per_input_excitations": {
+        "4": {
+          "complex_fit_real_imag": [
+            [
+              0.05229040056021882,
+              0.13897162499222024
+            ],
+            [
+              0.012873438290636665,
+              -0.018794350336971265
+            ],
+            [
+              0.005497791894824834,
+              0.010880694671187938
+            ],
+            [
+              0.0015200705650388366,
+              -0.002880720463346498
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              -0.0013622079300489023,
+              0.0023205715259142267
+            ]
+          ],
+          "full_parent_snr": 307.277320796132
+        },
+        "9": {
+          "complex_fit_real_imag": [
+            [
+              0.0518072441045367,
+              0.13922783764959576
+            ],
+            [
+              0.015539004039176872,
+              -0.020418650386498656
+            ],
+            [
+              0.005497791894824834,
+              0.010880694671187938
+            ],
+            [
+              0.0015200705650388366,
+              -0.002880720463346498
+            ],
+            [
+              -0.0025246922747060906,
+              0.0016667041116692621
+            ],
+            [
+              -0.012963862896495188,
+              -0.03469060759567218
+            ],
+            [
+              0.027790575911622057,
+              0.03066512741651883
+            ],
+            [
+              -0.004717067408182761,
+              -0.0021869605888161676
+            ],
+            [
+              0.0003445097736532103,
+              0.0001942169278732239
+            ],
+            [
+              -0.0013622079300489023,
+              0.0023205715259142267
+            ]
+          ],
+          "full_parent_snr": 185.75913454885375
+        }
+      },
+      "n_calibration_strata": 154,
+      "n_holdout_strata": 64,
+      "nominal_quantile_rank": 16222,
+      "tolerance_rank": 16263,
+      "tolerance_error_bound": 0.0399763722653978,
+      "banks": {
+        "5x5": {
+          "thresholds": {
+            "published_central": 8.798516888709855,
+            "central": 9.268190741358158,
+            "mixture": 9.934887267123784,
+            "envelope": 13.374767506944135
+          },
+          "envelope_training_stratum": {
+            "excitation_modes": 9,
+            "mass_ratio": 1.03,
+            "spin_offset": 0.06,
+            "location": "edge_half"
+          },
+          "validation": {
+            "published_central": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.03,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 1516,
+                  "null_rate": 0.0462646484375,
+                  "null_lo95": 0.04401532274417656,
+                  "null_hi95": 0.04859483599621982
+                },
+                "n_point_estimates_above_1pct": 154,
+                "n_simultaneous_lower_above_1pct": 142,
+                "simultaneous_upper_for_max": 0.05046479847933671,
+                "min_median_max_power": [
+                  0.012176513671875,
+                  0.0172119140625,
+                  0.0631103515625
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.035,
+                  "spin_offset": 0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 1061,
+                  "null_rate": 0.032379150390625,
+                  "null_lo95": 0.030488936787633005,
+                  "null_hi95": 0.034352836641567054
+                },
+                "n_point_estimates_above_1pct": 64,
+                "n_simultaneous_lower_above_1pct": 60,
+                "simultaneous_upper_for_max": 0.03594358736421048,
+                "min_median_max_power": [
+                  0.01202392578125,
+                  0.0172271728515625,
+                  0.042236328125
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 571,
+                "null_rate": 0.017425537109375,
+                "null_lo95": 0.01603640986527514,
+                "null_hi95": 0.018901120578431335,
+                "positive_hits": 670,
+                "power": 0.02044677734375,
+                "power_lo95": 0.018941820093341222,
+                "power_hi95": 0.022037559335438037
+              },
+              "four_mode_center": {
+                "null_hits": 388,
+                "null_rate": 0.0118408203125,
+                "null_lo95": 0.010697799342293285,
+                "null_hi95": 0.013071552882917887,
+                "positive_hits": 491,
+                "power": 0.014984130859375,
+                "power_lo95": 0.01369659214395728,
+                "power_hi95": 0.016358656325726743
+              }
+            },
+            "central": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.03,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 1240,
+                  "null_rate": 0.037841796875,
+                  "null_lo95": 0.035801584396237957,
+                  "null_hi95": 0.03996444501141648
+                },
+                "n_point_estimates_above_1pct": 111,
+                "n_simultaneous_lower_above_1pct": 50,
+                "simultaneous_upper_for_max": 0.04167189238959301,
+                "min_median_max_power": [
+                  0.009735107421875,
+                  0.0136260986328125,
+                  0.052032470703125
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.035,
+                  "spin_offset": 0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 864,
+                  "null_rate": 0.0263671875,
+                  "null_lo95": 0.024659199852245007,
+                  "null_hi95": 0.028159812659087943
+                },
+                "n_point_estimates_above_1pct": 45,
+                "n_simultaneous_lower_above_1pct": 24,
+                "simultaneous_upper_for_max": 0.029608668484000664,
+                "min_median_max_power": [
+                  0.009429931640625,
+                  0.0136260986328125,
+                  0.03497314453125
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 451,
+                "null_rate": 0.013763427734375,
+                "null_lo95": 0.012529942409000678,
+                "null_hi95": 0.015084174495434761,
+                "positive_hits": 551,
+                "power": 0.016815185546875,
+                "power_lo95": 0.01545071601954712,
+                "power_hi95": 0.01826624193323957
+              },
+              "four_mode_center": {
+                "null_hits": 314,
+                "null_rate": 0.00958251953125,
+                "null_lo95": 0.008556106948079819,
+                "null_hi95": 0.010697212060757707,
+                "positive_hits": 405,
+                "power": 0.012359619140625,
+                "power_lo95": 0.011191479672049715,
+                "power_hi95": 0.013615346255881226
+              }
+            },
+            "mixture": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.03,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 946,
+                  "null_rate": 0.02886962890625,
+                  "null_lo95": 0.02708329254716605,
+                  "null_hi95": 0.030740114143952134
+                },
+                "n_point_estimates_above_1pct": 47,
+                "n_simultaneous_lower_above_1pct": 36,
+                "simultaneous_upper_for_max": 0.03224999432968866,
+                "min_median_max_power": [
+                  0.007049560546875,
+                  0.00994873046875,
+                  0.040618896484375
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.035,
+                  "spin_offset": 0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 641,
+                  "null_rate": 0.019561767578125,
+                  "null_lo95": 0.018089743577298128,
+                  "null_hi95": 0.02111979899521518
+                },
+                "n_point_estimates_above_1pct": 23,
+                "n_simultaneous_lower_above_1pct": 15,
+                "simultaneous_upper_for_max": 0.0223847342455411,
+                "min_median_max_power": [
+                  0.006866455078125,
+                  0.0100555419921875,
+                  0.026519775390625
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 336,
+                "null_rate": 0.01025390625,
+                "null_lo95": 0.009191470131885954,
+                "null_hi95": 0.011404447635191004,
+                "positive_hits": 408,
+                "power": 0.012451171875,
+                "power_lo95": 0.011278656822641923,
+                "power_hi95": 0.013711252906781615
+              },
+              "four_mode_center": {
+                "null_hits": 224,
+                "null_rate": 0.0068359375,
+                "null_lo95": 0.005972477873172429,
+                "null_hi95": 0.007788470643389053,
+                "positive_hits": 303,
+                "power": 0.009246826171875,
+                "power_lo95": 0.008238912536963258,
+                "power_hi95": 0.010343109318604162
+              }
+            },
+            "envelope": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.03,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 227,
+                  "null_rate": 0.006927490234375,
+                  "null_lo95": 0.006058107695789485,
+                  "null_hi95": 0.007885917005305403
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.008680572298183909,
+                "min_median_max_power": [
+                  0.001068115234375,
+                  0.002105712890625,
+                  0.01092529296875
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.025,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 150,
+                  "null_rate": 0.00457763671875,
+                  "null_lo95": 0.0038756995938833342,
+                  "null_hi95": 0.005369483318977342
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.006033540527407044,
+                "min_median_max_power": [
+                  0.00115966796875,
+                  0.0020294189453125,
+                  0.006988525390625
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 62,
+                "null_rate": 0.00189208984375,
+                "null_lo95": 0.0014509526702529381,
+                "null_hi95": 0.002424926605865157,
+                "positive_hits": 86,
+                "power": 0.00262451171875,
+                "power_lo95": 0.0020997903229211133,
+                "power_hi95": 0.0032402506900316135
+              },
+              "four_mode_center": {
+                "null_hits": 40,
+                "null_rate": 0.001220703125,
+                "null_lo95": 0.0008722269724066131,
+                "null_hi95": 0.0016618841543283352,
+                "positive_hits": 57,
+                "power": 0.001739501953125,
+                "power_lo95": 0.0013177398405454551,
+                "power_hi95": 0.00225314694063333
+              }
+            }
+          }
+        },
+        "9x9": {
+          "thresholds": {
+            "central": 9.069811493453312,
+            "mixture": 9.09385530243922,
+            "envelope": 10.572946014225273
+          },
+          "envelope_training_stratum": {
+            "excitation_modes": 9,
+            "mass_ratio": 1.01,
+            "spin_offset": 0.06,
+            "location": "edge_half"
+          },
+          "validation": {
+            "central": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.035,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 440,
+                  "null_rate": 0.013427734375,
+                  "null_lo95": 0.012209547715722217,
+                  "null_hi95": 0.014733259376077576
+                },
+                "n_point_estimates_above_1pct": 141,
+                "n_simultaneous_lower_above_1pct": 12,
+                "simultaneous_upper_for_max": 0.01580016172976052,
+                "min_median_max_power": [
+                  0.01031494140625,
+                  0.01300048828125,
+                  0.02093505859375
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.015,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 439,
+                  "null_rate": 0.013397216796875,
+                  "null_lo95": 0.012180430741052834,
+                  "null_hi95": 0.014701348218070348
+                },
+                "n_point_estimates_above_1pct": 54,
+                "n_simultaneous_lower_above_1pct": 5,
+                "simultaneous_upper_for_max": 0.01576715749933247,
+                "min_median_max_power": [
+                  0.01031494140625,
+                  0.0125579833984375,
+                  0.0205078125
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 366,
+                "null_rate": 0.01116943359375,
+                "null_lo95": 0.010059780063976145,
+                "null_hi95": 0.012366962370431998,
+                "positive_hits": 481,
+                "power": 0.014678955078125,
+                "power_lo95": 0.0134047075495403,
+                "power_hi95": 0.0160402573492756
+              },
+              "four_mode_center": {
+                "null_hits": 341,
+                "null_rate": 0.010406494140625,
+                "null_lo95": 0.009336041767008753,
+                "null_hi95": 0.011565012832256865,
+                "positive_hits": 417,
+                "power": 0.012725830078125,
+                "power_lo95": 0.011540287455580275,
+                "power_hi95": 0.01399887402918667
+              }
+            },
+            "mixture": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.035,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 435,
+                  "null_rate": 0.013275146484375,
+                  "null_lo95": 0.012063979496490412,
+                  "null_hi95": 0.014573686987065348
+                },
+                "n_point_estimates_above_1pct": 127,
+                "n_simultaneous_lower_above_1pct": 8,
+                "simultaneous_upper_for_max": 0.015635110949701127,
+                "min_median_max_power": [
+                  0.01007080078125,
+                  0.0128173828125,
+                  0.02069091796875
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.015,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 435,
+                  "null_rate": 0.013275146484375,
+                  "null_lo95": 0.012063979496490412,
+                  "null_hi95": 0.014573686987065348
+                },
+                "n_point_estimates_above_1pct": 48,
+                "n_simultaneous_lower_above_1pct": 5,
+                "simultaneous_upper_for_max": 0.015635110949701127,
+                "min_median_max_power": [
+                  0.010223388671875,
+                  0.0124969482421875,
+                  0.0201416015625
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 361,
+                "null_rate": 0.011016845703125,
+                "null_lo95": 0.009914919134697843,
+                "null_hi95": 0.012206685270999702,
+                "positive_hits": 476,
+                "power": 0.0145263671875,
+                "power_lo95": 0.013258819352653476,
+                "power_hi95": 0.015881003923229137
+              },
+              "four_mode_center": {
+                "null_hits": 338,
+                "null_rate": 0.01031494140625,
+                "null_lo95": 0.009249291459302228,
+                "null_hi95": 0.011468681009248973,
+                "positive_hits": 414,
+                "power": 0.01263427734375,
+                "power_lo95": 0.011453060892530703,
+                "power_hi95": 0.013903016616364177
+              }
+            },
+            "envelope": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.005,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 214,
+                  "null_rate": 0.00653076171875,
+                  "null_lo95": 0.005687343053749042,
+                  "null_hi95": 0.007463353458393219
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.008237749248245491,
+                "min_median_max_power": [
+                  0.004608154296875,
+                  0.0062408447265625,
+                  0.01031494140625
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.015,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 211,
+                  "null_rate": 0.006439208984375,
+                  "null_lo95": 0.005601895290758189,
+                  "null_hi95": 0.0073657262395909655
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.008135358694244373,
+                "min_median_max_power": [
+                  0.004638671875,
+                  0.006134033203125,
+                  0.01068115234375
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 183,
+                "null_rate": 0.005584716796875,
+                "null_lo95": 0.004806660949380531,
+                "null_hi95": 0.006452277035647873,
+                "positive_hits": 229,
+                "power": 0.006988525390625,
+                "power_lo95": 0.006115216406148446,
+                "power_hi95": 0.007950859226043274
+              },
+              "four_mode_center": {
+                "null_hits": 159,
+                "null_rate": 0.004852294921875,
+                "null_lo95": 0.00412881972360414,
+                "null_hi95": 0.005665562253680482,
+                "positive_hits": 210,
+                "power": 0.00640869140625,
+                "power_lo95": 0.00557342252053801,
+                "power_hi95": 0.007333174082910262
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "0010",
+      "mask": "tau",
+      "family": "core",
+      "reference_spin": 0.471626482505,
+      "tau_mf": 5.811072495317603,
+      "tau_seconds": 85.86715495644232,
+      "removed_per_channel": 12,
+      "available_whitened_coordinates": 360,
+      "union_rank": 58,
+      "max_template_row_error": 9.338131406827751e-13,
+      "max_basis_orthogonality_error": 6.052103262987885e-14,
+      "max_direct_statistic_error": 3.611040355622208e-10,
+      "cross_term_ranks": [
+        56,
+        56
+      ],
+      "max_cross_term_coefficient_error": 3.42916578625383e-13,
+      "per_input_excitations": {
+        "4": {
+          "complex_fit_real_imag": [
+            [
+              0.05229040056021882,
+              0.13897162499222024
+            ],
+            [
+              0.012873438290636665,
+              -0.018794350336971265
+            ],
+            [
+              0.005497791894824834,
+              0.010880694671187938
+            ],
+            [
+              0.0015200705650388366,
+              -0.002880720463346498
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              -0.0013622079300489023,
+              0.0023205715259142267
+            ]
+          ],
+          "full_parent_snr": 307.277320796132
+        }
+      },
+      "n_calibration_strata": 77,
+      "n_holdout_strata": 32,
+      "nominal_quantile_rank": 16222,
+      "tolerance_rank": 16261,
+      "tolerance_error_bound": 0.037484941616176874,
+      "banks": {
+        "5x5": {
+          "thresholds": {
+            "published_central": 9.207225808029762,
+            "central": 9.390682401850817,
+            "mixture": 9.813975501947418,
+            "envelope": 11.886378774559276
+          },
+          "envelope_training_stratum": {
+            "excitation_modes": 4,
+            "mass_ratio": 1.03,
+            "spin_offset": 0.06,
+            "location": "edge_half"
+          },
+          "validation": {
+            "published_central": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.03,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 686,
+                  "null_rate": 0.02093505859375,
+                  "null_lo95": 0.01941225473580775,
+                  "null_hi95": 0.022543587109612493
+                },
+                "n_point_estimates_above_1pct": 54,
+                "n_simultaneous_lower_above_1pct": 39,
+                "simultaneous_upper_for_max": 0.02368579831421484,
+                "min_median_max_power": [
+                  0.01251220703125,
+                  0.016021728515625,
+                  0.036895751953125
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.035,
+                  "spin_offset": 0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 627,
+                  "null_rate": 0.019134521484375,
+                  "null_lo95": 0.017678678927646664,
+                  "null_hi95": 0.020676460278335196
+                },
+                "n_point_estimates_above_1pct": 25,
+                "n_simultaneous_lower_above_1pct": 17,
+                "simultaneous_upper_for_max": 0.021772838388953497,
+                "min_median_max_power": [
+                  0.012420654296875,
+                  0.016082763671875,
+                  0.033416748046875
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 429,
+                "null_rate": 0.013092041015625,
+                "null_lo95": 0.01188935321915702,
+                "null_hi95": 0.01438214471996515,
+                "positive_hits": 591,
+                "power": 0.018035888671875,
+                "power_lo95": 0.01662255413966462,
+                "power_hi95": 0.019535549937820217
+              },
+              "four_mode_center": {
+                "null_hits": 332,
+                "null_rate": 0.0101318359375,
+                "null_lo95": 0.009075857174063657,
+                "null_hi95": 0.011275951318480092,
+                "positive_hits": 464,
+                "power": 0.01416015625,
+                "power_lo95": 0.012908838989308464,
+                "power_hi95": 0.01549864485471178
+              }
+            },
+            "central": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.03,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 640,
+                  "null_rate": 0.01953125,
+                  "null_lo95": 0.018060375573482373,
+                  "null_hi95": 0.02108813817293586
+                },
+                "n_point_estimates_above_1pct": 42,
+                "n_simultaneous_lower_above_1pct": 32,
+                "simultaneous_upper_for_max": 0.022194806185094257,
+                "min_median_max_power": [
+                  0.01116943359375,
+                  0.014678955078125,
+                  0.03369140625
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.035,
+                  "spin_offset": 0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 580,
+                  "null_rate": 0.0177001953125,
+                  "null_lo95": 0.016300120425690692,
+                  "null_hi95": 0.019186668017650874
+                },
+                "n_point_estimates_above_1pct": 20,
+                "n_simultaneous_lower_above_1pct": 12,
+                "simultaneous_upper_for_max": 0.020244866112675827,
+                "min_median_max_power": [
+                  0.01129150390625,
+                  0.0146026611328125,
+                  0.030487060546875
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 384,
+                "null_rate": 0.01171875,
+                "null_lo95": 0.010581721623527392,
+                "null_hi95": 0.012943519446773454,
+                "positive_hits": 549,
+                "power": 0.016754150390625,
+                "power_lo95": 0.015392172326002559,
+                "power_hi95": 0.018202728444508407
+              },
+              "four_mode_center": {
+                "null_hits": 301,
+                "null_rate": 0.009185791015625,
+                "null_lo95": 0.008181277690253428,
+                "null_hi95": 0.010278690312105416,
+                "positive_hits": 430,
+                "power": 0.01312255859375,
+                "power_lo95": 0.011918453339541113,
+                "power_hi95": 0.01441407267600003
+              }
+            },
+            "mixture": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.03,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 529,
+                  "null_rate": 0.016143798828125,
+                  "null_lo95": 0.014807002131991955,
+                  "null_hi95": 0.017567327527526953
+                },
+                "n_point_estimates_above_1pct": 30,
+                "n_simultaneous_lower_above_1pct": 14,
+                "simultaneous_upper_for_max": 0.018582195047456413,
+                "min_median_max_power": [
+                  0.009124755859375,
+                  0.012176513671875,
+                  0.028045654296875
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.035,
+                  "spin_offset": 0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 477,
+                  "null_rate": 0.014556884765625,
+                  "null_lo95": 0.013287994065140666,
+                  "null_hi95": 0.01591285752645171
+                },
+                "n_point_estimates_above_1pct": 12,
+                "n_simultaneous_lower_above_1pct": 3,
+                "simultaneous_upper_for_max": 0.016881216445308173,
+                "min_median_max_power": [
+                  0.0091552734375,
+                  0.012176513671875,
+                  0.025604248046875
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 317,
+                "null_rate": 0.009674072265625,
+                "null_lo95": 0.008642672555613599,
+                "null_hi95": 0.01079372776533064,
+                "positive_hits": 451,
+                "power": 0.013763427734375,
+                "power_lo95": 0.012529942409000678,
+                "power_hi95": 0.015084174495434761
+              },
+              "four_mode_center": {
+                "null_hits": 239,
+                "null_rate": 0.007293701171875,
+                "null_lo95": 0.006401017443145078,
+                "null_hi95": 0.008275314452771732,
+                "positive_hits": 335,
+                "power": 0.010223388671875,
+                "power_lo95": 0.009162563163852581,
+                "power_hi95": 0.011372327268420244
+              }
+            },
+            "envelope": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.03,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 205,
+                  "null_rate": 0.006256103515625,
+                  "null_lo95": 0.0054311338879383525,
+                  "null_hi95": 0.007170338601898688
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.007834571890182756,
+                "min_median_max_power": [
+                  0.00335693359375,
+                  0.0047607421875,
+                  0.011993408203125
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.035,
+                  "spin_offset": 0.0375,
+                  "location": "cell_quarter",
+                  "null_hits": 183,
+                  "null_rate": 0.005584716796875,
+                  "null_lo95": 0.004806660949380531,
+                  "null_hi95": 0.006452277035647873
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.007084385653306883,
+                "min_median_max_power": [
+                  0.003326416015625,
+                  0.004302978515625,
+                  0.010498046875
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 103,
+                "null_rate": 0.003143310546875,
+                "null_lo95": 0.002566374508702666,
+                "null_hi95": 0.0038109025961316927,
+                "positive_hits": 169,
+                "power": 0.005157470703125,
+                "power_lo95": 0.004410777635788962,
+                "power_hi95": 0.005993831977233459
+              },
+              "four_mode_center": {
+                "null_hits": 85,
+                "null_rate": 0.002593994140625,
+                "null_lo95": 0.00207249998822663,
+                "null_hi95": 0.0032065295728360504,
+                "positive_hits": 132,
+                "power": 0.0040283203125,
+                "power_lo95": 0.0033715208213522616,
+                "power_hi95": 0.004775284191924006
+              }
+            }
+          }
+        },
+        "9x9": {
+          "thresholds": {
+            "central": 9.346730411588485,
+            "mixture": 9.189070424098661,
+            "envelope": 10.434286286674148
+          },
+          "envelope_training_stratum": {
+            "excitation_modes": 4,
+            "mass_ratio": 1.04,
+            "spin_offset": 0.0525,
+            "location": "edge_quarter"
+          },
+          "validation": {
+            "central": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.035,
+                  "spin_offset": -0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 337,
+                  "null_rate": 0.010284423828125,
+                  "null_lo95": 0.009220379567324495,
+                  "null_hi95": 0.011436565545204676
+                },
+                "n_point_estimates_above_1pct": 3,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.012264585788846068,
+                "min_median_max_power": [
+                  0.010223388671875,
+                  0.01348876953125,
+                  0.019927978515625
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.025,
+                  "spin_offset": -0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 346,
+                  "null_rate": 0.01055908203125,
+                  "null_lo95": 0.00948067375270362,
+                  "null_hi95": 0.011725517935406911
+                },
+                "n_point_estimates_above_1pct": 3,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.012563380017136715,
+                "min_median_max_power": [
+                  0.010711669921875,
+                  0.013885498046875,
+                  0.02001953125
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 292,
+                "null_rate": 0.0089111328125,
+                "null_lo95": 0.007922066397223584,
+                "null_hi95": 0.00998865997194296,
+                "positive_hits": 434,
+                "power": 0.01324462890625,
+                "power_lo95": 0.012034870877181502,
+                "power_hi95": 0.014541767501424671
+              },
+              "four_mode_center": {
+                "null_hits": 285,
+                "null_rate": 0.008697509765625,
+                "null_lo95": 0.007720627302424806,
+                "null_hi95": 0.009762911970290361,
+                "positive_hits": 429,
+                "power": 0.013092041015625,
+                "power_lo95": 0.01188935321915702,
+                "power_hi95": 0.01438214471996515
+              }
+            },
+            "mixture": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.005,
+                  "spin_offset": -0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 367,
+                  "null_rate": 0.011199951171875,
+                  "null_lo95": 0.010088758805055663,
+                  "null_hi95": 0.012399011261165167
+                },
+                "n_point_estimates_above_1pct": 24,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.013259335782453306,
+                "min_median_max_power": [
+                  0.011138916015625,
+                  0.01470947265625,
+                  0.021087646484375
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.025,
+                  "spin_offset": -0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 368,
+                  "null_rate": 0.01123046875,
+                  "null_lo95": 0.010117739710582056,
+                  "null_hi95": 0.012431057996004712
+                },
+                "n_point_estimates_above_1pct": 9,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.013292435373042989,
+                "min_median_max_power": [
+                  0.01165771484375,
+                  0.0146942138671875,
+                  0.0216064453125
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 321,
+                "null_rate": 0.009796142578125,
+                "null_lo95": 0.00875813097211553,
+                "null_hi95": 0.010922377936781585,
+                "positive_hits": 469,
+                "power": 0.014312744140625,
+                "power_lo95": 0.013054637854646946,
+                "power_hi95": 0.015657987338168717
+              },
+              "four_mode_center": {
+                "null_hits": 303,
+                "null_rate": 0.009246826171875,
+                "null_lo95": 0.008238912536963258,
+                "null_hi95": 0.010343109318604162,
+                "positive_hits": 462,
+                "power": 0.01409912109375,
+                "power_lo95": 0.012850530113673183,
+                "power_hi95": 0.015434897224100037
+              }
+            },
+            "envelope": {
+              "calibration": {
+                "strata": 77,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.035,
+                  "spin_offset": -0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 203,
+                  "null_rate": 0.006195068359375,
+                  "null_lo95": 0.005374254217523088,
+                  "null_hi95": 0.007105168877842592
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.007766556304224173,
+                "min_median_max_power": [
+                  0.006134033203125,
+                  0.008087158203125,
+                  0.012786865234375
+                ]
+              },
+              "holdout": {
+                "strata": 32,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.025,
+                  "spin_offset": -0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 194,
+                  "null_rate": 0.00592041015625,
+                  "null_lo95": 0.005118558877844186,
+                  "null_hi95": 0.006811643837159098
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.0074600454719831654,
+                "min_median_max_power": [
+                  0.00616455078125,
+                  0.0082855224609375,
+                  0.012237548828125
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 169,
+                "null_rate": 0.005157470703125,
+                "null_lo95": 0.004410777635788962,
+                "null_hi95": 0.005993831977233459,
+                "positive_hits": 263,
+                "power": 0.008026123046875,
+                "power_lo95": 0.007088566091646883,
+                "power_hi95": 0.009052390515519274
+              },
+              "four_mode_center": {
+                "null_hits": 173,
+                "null_rate": 0.005279541015625,
+                "null_lo95": 0.004523756687046167,
+                "null_hi95": 0.006124945671155477,
+                "positive_hits": 259,
+                "power": 0.007904052734375,
+                "power_lo95": 0.006973824608809983,
+                "power_hi95": 0.008923027022585418
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "case": "0010",
+      "mask": "tau",
+      "family": "extended",
+      "reference_spin": 0.471626482505,
+      "tau_mf": 5.811072495317603,
+      "tau_seconds": 85.86715495644232,
+      "removed_per_channel": 12,
+      "available_whitened_coordinates": 360,
+      "union_rank": 101,
+      "max_template_row_error": 2.975245887536913e-12,
+      "max_basis_orthogonality_error": 1.2596521048457987e-13,
+      "max_direct_statistic_error": 4.738680559057684e-10,
+      "cross_term_ranks": [
+        99,
+        99
+      ],
+      "max_cross_term_coefficient_error": 4.250544102928509e-13,
+      "per_input_excitations": {
+        "4": {
+          "complex_fit_real_imag": [
+            [
+              0.05229040056021882,
+              0.13897162499222024
+            ],
+            [
+              0.012873438290636665,
+              -0.018794350336971265
+            ],
+            [
+              0.005497791894824834,
+              0.010880694671187938
+            ],
+            [
+              0.0015200705650388366,
+              -0.002880720463346498
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ],
+            [
+              -0.0013622079300489023,
+              0.0023205715259142267
+            ]
+          ],
+          "full_parent_snr": 307.277320796132
+        },
+        "9": {
+          "complex_fit_real_imag": [
+            [
+              0.0518072441045367,
+              0.13922783764959576
+            ],
+            [
+              0.015539004039176872,
+              -0.020418650386498656
+            ],
+            [
+              0.005497791894824834,
+              0.010880694671187938
+            ],
+            [
+              0.0015200705650388366,
+              -0.002880720463346498
+            ],
+            [
+              -0.0025246922747060906,
+              0.0016667041116692621
+            ],
+            [
+              -0.012963862896495188,
+              -0.03469060759567218
+            ],
+            [
+              0.027790575911622057,
+              0.03066512741651883
+            ],
+            [
+              -0.004717067408182761,
+              -0.0021869605888161676
+            ],
+            [
+              0.0003445097736532103,
+              0.0001942169278732239
+            ],
+            [
+              -0.0013622079300489023,
+              0.0023205715259142267
+            ]
+          ],
+          "full_parent_snr": 185.75913454885375
+        }
+      },
+      "n_calibration_strata": 154,
+      "n_holdout_strata": 64,
+      "nominal_quantile_rank": 16222,
+      "tolerance_rank": 16263,
+      "tolerance_error_bound": 0.0399763722653978,
+      "banks": {
+        "5x5": {
+          "thresholds": {
+            "published_central": 9.046895804567612,
+            "central": 8.745889413221839,
+            "mixture": 9.167263158526698,
+            "envelope": 11.090169406478203
+          },
+          "envelope_training_stratum": {
+            "excitation_modes": 9,
+            "mass_ratio": 0.99,
+            "spin_offset": 0.06,
+            "location": "edge_half"
+          },
+          "validation": {
+            "published_central": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 0.97,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 636,
+                  "null_rate": 0.0194091796875,
+                  "null_lo95": 0.017942913096396854,
+                  "null_hi95": 0.020961485367231414
+                },
+                "n_point_estimates_above_1pct": 117,
+                "n_simultaneous_lower_above_1pct": 47,
+                "simultaneous_upper_for_max": 0.022221930777525826,
+                "min_median_max_power": [
+                  0.008758544921875,
+                  0.0110626220703125,
+                  0.02752685546875
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.025,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 531,
+                  "null_rate": 0.016204833984375,
+                  "null_lo95": 0.01486549692626873,
+                  "null_hi95": 0.01763088978430419
+                },
+                "n_point_estimates_above_1pct": 54,
+                "n_simultaneous_lower_above_1pct": 23,
+                "simultaneous_upper_for_max": 0.01879232748933616,
+                "min_median_max_power": [
+                  0.00860595703125,
+                  0.0113525390625,
+                  0.023406982421875
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 368,
+                "null_rate": 0.01123046875,
+                "null_lo95": 0.010117739710582056,
+                "null_hi95": 0.012431057996004712,
+                "positive_hits": 392,
+                "power": 0.011962890625,
+                "power_lo95": 0.010813908949891387,
+                "power_hi95": 0.013199554549434118
+              },
+              "four_mode_center": {
+                "null_hits": 325,
+                "null_rate": 0.009918212890625,
+                "null_lo95": 0.008873631640363415,
+                "null_hi95": 0.011050986047326121,
+                "positive_hits": 328,
+                "power": 0.010009765625,
+                "power_lo95": 0.008960284404937112,
+                "power_hi95": 0.011147414988600514
+              }
+            },
+            "central": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 0.97,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 731,
+                  "null_rate": 0.022308349609375,
+                  "null_lo95": 0.020736508366698936,
+                  "null_hi95": 0.02396563642890611
+                },
+                "n_point_estimates_above_1pct": 154,
+                "n_simultaneous_lower_above_1pct": 109,
+                "simultaneous_upper_for_max": 0.02530839655510407,
+                "min_median_max_power": [
+                  0.009918212890625,
+                  0.0129241943359375,
+                  0.031585693359375
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.025,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 605,
+                  "null_rate": 0.018463134765625,
+                  "null_lo95": 0.01703311112688631,
+                  "null_hi95": 0.019979395123647267
+                },
+                "n_point_estimates_above_1pct": 64,
+                "n_simultaneous_lower_above_1pct": 44,
+                "simultaneous_upper_for_max": 0.02121157473236277,
+                "min_median_max_power": [
+                  0.010223388671875,
+                  0.0133514404296875,
+                  0.026458740234375
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 421,
+                "null_rate": 0.012847900390625,
+                "null_lo95": 0.011656614585527733,
+                "null_hi95": 0.014126658954106992,
+                "positive_hits": 445,
+                "power": 0.013580322265625,
+                "power_lo95": 0.01235515729159935,
+                "power_hi95": 0.014892790544750713
+              },
+              "four_mode_center": {
+                "null_hits": 364,
+                "null_rate": 0.0111083984375,
+                "null_lo95": 0.01000182911033796,
+                "null_hi95": 0.01230285808633762,
+                "positive_hits": 385,
+                "power": 0.011749267578125,
+                "power_lo95": 0.010610738036855355,
+                "power_hi95": 0.012975530810829722
+              }
+            },
+            "mixture": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 0.97,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 592,
+                  "null_rate": 0.01806640625,
+                  "null_lo95": 0.016651872769302977,
+                  "null_hi95": 0.01956726001814349
+                },
+                "n_point_estimates_above_1pct": 94,
+                "n_simultaneous_lower_above_1pct": 31,
+                "simultaneous_upper_for_max": 0.020787357752349533,
+                "min_median_max_power": [
+                  0.008331298828125,
+                  0.0103607177734375,
+                  0.02569580078125
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.025,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 501,
+                  "null_rate": 0.015289306640625,
+                  "null_lo95": 0.01398861740910685,
+                  "null_hi95": 0.016676915046800373
+                },
+                "n_point_estimates_above_1pct": 36,
+                "n_simultaneous_lower_above_1pct": 11,
+                "simultaneous_upper_for_max": 0.01780819860137112,
+                "min_median_max_power": [
+                  0.008270263671875,
+                  0.01068115234375,
+                  0.021759033203125
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 348,
+                "null_rate": 0.0106201171875,
+                "null_lo95": 0.009538543154510372,
+                "null_hi95": 0.011789703438946067,
+                "positive_hits": 365,
+                "power": 0.011138916015625,
+                "power_lo95": 0.010030803496123538,
+                "power_hi95": 0.012334911315083288
+              },
+              "four_mode_center": {
+                "null_hits": 310,
+                "null_rate": 0.00946044921875,
+                "null_lo95": 0.008440724399713688,
+                "null_hi95": 0.010568486369820702,
+                "positive_hits": 314,
+                "power": 0.00958251953125,
+                "power_lo95": 0.008556106948079819,
+                "power_hi95": 0.010697212060757707
+              }
+            },
+            "envelope": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 0.97,
+                  "spin_offset": 0.06,
+                  "location": "edge_half",
+                  "null_hits": 221,
+                  "null_rate": 0.006744384765625,
+                  "null_lo95": 0.005886888652736408,
+                  "null_hi95": 0.007690983941418372
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.008476364022172275,
+                "min_median_max_power": [
+                  0.002777099609375,
+                  0.0039520263671875,
+                  0.010467529296875
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.025,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 189,
+                  "null_rate": 0.005767822265625,
+                  "null_lo95": 0.004976699655140339,
+                  "null_hi95": 0.006648382059051646
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.007381979625400504,
+                "min_median_max_power": [
+                  0.002593994140625,
+                  0.00390625,
+                  0.0089111328125
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 124,
+                "null_rate": 0.0037841796875,
+                "null_lo95": 0.0031484399658831103,
+                "null_hi95": 0.00451020772123094,
+                "positive_hits": 146,
+                "power": 0.00445556640625,
+                "power_lo95": 0.0037634118057277123,
+                "power_hi95": 0.00523768462724788
+              },
+              "four_mode_center": {
+                "null_hits": 117,
+                "null_rate": 0.003570556640625,
+                "null_lo95": 0.002953815414128928,
+                "null_hi95": 0.0042777012029737715,
+                "positive_hits": 132,
+                "power": 0.0040283203125,
+                "power_lo95": 0.0033715208213522616,
+                "power_hi95": 0.004775284191924006
+              }
+            }
+          }
+        },
+        "9x9": {
+          "thresholds": {
+            "central": 8.678078316739882,
+            "mixture": 8.912228426247307,
+            "envelope": 10.079403958264123
+          },
+          "envelope_training_stratum": {
+            "excitation_modes": 9,
+            "mass_ratio": 0.995,
+            "spin_offset": 0.06,
+            "location": "edge_quarter"
+          },
+          "validation": {
+            "central": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.04,
+                  "spin_offset": 0.06,
+                  "location": "corner",
+                  "null_hits": 497,
+                  "null_rate": 0.015167236328125,
+                  "null_lo95": 0.013871790691472341,
+                  "null_hi95": 0.01654962812143297
+                },
+                "n_point_estimates_above_1pct": 151,
+                "n_simultaneous_lower_above_1pct": 86,
+                "simultaneous_upper_for_max": 0.017676820216694002,
+                "min_median_max_power": [
+                  0.009368896484375,
+                  0.01202392578125,
+                  0.02215576171875
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.04,
+                  "spin_offset": 0.0225,
+                  "location": "edge_quarter",
+                  "null_hits": 474,
+                  "null_rate": 0.01446533203125,
+                  "null_lo95": 0.01320047434986257,
+                  "null_hi95": 0.0158172923080784
+                },
+                "n_point_estimates_above_1pct": 62,
+                "n_simultaneous_lower_above_1pct": 33,
+                "simultaneous_upper_for_max": 0.01692061617261827,
+                "min_median_max_power": [
+                  0.009368896484375,
+                  0.0123138427734375,
+                  0.021331787109375
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 374,
+                "null_rate": 0.01141357421875,
+                "null_lo95": 0.010291670112869411,
+                "null_hi95": 0.012623293612344112,
+                "positive_hits": 426,
+                "power": 0.01300048828125,
+                "power_lo95": 0.01180206318609707,
+                "power_hi95": 0.014286350558736005
+              },
+              "four_mode_center": {
+                "null_hits": 379,
+                "null_rate": 0.011566162109375,
+                "null_lo95": 0.010436670072228944,
+                "null_hi95": 0.01278343222680823,
+                "positive_hits": 384,
+                "power": 0.01171875,
+                "power_lo95": 0.010581721623527392,
+                "power_hi95": 0.012943519446773454
+              }
+            },
+            "mixture": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.04,
+                  "spin_offset": 0.06,
+                  "location": "corner",
+                  "null_hits": 439,
+                  "null_rate": 0.013397216796875,
+                  "null_lo95": 0.012180430741052834,
+                  "null_hi95": 0.014701348218070348
+                },
+                "n_point_estimates_above_1pct": 111,
+                "n_simultaneous_lower_above_1pct": 34,
+                "simultaneous_upper_for_max": 0.01576715749933247,
+                "min_median_max_power": [
+                  0.00823974609375,
+                  0.010528564453125,
+                  0.019775390625
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.04,
+                  "spin_offset": 0.0225,
+                  "location": "edge_quarter",
+                  "null_hits": 428,
+                  "null_rate": 0.0130615234375,
+                  "null_lo95": 0.01186025481615271,
+                  "null_hi95": 0.01435021505235593
+                },
+                "n_point_estimates_above_1pct": 47,
+                "n_simultaneous_lower_above_1pct": 13,
+                "simultaneous_upper_for_max": 0.015403913861151603,
+                "min_median_max_power": [
+                  0.008392333984375,
+                  0.01092529296875,
+                  0.01947021484375
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 337,
+                "null_rate": 0.010284423828125,
+                "null_lo95": 0.009220379567324495,
+                "null_hi95": 0.011436565545204676,
+                "positive_hits": 376,
+                "power": 0.011474609375,
+                "power_lo95": 0.01034966384065453,
+                "power_hi95": 0.01268735528997893
+              },
+              "four_mode_center": {
+                "null_hits": 344,
+                "null_rate": 0.010498046875,
+                "null_lo95": 0.00942281379999776,
+                "null_hi95": 0.011661323022369373,
+                "positive_hits": 341,
+                "power": 0.010406494140625,
+                "power_lo95": 0.009336041767008753,
+                "power_hi95": 0.011565012832256865
+              }
+            },
+            "envelope": {
+              "calibration": {
+                "strata": 154,
+                "worst": {
+                  "excitation_modes": 4,
+                  "mass_ratio": 1.04,
+                  "spin_offset": 0.06,
+                  "location": "corner",
+                  "null_hits": 270,
+                  "null_rate": 0.00823974609375,
+                  "null_lo95": 0.00728949967495871,
+                  "null_hi95": 0.00927864138590505
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.010136405967132292,
+                "min_median_max_power": [
+                  0.004241943359375,
+                  0.0059814453125,
+                  0.012115478515625
+                ]
+              },
+              "holdout": {
+                "strata": 64,
+                "worst": {
+                  "excitation_modes": 9,
+                  "mass_ratio": 1.025,
+                  "spin_offset": 0.06,
+                  "location": "edge_quarter",
+                  "null_hits": 251,
+                  "null_rate": 0.007659912109375,
+                  "null_lo95": 0.006744517435327093,
+                  "null_hi95": 0.008664125232579954
+                },
+                "n_point_estimates_above_1pct": 0,
+                "n_simultaneous_lower_above_1pct": 0,
+                "simultaneous_upper_for_max": 0.009494688446967667,
+                "min_median_max_power": [
+                  0.0045166015625,
+                  0.00604248046875,
+                  0.011322021484375
+                ]
+              },
+              "mixture": {
+                "n_test": 32768,
+                "null_hits": 187,
+                "null_rate": 0.005706787109375,
+                "null_lo95": 0.004919996337176128,
+                "null_hi95": 0.006583037283381554,
+                "positive_hits": 194,
+                "power": 0.00592041015625,
+                "power_lo95": 0.005118558877844186,
+                "power_hi95": 0.006811643837159098
+              },
+              "four_mode_center": {
+                "null_hits": 185,
+                "null_rate": 0.005645751953125,
+                "null_lo95": 0.00486331664118318,
+                "null_hi95": 0.006517669068012038,
+                "positive_hits": 206,
+                "power": 0.00628662109375,
+                "power_lo95": 0.005459581464882602,
+                "power_hi95": 0.007202915776833216
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "background": "nine modes plus local mass and spin tangents",
+  "reference": "complete unmodified numerical-strain network SNR 200",
+  "12": {
+    "none": {
+      "n": 120,
+      "median_retention": 1.0,
+      "median_controlled_power": 0.019069964771451897,
+      "n_power_at_least_80pct": 6,
+      "n_negative_hybrid_mean_change": 16
+    },
+    "tau": {
+      "n": 120,
+      "median_retention": 0.7679606636199776,
+      "median_controlled_power": 0.01756773662914854,
+      "n_power_at_least_80pct": 4,
+      "n_negative_hybrid_mean_change": 14
+    },
+    "190s": {
+      "n": 120,
+      "median_retention": 0.43768000329611984,
+      "median_controlled_power": 0.014119143440453672,
+      "n_power_at_least_80pct": 0,
+      "n_negative_hybrid_mean_change": 19
+    }
+  },
+  "16": {
+    "none": {
+      "n": 120,
+      "median_retention": 1.0,
+      "median_controlled_power": 0.015762422975823587,
+      "n_power_at_least_80pct": 4,
+      "n_negative_hybrid_mean_change": 24
+    },
+    "tau": {
+      "n": 120,
+      "median_retention": 0.7638555535589726,
+      "median_controlled_power": 0.014779949377805851,
+      "n_power_at_least_80pct": 4,
+      "n_negative_hybrid_mean_change": 18
+    },
+    "190s": {
+      "n": 120,
+      "median_retention": 0.43832125564041824,
+      "median_controlled_power": 0.012510654021399104,
+      "n_power_at_least_80pct": 0,
+      "n_negative_hybrid_mean_change": 27
+    }
+  },
+  "20": {
+    "none": {
+      "n": 120,
+      "median_retention": 1.0,
+      "median_controlled_power": 0.015096055024501728,
+      "n_power_at_least_80pct": 2,
+      "n_negative_hybrid_mean_change": 30
+    },
+    "tau": {
+      "n": 120,
+      "median_retention": 0.7628229889257301,
+      "median_controlled_power": 0.013718708868340807,
+      "n_power_at_least_80pct": 2,
+      "n_negative_hybrid_mean_change": 28
+    },
+    "190s": {
+      "n": 120,
+      "median_retention": 0.43867300278118854,
+      "median_controlled_power": 0.012207672251149866,
+      "n_power_at_least_80pct": 0,
+      "n_negative_hybrid_mean_change": 33
+    }
+  },
+  "same_window": {
+    "none": {
+      "n": 120,
+      "median_retention": 1.0,
+      "median_controlled_power": 0.015404612196220689,
+      "n_power_at_least_80pct": 6,
+      "n_negative_hybrid_mean_change": 20
+    },
+    "tau": {
+      "n": 120,
+      "median_retention": 0.7786485887768785,
+      "median_controlled_power": 0.014644145327293256,
+      "n_power_at_least_80pct": 4,
+      "n_negative_hybrid_mean_change": 17
+    },
+    "190s": {
+      "n": 120,
+      "median_retention": 0.43569251325792807,
+      "median_controlled_power": 0.012273215525297117,
+      "n_power_at_least_80pct": 0,
+      "n_negative_hybrid_mean_change": 22
+    }
+  },
+  "tau_negative_for_k_of_three_fits": {
+    "0": 91,
+    "1": 11,
+    "2": 5,
+    "3": 13
+  }
+}

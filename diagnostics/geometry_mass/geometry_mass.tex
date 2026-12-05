@@ -1,0 +1,39 @@
+\subsection{Geometry, isotropic orientation, and remnant-mass tables}
+\label{app:geommass}
+
+\begin{table*}[t]
+\caption{\label{tab:geommass}Robustness of the nine-mode plus local-tangent two-channel LISA \(A,E\) model across viewing geometry and remnant mass for shared gaps starting at \(3\qtime\). Panel (a) fixes \(M_{f,z}=3\times10^6\Msun\) and the 190-s gap, reporting the inclination ladder on the two reference skies (\(N=60\) per row, nesting the 120-configuration baseline at \(60^\circ,90^\circ\)) together with 600 paired isotropic draws of \((\cos\iota,\varphi_0,\phi,\sin\beta,\psi)\) and their \(\sin\iota\ge1/2\) subset. Panel (b) scans \(M_{f,z}\in\{1,2,3,5,10\}\times10^6\Msun\) on the 120 reference configurations (\(\qtime/M\in[5.81,7.09]\)); \(\Delta\eta_\perp^{\rm Gal}\) gives the median configuration-wise paired shift (percentage points) upon adding the 4-yr Galactic confusion foreground~\cite{Robson2019}. Entries other than counts are ensemble medians, with \(\lambda_F\) normalized to complete NR network SNR 200. At \(10^6\Msun\), the maximum TDI-2 delay is \(14.41M\), so \(t_0=12M\) samples strain \(2.41M\) before \(|h_{22}|\) peak in normalizing \(\lambda_F\); dimensionless ratios \(\eta_Q,\eta_\perp,f_{\rm refit}\) depend solely on the damped modal design and covariance.}
+\begin{ruledtabular}\begin{tabular}{lrrrrrrr}
+\multicolumn{8}{l}{\textit{(a) Viewing geometry and isotropic orientations (shared 190-s gap, \(M_{f,z}=3\times10^6\Msun\))}}\\
+Geometry ensemble & \(N\) & \(\eta_Q\) (\%) & \(\eta_\perp\) (\%) & \(f_{\rm refit}\) (\%) & \(f_{\rm refit}>1/2\) & \(\lambda_F\) & \(\eta_\perp^{-1/2}\)\\
+\colrule
+\(\iota=15^\circ\) (ref.\ skies) & 60 & 97.45 & 47.04 & 81.17 & 60/60 & 0.0003 & 1.458\\
+\(\iota=30^\circ\) (ref.\ skies) & 60 & 97.45 & 55.33 & 75.51 & 60/60 & 0.0069 & 1.344\\
+\(\iota=45^\circ\) (ref.\ skies) & 60 & 97.45 & 46.22 & 60.59 & 58/60 & 0.1885 & 1.471\\
+\(\iota=60^\circ\) (ref.\ skies) & 60 & 97.46 & 42.35 & 49.24 & 29/60 & 0.6759 & 1.537\\
+\(\iota=75^\circ\) (ref.\ skies) & 60 & 97.52 & 42.28 & 55.28 & 47/60 & 0.9536 & 1.538\\
+\(\iota=90^\circ\) (ref.\ skies) & 60 & 97.52 & 44.42 & 83.43 & 60/60 & 0.0661 & 1.500\\
+\colrule
+Isotropic (all draws) & 600 & 97.51 & 46.74 & 63.18 & 487/600 & 0.1588 & 1.463\\
+Isotropic (\(\sin\iota\ge 1/2\)) & 520 & 97.51 & 46.04 & 60.38 & 407/520 & 0.2833 & 1.474\\
+\end{tabular}\end{ruledtabular}
+\smallskip
+\begin{ruledtabular}\begin{tabular}{lrrrrrrr}
+\multicolumn{8}{l}{\textit{(b) Two-channel remnant-mass scaling and Galactic confusion foreground (\(N=120\) per mass)}}\\
+Gap width & \(M_{f,z}\) (\(10^6\Msun\)) & Width (\(M\)) & \(\eta_Q\) (\%) & \(\eta_\perp\) (\%) & \(f_{\rm refit}\) (\%) & \(f_{\rm refit}>1/2\) & \(\Delta\eta_\perp^{\rm Gal}\) (pp)\\
+\colrule
+\(\tau_Q\) & 1 & \(\tau_Q\) & 78.92 & 80.73 & 55.72 & 74/120 & +0.26\\
+ & 2 & \(\tau_Q\) & 94.47 & 80.65 & 69.40 & 93/120 & +0.75\\
+ & 3 & \(\tau_Q\) & 97.52 & 77.86 & 75.00 & 98/120 & +0.88\\
+ & 5 & \(\tau_Q\) & 99.04 & 74.66 & 75.58 & 110/120 & +0.72\\
+ & 10 & \(\tau_Q\) & 99.59 & 73.12 & 73.26 & 112/120 & +2.10\\
+\colrule
+190 s & 1 & 38.57 & 70.04 & 2.09 & 27.95 & 4/120 & +0.00\\
+ & 2 & 19.29 & 94.44 & 10.11 & 53.42 & 62/120 & +0.08\\
+ & 3 & 12.86 & 97.49 & 43.57 & 68.65 & 89/120 & +0.01\\
+ & 5 & 7.71 & 99.03 & 68.54 & 73.82 & 111/120 & +1.08\\
+ & 10 & 3.86 & 99.62 & 85.97 & 65.50 & 92/120 & +0.90\\
+\end{tabular}\end{ruledtabular}
+\end{table*}
+
+Table~\ref{tab:geommass} lists the numerical summaries supporting Fig.~\ref{fig:geommass} and Sec.~\ref{sec:robustness}. For arbitrary \((\iota,\varphi_0,\phi,\beta,\psi)\) and \(M_{f,z}\), directional QR fits agree with Eq.~\eqref{eq:decomp} within \(1.2\times10^{-11}\,\lambda_F\) across all 3\,120 evaluated configurations, and all 240 overlapping \(3\times10^6\Msun\) baseline cells match the reference records identically. On the paired \(\qtime\)-wide gap, the 600 isotropic draws retain median \(\eta_\perp=81.38\%\) with median \(f_{\rm refit}=68.57\%\) (\(454/600\) above \(1/2\); \(79.88\%\), \(69.95\%\), and \(405/520\) for \(\sin\iota\ge1/2\)). For the 4-yr Galactic foreground mapped via the sky-averaged TDI-2 \(A_2\) response fit~\cite{Robson2019}, the difference between ensemble medians can differ slightly from the median paired shift (for example, at \(3\times10^6\Msun\) and 190 s the ensemble median shifts from \(43.57\%\) to \(43.10\%\), or \(-0.47\) pp, while the median paired shift is \(+0.01\) pp). Across \(10^6\)--\(10^7\Msun\), median paired shifts in \(f_{\rm refit}\) (rounded to two decimals) span \(-0.30\) to \(+1.32\) pp for 190-s gaps (\(88/120\) above \(1/2\) at \(3\times10^6\Msun\) and \(95/120\) at \(10^7\Msun\)) and \(-1.57\) to \(+1.26\) pp for \(\qtime\)-wide gaps.

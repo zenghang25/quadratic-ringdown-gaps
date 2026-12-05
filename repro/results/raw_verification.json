@@ -1,0 +1,686 @@
+{
+  "raw_files": 42,
+  "extracts": 15,
+  "checksums": [
+    {
+      "source": "https://zenodo.org/api/records/1215528/files/SXS:BBH:0305/Lev6/rhOverM_Asymptotic_GeometricUnits_CoM.h5/content",
+      "md5": "287f9cf45c3fede8db7154fcd9ffd51c"
+    },
+    {
+      "source": "https://zenodo.org/api/records/1215528/files/SXS:BBH:0305/Lev6/metadata.json/content",
+      "md5": "a12bdea8cdc64fdde6917c34674413c8"
+    },
+    {
+      "source": "https://zenodo.org/records/15086488/files/SXS_BBH_2420_rhOverM_BondiCce_R0207_superrest_mass_aspect_contribution.h5?download=1",
+      "md5": "9b33b4f9284a48ce6219c370dd87f31d"
+    },
+    {
+      "source": "https://zenodo.org/records/15086488/files/SXS_BBH_2420_metadata.txt?download=1",
+      "md5": "e2e7b67609fcd2bacd401ae5fb644eef"
+    },
+    {
+      "source": "https://zenodo.org/records/15086488/files/SXS_BBH_2423_rhOverM_BondiCce_R0219_superrest_mass_aspect_contribution.h5?download=1",
+      "md5": "3dcac6661afeedc78f0a107eb5061448"
+    },
+    {
+      "source": "https://zenodo.org/records/15086488/files/SXS_BBH_2423_metadata.txt?download=1",
+      "md5": "3ba479c44dd418a10c593a94858db24c"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783245/files/Lev5/rhOverM_BondiCce_R0292_CoM.h5/content",
+      "md5": "9416659d1d9fbf6477019fcfcfb1e87d"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783245/files/Lev5/rhOverM_BondiCce_R0292_CoM.json/content",
+      "md5": "2eb99891af28ceb4f648037e06807ca3"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783245/files/Lev5/metadata.json/content",
+      "md5": "cb414e8e5425644b737f708eb1325067"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783245/files/Lev4/rhOverM_BondiCce_R0292_CoM.h5/content",
+      "md5": "d5d90195f7053d93651046c2567d18d6"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783245/files/Lev4/rhOverM_BondiCce_R0292_CoM.json/content",
+      "md5": "456c48ccd450f298772191e3087035e5"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783245/files/Lev4/metadata.json/content",
+      "md5": "e6b073b3e175458e165e9567eac02f7d"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783515/files/Lev5/rhOverM_BondiCce_R0261_CoM.h5/content",
+      "md5": "4981bf81a4c62073c55e31461023d96e"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783515/files/Lev5/rhOverM_BondiCce_R0261_CoM.json/content",
+      "md5": "9da27830cdff65fdb0b1fe51570786cb"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783515/files/Lev5/metadata.json/content",
+      "md5": "941bc7fbe3b7f72bea9b2595b8fb6b10"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783526/files/Lev5/rhOverM_BondiCce_R0250_CoM.h5/content",
+      "md5": "a7346fb7a537a5d3929917eeadce61bc"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783526/files/Lev5/rhOverM_BondiCce_R0250_CoM.json/content",
+      "md5": "923f5aa6dc7d9c2f48493615ef5a7b0f"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783526/files/Lev5/metadata.json/content",
+      "md5": "ecc0330f7b56a0a4532680180f0364d6"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783534/files/Lev5/rhOverM_BondiCce_R0236_CoM.h5/content",
+      "md5": "81baf0418a63b89fd2a48d41ed0646b9"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783534/files/Lev5/rhOverM_BondiCce_R0236_CoM.json/content",
+      "md5": "b83ec19764939b0b9bf2649aa86319cd"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783534/files/Lev5/metadata.json/content",
+      "md5": "5cafb7daf8a6f8c194db1127489f2d09"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783547/files/Lev5/rhOverM_BondiCce_R0274_CoM.h5/content",
+      "md5": "18fc4e37c55cdc2d93d1f2be061da0d1"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783547/files/Lev5/rhOverM_BondiCce_R0274_CoM.json/content",
+      "md5": "0de43bf11ddfcef4f4cb934e56b08286"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783547/files/Lev5/metadata.json/content",
+      "md5": "878f1dc8bbcea4f26a49ccb493eb65b4"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783566/files/Lev5/rhOverM_BondiCce_R0273_CoM.h5/content",
+      "md5": "61134bae97815bd553e4765114e50bba"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783566/files/Lev5/rhOverM_BondiCce_R0273_CoM.json/content",
+      "md5": "6e13b514a08d9069b20ff03c132ed970"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783566/files/Lev5/metadata.json/content",
+      "md5": "9f095253d9348178431f08056624264c"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783575/files/Lev5/rhOverM_BondiCce_R0270_CoM.h5/content",
+      "md5": "d0f0b7e6809d5aa21786630fd7827a1e"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783575/files/Lev5/rhOverM_BondiCce_R0270_CoM.json/content",
+      "md5": "8d05b383d44dbc017b5c660b8b0ce768"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783575/files/Lev5/metadata.json/content",
+      "md5": "fd8181068f4b88ec82fe9956f6165a80"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783609/files/Lev5/rhOverM_BondiCce_R0235_CoM.h5/content",
+      "md5": "3c4dfcf23192b4435f2a4759e3fb60e2"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783609/files/Lev5/rhOverM_BondiCce_R0235_CoM.json/content",
+      "md5": "0648b36148507e92ae0f492c0758ff1e"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783609/files/Lev5/metadata.json/content",
+      "md5": "191f3a2e7ef8656454f498fd076f5b8b"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783609/files/Lev4/rhOverM_BondiCce_R0235_CoM.h5/content",
+      "md5": "56e2b7fbd0c33e06c8cce9c7dd22a691"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783609/files/Lev4/rhOverM_BondiCce_R0235_CoM.json/content",
+      "md5": "532d621e22e2d6d5c9785812c6276dd1"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783609/files/Lev4/metadata.json/content",
+      "md5": "ce7de00348fa43cc226e82609f82108f"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783616/files/Lev5/rhOverM_BondiCce_R0222_CoM.h5/content",
+      "md5": "954f62f620a88fe651543ef58a15d475"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783616/files/Lev5/rhOverM_BondiCce_R0222_CoM.json/content",
+      "md5": "68a61886d6a38097e9da72b032a91718"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783616/files/Lev5/metadata.json/content",
+      "md5": "e6fbdf0fe3d995f6bec21d380e5e6717"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783631/files/Lev5/rhOverM_BondiCce_R0223_CoM.h5/content",
+      "md5": "0af70767c8277e296ea4f8471169edda"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783631/files/Lev5/rhOverM_BondiCce_R0223_CoM.json/content",
+      "md5": "edf34c980f9835cdac7111f9d958e103"
+    },
+    {
+      "source": "https://zenodo.org/api/records/10783631/files/Lev5/metadata.json/content",
+      "md5": "7f92c2ba697751c03bf55daaefb1e22d"
+    }
+  ],
+  "waveforms": [
+    {
+      "extract": "sxs_0305.npz",
+      "supplied_sha256": "2f5bbff48f9bc459c224c4871dd4eae101586cc18ed47852836fc237a2f6a8da",
+      "arrays": {
+        "t": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "omega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "domega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "spin": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "remnant": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h22": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h44": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        }
+      }
+    },
+    {
+      "extract": "sxs_2420.npz",
+      "supplied_sha256": "eaef59f9dc9df83331b2bb52db84b45077f04fe2ac24150ff9a0a538e99bdc32",
+      "arrays": {
+        "t": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "omega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "domega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "spin": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "remnant": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h22": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h44": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        }
+      }
+    },
+    {
+      "extract": "sxs_2423.npz",
+      "supplied_sha256": "42ed2b24340747f30b4828aa3b06b1ba776c7ce1bf16711e773021b552b4968f",
+      "arrays": {
+        "t": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "omega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "domega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "spin": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "remnant": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h22": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h44": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        }
+      }
+    },
+    {
+      "extract": "ext_0001_high.npz",
+      "supplied_sha256": "2c4dba00f6dcc18e1f8f13ecb277dde400d21e0c5a9356c806040c1975ee1963",
+      "arrays": {
+        "t": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "modes": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "omega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "domega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "spin": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "remnant": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        }
+      }
+    },
+    {
+      "extract": "ext_0001_lower.npz",
+      "supplied_sha256": "83e0b7d6f1fa59f2a9e427fb0690bbc4d7861578520bf3e0b4dab582902f0ec1",
+      "arrays": {
+        "t": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "modes": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "omega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "domega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "spin": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "remnant": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        }
+      }
+    },
+    {
+      "extract": "ext_0002_high.npz",
+      "supplied_sha256": "ad9843a7f637de789006d6ce46a914f6337988a4730114c3e93fa8fa6fcaa806",
+      "arrays": {
+        "t": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "modes": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "omega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "domega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "spin": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "remnant": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        }
+      }
+    },
+    {
+      "extract": "ext_0003_high.npz",
+      "supplied_sha256": "b83e1a37dbd9853787a4b85c5578abc1205c54e9342356c43331603697f7ce25",
+      "arrays": {
+        "t": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "modes": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "omega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "domega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "spin": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "remnant": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        }
+      }
+    },
+    {
+      "extract": "ext_0004_high.npz",
+      "supplied_sha256": "e5fc503021d031dd425e442e2bf7d7539bb59e3151df55bc79fa2d107695eccd",
+      "arrays": {
+        "t": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "modes": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "omega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "domega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "spin": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "remnant": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        }
+      }
+    },
+    {
+      "extract": "ext_0005_high.npz",
+      "supplied_sha256": "da25d6e91beb4e033bc76e780a6d354b64eb5efea1fa9a221040b9a6106e953b",
+      "arrays": {
+        "t": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "modes": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "omega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "domega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "spin": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "remnant": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        }
+      }
+    },
+    {
+      "extract": "ext_0006_high.npz",
+      "supplied_sha256": "b3bdf9907b1ae410fc0f521453db8763febc1872c2248631ba0a1fdedf8ff90c",
+      "arrays": {
+        "t": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "modes": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "omega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "domega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "spin": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "remnant": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        }
+      }
+    },
+    {
+      "extract": "ext_0007_high.npz",
+      "supplied_sha256": "503e326318b1e5be057cddb01c49c94d66324a9e5b42c134b4b499dc49fc28d3",
+      "arrays": {
+        "t": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "modes": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "omega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "domega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "spin": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "remnant": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        }
+      }
+    },
+    {
+      "extract": "ext_0010_high.npz",
+      "supplied_sha256": "60b977bddd44b93a9da1ffbda50ccbc02a7b8379b5d13b54bd4bc472912ee2bd",
+      "arrays": {
+        "t": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "modes": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "omega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "domega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "spin": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "remnant": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        }
+      }
+    },
+    {
+      "extract": "ext_0010_lower.npz",
+      "supplied_sha256": "ee00f6b86a0a99b9971a293f340c122948490a2087cbdff1c3cf49a8ceab02b2",
+      "arrays": {
+        "t": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "modes": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "omega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "domega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "spin": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "remnant": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        }
+      }
+    },
+    {
+      "extract": "ext_0011_high.npz",
+      "supplied_sha256": "71ce6935fd148875ba01d02e488750eaa47d613dc467f976b70ba7419f47f919",
+      "arrays": {
+        "t": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "modes": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "omega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "domega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "spin": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "remnant": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        }
+      }
+    },
+    {
+      "extract": "ext_0012_high.npz",
+      "supplied_sha256": "1ca74c41d0d7e7a3f029609111f9f87a13f92513cf3692a020d100b22f37b5ba",
+      "arrays": {
+        "t": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "h": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "modes": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "omega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "domega": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "spin": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        },
+        "remnant": {
+          "bitwise_equal": true,
+          "max_abs_difference": 0.0
+        }
+      }
+    }
+  ]
+}

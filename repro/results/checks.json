@@ -1,0 +1,68 @@
+{
+  "seed": 20261203,
+  "false_alarm_target": 0.01,
+  "critical_delta_chi2": 9.210340371976182,
+  "no_gap_reference_power": 0.8,
+  "no_gap_noncentrality": 13.880700081401946,
+  "scan_rows": 4644,
+  "two_mode_control": {
+    "full": 0.17967995566533534,
+    "delayed_start": 0.1796799556653349,
+    "gap_0.5_to_1.5_tau": 0.2379654616147624,
+    "gap_2_to_3_tau": 0.1395599835970669
+  },
+  "monte_carlo": [
+    {
+      "mask": "none",
+      "draws_each_hypothesis": 12000,
+      "matched_observed_total_snr": 365.56089970053506,
+      "no_gap_reference_q_snr": 50.70016642111337,
+      "false_alarm": 0.009333333333333334,
+      "power": 0.8034166666666667,
+      "expected_power": 0.8,
+      "power_fixed_source": 0.8034166666666667,
+      "expected_power_fixed_source": 0.8,
+      "matched_hits": 9641,
+      "fixed_source_hits": 9641
+    },
+    {
+      "mask": "early_internal",
+      "draws_each_hypothesis": 12000,
+      "matched_observed_total_snr": 365.560899700535,
+      "no_gap_reference_q_snr": 50.70016642111337,
+      "false_alarm": 0.011583333333333333,
+      "power": 0.91225,
+      "expected_power": 0.9116422287446344,
+      "power_fixed_source": 0.4671666666666667,
+      "expected_power_fixed_source": 0.46970294189069495,
+      "matched_hits": 10947,
+      "fixed_source_hits": 5606
+    },
+    {
+      "mask": "late_internal",
+      "draws_each_hypothesis": 12000,
+      "matched_observed_total_snr": 365.5608997005351,
+      "no_gap_reference_q_snr": 50.70016642111337,
+      "false_alarm": 0.010583333333333333,
+      "power": 0.50525,
+      "expected_power": 0.5066170072960556,
+      "power_fixed_source": 0.4498333333333333,
+      "expected_power_fixed_source": 0.45057202552052505,
+      "matched_hits": 6063,
+      "fixed_source_hits": 5398
+    },
+    {
+      "mask": "late_190s",
+      "draws_each_hypothesis": 12000,
+      "matched_observed_total_snr": 365.56089970053506,
+      "no_gap_reference_q_snr": 50.70016642111337,
+      "false_alarm": 0.00975,
+      "power": 0.24108333333333334,
+      "expected_power": 0.2470351111455848,
+      "power_fixed_source": 0.209,
+      "expected_power_fixed_source": 0.21303337248255003,
+      "matched_hits": 2893,
+      "fixed_source_hits": 2508
+    }
+  ]
+}

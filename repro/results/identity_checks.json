@@ -1,0 +1,207 @@
+{
+  "method": "Full precision elimination; Householder QR; Poisson-mixture survival; separate QR fits of both Kerr-bank hypotheses using shared inputs and seeds.",
+  "deletion": {
+    "cases": 378,
+    "relative_precision_identity_error": 1.643042393877688e-13,
+    "relative_split_error": 1.7063433246824943e-13,
+    "reported_fraction_max_abs_error": 1.8957058145474548e-13
+  },
+  "scalar_table": [
+    {
+      "mask": "none",
+      "fixed_poisson": 0.7999999999999817,
+      "matched_poisson": 0.7999999999999817,
+      "fixed_QR_hits": 9641,
+      "matched_QR_hits": 9641
+    },
+    {
+      "mask": "early_internal",
+      "fixed_poisson": 0.4697029418906327,
+      "matched_poisson": 0.9116422287445952,
+      "fixed_QR_hits": 5606,
+      "matched_QR_hits": 10947
+    },
+    {
+      "mask": "late_internal",
+      "fixed_poisson": 0.4505720255203925,
+      "matched_poisson": 0.5066170072959145,
+      "fixed_QR_hits": 5398,
+      "matched_QR_hits": 6063
+    },
+    {
+      "mask": "late_190s",
+      "fixed_poisson": 0.21303337248256168,
+      "matched_poisson": 0.24703511114559853,
+      "fixed_QR_hits": 2508,
+      "matched_QR_hits": 2893
+    }
+  ],
+  "network_and_phase": {
+    "coherent_rows": 1440,
+    "max_error_divided_by_one_plus_magnitude": 6.749065683348521e-11,
+    "network_rows": 720,
+    "largest_absolute_retention_error": 4.596323321948148e-14
+  },
+  "Kerr_search": [
+    {
+      "case": "0001",
+      "mask": "none",
+      "family": "core",
+      "QR_threshold": 9.682519101341313,
+      "threshold_difference": 2.9103830456733704e-11,
+      "table_II_counts": [
+        74,
+        6911,
+        3126
+      ],
+      "coherent_native_flip_checks": [
+        3246,
+        8022,
+        3784,
+        2082,
+        7954,
+        3390
+      ]
+    },
+    {
+      "case": "0001",
+      "mask": "none",
+      "family": "extended",
+      "QR_threshold": 9.37848593302624,
+      "threshold_difference": -5.093170329928398e-11,
+      "table_II_counts": [
+        83,
+        1649,
+        326
+      ],
+      "coherent_native_flip_checks": [
+        230,
+        1811,
+        1788,
+        188,
+        750,
+        2754
+      ]
+    },
+    {
+      "case": "0001",
+      "mask": "tau",
+      "family": "core",
+      "QR_threshold": 9.398797247369657,
+      "threshold_difference": -1.4551915228366852e-11,
+      "table_II_counts": [
+        81,
+        5863,
+        1928
+      ],
+      "coherent_native_flip_checks": [
+        2059,
+        7573,
+        2867,
+        603,
+        7239,
+        3198
+      ]
+    },
+    {
+      "case": "0001",
+      "mask": "tau",
+      "family": "extended",
+      "QR_threshold": 9.664593104193045,
+      "threshold_difference": 2.1827872842550278e-11,
+      "table_II_counts": [
+        70,
+        1207,
+        89
+      ],
+      "coherent_native_flip_checks": [
+        90,
+        806,
+        1176,
+        158,
+        341,
+        2211
+      ]
+    },
+    {
+      "case": "0010",
+      "mask": "none",
+      "family": "core",
+      "QR_threshold": 9.349609470111318,
+      "threshold_difference": -1.4551915228366852e-11,
+      "table_II_counts": [
+        83,
+        150,
+        8192
+      ],
+      "coherent_native_flip_checks": [
+        8192,
+        8192,
+        8192,
+        8192,
+        8192,
+        8192
+      ]
+    },
+    {
+      "case": "0010",
+      "mask": "none",
+      "family": "extended",
+      "QR_threshold": 8.798516888724407,
+      "threshold_difference": 1.4551915228366852e-11,
+      "table_II_counts": [
+        118,
+        145,
+        143
+      ],
+      "coherent_native_flip_checks": [
+        179,
+        265,
+        143,
+        179,
+        268,
+        137
+      ]
+    },
+    {
+      "case": "0010",
+      "mask": "tau",
+      "family": "core",
+      "QR_threshold": 9.20722580801521,
+      "threshold_difference": -1.4551915228366852e-11,
+      "table_II_counts": [
+        93,
+        129,
+        8192
+      ],
+      "coherent_native_flip_checks": [
+        8192,
+        8192,
+        8192,
+        8192,
+        8192,
+        8192
+      ]
+    },
+    {
+      "case": "0010",
+      "mask": "tau",
+      "family": "extended",
+      "QR_threshold": 9.046895804669475,
+      "threshold_difference": 1.0186340659856796e-10,
+      "table_II_counts": [
+        84,
+        81,
+        138
+      ],
+      "coherent_native_flip_checks": [
+        191,
+        277,
+        131,
+        197,
+        297,
+        142
+      ]
+    }
+  ]
+}

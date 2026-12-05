@@ -1,0 +1,2914 @@
+{
+  "source_count": 10,
+  "q1_cases": [
+    "0001",
+    "0002",
+    "0003",
+    "0004",
+    "0005",
+    "0006",
+    "0007"
+  ],
+  "q4_cases": [
+    "0010",
+    "0011",
+    "0012"
+  ],
+  "real_rows": 1200,
+  "synthetic_rows": 120,
+  "calibration_rows": 20,
+  "unit": "r h_lm/M_f; u=(t-t_peak22)/M_f; common amplitude epoch u=16",
+  "validation_error": "L2 norm of complex residual / L2 norm of raw held-out complex h44",
+  "gain": "1 - (validation_error_fixed / validation_error_comparator)^2; positive favors fixed",
+  "calibration_window": [
+    16,
+    48
+  ],
+  "windows": {
+    "forward": [
+      12,
+      28,
+      28,
+      44
+    ],
+    "reverse": [
+      28,
+      44,
+      12,
+      28
+    ],
+    "shifted_forward": [
+      16,
+      32,
+      32,
+      48
+    ],
+    "shifted_reverse": [
+      32,
+      48,
+      16,
+      32
+    ],
+    "buffered_forward": [
+      12,
+      28,
+      32,
+      48
+    ]
+  },
+  "parent_modes_with_offset": [
+    "220",
+    "221",
+    "222",
+    "offset"
+  ],
+  "donor_h44_modes_with_offset": [
+    "440",
+    "441",
+    "offset",
+    "442",
+    "540",
+    "Q"
+  ],
+  "coupling": "Unweighted complex arithmetic mean of donor A_Q/A_220^2, each donor counted once.",
+  "free_pole_bounds_frequency_decay": [
+    [
+      0.4,
+      2.0
+    ],
+    [
+      0.025,
+      0.65
+    ]
+  ],
+  "free_pole_initialization": "9x7 rectangular grid plus Q,442,540; four separated starts; bounded Nelder-Mead.",
+  "synthetic_plant_coupling_re_im": [
+    0.14700998667618623,
+    0.02980039961925918
+  ],
+  "synthetic_detuning_re_im": [
+    0.06,
+    -0.025
+  ],
+  "ordered_group_keys": [
+    "target_resolution",
+    "donor_resolution",
+    "holdout",
+    "split",
+    "background"
+  ],
+  "groups": {
+    "high|high|source|forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 8,
+      "better_than_free_pole": 2,
+      "better_than_free_q": 4,
+      "better_than_flipped": 9,
+      "rms_improvement_above_resolution_difference": 8,
+      "gain_vs_linear_min_median_max": [
+        -3.0357221618283585,
+        0.663067765266338,
+        0.9847502372864201
+      ],
+      "median_gain_vs_free_pole": -15.22807420171004,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.4128967449283562,
+        0.18433322750497938,
+        0.20870780583438858,
+        0.05782842497130286
+      ],
+      "worse_than_linear": [
+        "0011",
+        "0012"
+      ]
+    },
+    "high|high|mass_ratio|forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 8,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 2,
+      "better_than_flipped": 9,
+      "rms_improvement_above_resolution_difference": 7,
+      "gain_vs_linear_min_median_max": [
+        -3.75748165151791,
+        0.7593471175786746,
+        0.9083330037207875
+      ],
+      "median_gain_vs_free_pole": -13.312108445155697,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.4128967449283562,
+        0.18171304656496234,
+        0.20870780583438858,
+        0.05782842497130286
+      ],
+      "worse_than_linear": [
+        "0011",
+        "0012"
+      ]
+    },
+    "high|lower|source|forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 8,
+      "better_than_free_pole": 2,
+      "better_than_free_q": 4,
+      "better_than_flipped": 9,
+      "rms_improvement_above_resolution_difference": 8,
+      "gain_vs_linear_min_median_max": [
+        -3.0397521272507877,
+        0.6638629427896792,
+        0.9848417181475922
+      ],
+      "median_gain_vs_free_pole": -15.184986009851215,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.4128967449283562,
+        0.18411774859478874,
+        0.20870780583438858,
+        0.05782842497130286
+      ],
+      "worse_than_linear": [
+        "0011",
+        "0012"
+      ]
+    },
+    "high|lower|mass_ratio|forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 8,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 2,
+      "better_than_flipped": 9,
+      "rms_improvement_above_resolution_difference": 7,
+      "gain_vs_linear_min_median_max": [
+        -3.7707020825642292,
+        0.7612704751560804,
+        0.9050714397277483
+      ],
+      "median_gain_vs_free_pole": -13.322628031115366,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.4128967449283562,
+        0.1817379199907952,
+        0.20870780583438858,
+        0.05782842497130286
+      ],
+      "worse_than_linear": [
+        "0011",
+        "0012"
+      ]
+    },
+    "high|high|source|forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.35616627949469837,
+        0.8571672660177926,
+        0.9881560917305913
+      ],
+      "median_gain_vs_free_pole": -2.0315565914178597,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2009221168517593,
+        0.04534753922503188,
+        0.07496753387607764,
+        0.04511222411140155
+      ],
+      "worse_than_linear": []
+    },
+    "high|high|mass_ratio|forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 4,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.12673966778418022,
+        0.7314930633559152,
+        0.8049388471921037
+      ],
+      "median_gain_vs_free_pole": -3.69608498728093,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2009221168517593,
+        0.09733325320465293,
+        0.07496753387607764,
+        0.04511222411140155
+      ],
+      "worse_than_linear": []
+    },
+    "high|lower|source|forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.3542785939277189,
+        0.8578250441349387,
+        0.9880723858685789
+      ],
+      "median_gain_vs_free_pole": -2.0371967276248695,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2009221168517593,
+        0.045507816212165736,
+        0.07496753387607764,
+        0.04511222411140155
+      ],
+      "worse_than_linear": []
+    },
+    "high|lower|mass_ratio|forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 3,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        0.11969829670649068,
+        0.724279027182644,
+        0.7998835597650878
+      ],
+      "median_gain_vs_free_pole": -3.758055800270491,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2009221168517593,
+        0.09859033146766968,
+        0.07496753387607764,
+        0.04511222411140155
+      ],
+      "worse_than_linear": []
+    },
+    "high|high|source|forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 5,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -0.18126843338302812,
+        0.7570688292299775,
+        0.9588758206550032
+      ],
+      "median_gain_vs_free_pole": -0.9296104352924577,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2687387898424045,
+        0.0944198655278099,
+        0.10992583527377049,
+        0.09236544832348838
+      ],
+      "worse_than_linear": [
+        "0010"
+      ]
+    },
+    "high|high|mass_ratio|forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 1,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -0.5047912070470009,
+        0.6320130216108899,
+        0.7471417550963512
+      ],
+      "median_gain_vs_free_pole": -1.6114759846025106,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2687387898424045,
+        0.16323535748726378,
+        0.10992583527377049,
+        0.09236544832348838
+      ],
+      "worse_than_linear": [
+        "0010"
+      ]
+    },
+    "high|lower|source|forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 5,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -0.18535831178142992,
+        0.7577081602161213,
+        0.9588978663595666
+      ],
+      "median_gain_vs_free_pole": -0.937616844764898,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2687387898424045,
+        0.09457293075400006,
+        0.10992583527377049,
+        0.09236544832348838
+      ],
+      "worse_than_linear": [
+        "0010"
+      ]
+    },
+    "high|lower|mass_ratio|forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 1,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -0.5153539086295813,
+        0.6303528734937762,
+        0.7400737783361574
+      ],
+      "median_gain_vs_free_pole": -1.6318755116662038,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2687387898424045,
+        0.16416058084242574,
+        0.10992583527377049,
+        0.09236544832348838
+      ],
+      "worse_than_linear": [
+        "0010"
+      ]
+    },
+    "high|high|source|reverse|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 7,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -1.7358215423878751,
+        0.9200484487316156,
+        0.9729580246280244
+      ],
+      "median_gain_vs_free_pole": 0.6457150976540318,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        1.8286170653564426,
+        0.5262924832886927,
+        0.6738292172242285,
+        1.088234922106733
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "high|high|mass_ratio|reverse|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 5,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -2.8404992169570145,
+        0.8165739861779014,
+        0.9538276775129165
+      ],
+      "median_gain_vs_free_pole": 0.44701495560586735,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        1.8286170653564426,
+        0.7985086048393399,
+        0.6738292172242285,
+        1.088234922106733
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "high|lower|source|reverse|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 7,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -1.7436551444464987,
+        0.9204680963282414,
+        0.9728178041454445
+      ],
+      "median_gain_vs_free_pole": 0.6476089719147684,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        1.8286170653564426,
+        0.527321226288075,
+        0.6738292172242285,
+        1.088234922106733
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "high|lower|mass_ratio|reverse|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 5,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -2.8627503223739734,
+        0.8148349917164162,
+        0.9529447884612445
+      ],
+      "median_gain_vs_free_pole": 0.42968600400513596,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        1.8286170653564426,
+        0.8109147237505914,
+        0.6738292172242285,
+        1.088234922106733
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "high|high|source|reverse|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 9,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.6247238423530175,
+        0.9109310527756238,
+        0.9812929124769659
+      ],
+      "median_gain_vs_free_pole": 0.794185504979104,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.959924126255137,
+        7.068233804125575,
+        12.70080502149807,
+        15.990703458566
+      ],
+      "worse_than_linear": []
+    },
+    "high|high|mass_ratio|reverse|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 7,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.5115646546552033,
+        0.7910342631416047,
+        0.8981563998753948
+      ],
+      "median_gain_vs_free_pole": 0.5313081100815388,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.959924126255137,
+        8.00236168182253,
+        12.70080502149807,
+        15.990703458566
+      ],
+      "worse_than_linear": []
+    },
+    "high|lower|source|reverse|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 9,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.6251635161522773,
+        0.9103982766934953,
+        0.9818778965724506
+      ],
+      "median_gain_vs_free_pole": 0.7939611066846654,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.959924126255137,
+        7.076722992001832,
+        12.70080502149807,
+        15.990703458566
+      ],
+      "worse_than_linear": []
+    },
+    "high|lower|mass_ratio|reverse|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 7,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.5087410942357738,
+        0.7849290130998676,
+        0.8937571402114396
+      ],
+      "median_gain_vs_free_pole": 0.5230026207909051,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.959924126255137,
+        8.035092038439654,
+        12.70080502149807,
+        15.990703458566
+      ],
+      "worse_than_linear": []
+    },
+    "high|high|source|reverse|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 7,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 7,
+      "gain_vs_linear_min_median_max": [
+        -8.912168921671915,
+        0.6405943899100301,
+        0.9939581313088406
+      ],
+      "median_gain_vs_free_pole": 0.5613945339105987,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.171436280890289,
+        9.968426922822713,
+        22.662583230371617,
+        11.37172385068208
+      ],
+      "worse_than_linear": [
+        "0005",
+        "0006",
+        "0010"
+      ]
+    },
+    "high|high|mass_ratio|reverse|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 7,
+      "better_than_free_pole": 7,
+      "better_than_free_q": 9,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 7,
+      "gain_vs_linear_min_median_max": [
+        -4.220832741129617,
+        0.3995381552107738,
+        0.9440798865385127
+      ],
+      "median_gain_vs_free_pole": 0.3234857471257232,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.171436280890289,
+        10.716588373888882,
+        22.662583230371617,
+        11.37172385068208
+      ],
+      "worse_than_linear": [
+        "0005",
+        "0006",
+        "0010"
+      ]
+    },
+    "high|lower|source|reverse|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 7,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 7,
+      "gain_vs_linear_min_median_max": [
+        -8.914705249785843,
+        0.6396500028117937,
+        0.9937934803703558
+      ],
+      "median_gain_vs_free_pole": 0.5600792084230558,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.171436280890289,
+        9.94332527110237,
+        22.662583230371617,
+        11.37172385068208
+      ],
+      "worse_than_linear": [
+        "0005",
+        "0006",
+        "0010"
+      ]
+    },
+    "high|lower|mass_ratio|reverse|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 7,
+      "better_than_free_pole": 7,
+      "better_than_free_q": 9,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 7,
+      "gain_vs_linear_min_median_max": [
+        -4.231289140760769,
+        0.39512567310430496,
+        0.9421491780109598
+      ],
+      "median_gain_vs_free_pole": 0.3204915306266319,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.171436280890289,
+        10.854628697102386,
+        22.662583230371617,
+        11.37172385068208
+      ],
+      "worse_than_linear": [
+        "0005",
+        "0006",
+        "0010"
+      ]
+    },
+    "high|high|source|shifted_forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 4,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -1.6373944147794082,
+        0.8703158884252626,
+        0.9856211981849726
+      ],
+      "median_gain_vs_free_pole": -6.536736724826068,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2705240733358714,
+        0.05944461533677868,
+        0.09000007040177288,
+        0.027611228769966814
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "high|high|mass_ratio|shifted_forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 3,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -2.668185086476661,
+        0.8258511118722969,
+        0.9179835566625418
+      ],
+      "median_gain_vs_free_pole": -12.996492148543265,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2705240733358714,
+        0.09575676597318888,
+        0.09000007040177288,
+        0.027611228769966814
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "high|lower|source|shifted_forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 4,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -1.6431516121713252,
+        0.8709616429476073,
+        0.9856001902110016
+      ],
+      "median_gain_vs_free_pole": -6.590361502157773,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2705240733358714,
+        0.05936623300560902,
+        0.09000007040177288,
+        0.027611228769966814
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "high|lower|mass_ratio|shifted_forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 3,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -2.6880118722476247,
+        0.8200110145014883,
+        0.9163090359611606
+      ],
+      "median_gain_vs_free_pole": -12.976225339247584,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2705240733358714,
+        0.09735068422563832,
+        0.09000007040177288,
+        0.027611228769966814
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "high|high|source|shifted_forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 5,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.4784259222864983,
+        0.9386229897758489,
+        0.9826954482348211
+      ],
+      "median_gain_vs_free_pole": 0.4458929126820082,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.14123378181365304,
+        0.03542026888013057,
+        0.02809147630281012,
+        0.05618899364565689
+      ],
+      "worse_than_linear": []
+    },
+    "high|high|mass_ratio|shifted_forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 1,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.29898686423544063,
+        0.748170339477795,
+        0.8918952436142187
+      ],
+      "median_gain_vs_free_pole": -0.6028149317834136,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.14123378181365304,
+        0.07124677137770757,
+        0.02809147630281012,
+        0.05618899364565689
+      ],
+      "worse_than_linear": []
+    },
+    "high|lower|source|shifted_forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 5,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.4777894254791424,
+        0.9381533945635925,
+        0.9828730532949664
+      ],
+      "median_gain_vs_free_pole": 0.44948109317678153,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.14123378181365304,
+        0.035484891724932965,
+        0.02809147630281012,
+        0.05618899364565689
+      ],
+      "worse_than_linear": []
+    },
+    "high|lower|mass_ratio|shifted_forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 1,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.29389265876355175,
+        0.7438955999421948,
+        0.8901648785142813
+      ],
+      "median_gain_vs_free_pole": -0.6249152291165507,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.14123378181365304,
+        0.07218155107133781,
+        0.02809147630281012,
+        0.05618899364565689
+      ],
+      "worse_than_linear": []
+    },
+    "high|high|source|shifted_forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 8,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        0.10153953311147268,
+        0.9080516439362097,
+        0.9748858730813618
+      ],
+      "median_gain_vs_free_pole": 0.6642915836753454,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.17608027514706576,
+        0.05228051186015756,
+        0.11227980573720317,
+        0.10260660110697312
+      ],
+      "worse_than_linear": []
+    },
+    "high|high|mass_ratio|shifted_forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 8,
+      "gain_vs_linear_min_median_max": [
+        -0.15007389751709055,
+        0.6837661611346368,
+        0.9179165181812615
+      ],
+      "median_gain_vs_free_pole": 0.1604486291467272,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.17608027514706576,
+        0.09663540211240068,
+        0.11227980573720317,
+        0.10260660110697312
+      ],
+      "worse_than_linear": [
+        "0010"
+      ]
+    },
+    "high|lower|source|shifted_forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 8,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        0.1007691471130745,
+        0.9083029102607598,
+        0.9750130872105935
+      ],
+      "median_gain_vs_free_pole": 0.6639640197710248,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.17608027514706576,
+        0.052353715055310834,
+        0.11227980573720317,
+        0.10260660110697312
+      ],
+      "worse_than_linear": []
+    },
+    "high|lower|mass_ratio|shifted_forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 8,
+      "gain_vs_linear_min_median_max": [
+        -0.15703736736537643,
+        0.6780202329342515,
+        0.916714450218645
+      ],
+      "median_gain_vs_free_pole": 0.14672324778346818,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.17608027514706576,
+        0.09784346078788757,
+        0.11227980573720317,
+        0.10260660110697312
+      ],
+      "worse_than_linear": [
+        "0010"
+      ]
+    },
+    "high|high|source|shifted_reverse|440_441": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 9,
+      "better_than_free_q": 7,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.7453625618624681,
+        0.9427994046830295,
+        0.9909547690115459
+      ],
+      "median_gain_vs_free_pole": 0.9522252111973253,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        1.2471685923366345,
+        0.3260456781647896,
+        0.6264891937582104,
+        1.6247376773798274
+      ],
+      "worse_than_linear": []
+    },
+    "high|high|mass_ratio|shifted_reverse|440_441": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 9,
+      "better_than_free_q": 5,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.5115450959050232,
+        0.8904635995138803,
+        0.9308698342729778
+      ],
+      "median_gain_vs_free_pole": 0.7824517449754422,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        1.2471685923366345,
+        0.49611159111394587,
+        0.6264891937582104,
+        1.6247376773798274
+      ],
+      "worse_than_linear": []
+    },
+    "high|lower|source|shifted_reverse|440_441": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 9,
+      "better_than_free_q": 7,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.7441539482258825,
+        0.9424447397224599,
+        0.9908363936655553
+      ],
+      "median_gain_vs_free_pole": 0.9525422367725683,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        1.2471685923366345,
+        0.32629733651033,
+        0.6264891937582104,
+        1.6247376773798274
+      ],
+      "worse_than_linear": []
+    },
+    "high|lower|mass_ratio|shifted_reverse|440_441": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 9,
+      "better_than_free_q": 5,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.5067149456958988,
+        0.8859444466184143,
+        0.92777713370219
+      ],
+      "median_gain_vs_free_pole": 0.7732548593353882,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        1.2471685923366345,
+        0.5023743886728433,
+        0.6264891937582104,
+        1.6247376773798274
+      ],
+      "worse_than_linear": []
+    },
+    "high|high|source|shifted_reverse|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 8,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.5343673472164765,
+        0.8924459586676255,
+        0.981626245564044
+      ],
+      "median_gain_vs_free_pole": 0.8557068405293063,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.745799046220474,
+        5.688960201540142,
+        9.686569405329127,
+        11.768965153727805
+      ],
+      "worse_than_linear": []
+    },
+    "high|high|mass_ratio|shifted_reverse|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 8,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.5881219464509349,
+        0.7658985069114781,
+        0.9926652978442344
+      ],
+      "median_gain_vs_free_pole": 0.9053312866052727,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.745799046220474,
+        6.979517259829206,
+        9.686569405329127,
+        11.768965153727805
+      ],
+      "worse_than_linear": []
+    },
+    "high|lower|source|shifted_reverse|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 8,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.5358487605455575,
+        0.8925791110144803,
+        0.9814225780007251
+      ],
+      "median_gain_vs_free_pole": 0.856383035348615,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.745799046220474,
+        5.70224801258233,
+        9.686569405329127,
+        11.768965153727805
+      ],
+      "worse_than_linear": []
+    },
+    "high|lower|mass_ratio|shifted_reverse|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 8,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.5784963245478361,
+        0.7630636577296619,
+        0.9922117893102539
+      ],
+      "median_gain_vs_free_pole": 0.9060250025158649,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.745799046220474,
+        7.021802441412862,
+        9.686569405329127,
+        11.768965153727805
+      ],
+      "worse_than_linear": []
+    },
+    "high|high|source|shifted_reverse|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 7,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -7.965826395981518,
+        0.8344475991193867,
+        0.9540361097375039
+      ],
+      "median_gain_vs_free_pole": 0.4161531305793942,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        18.38575355331394,
+        7.6788988031929,
+        25.564738226277534,
+        10.352052293780378
+      ],
+      "worse_than_linear": [
+        "0004"
+      ]
+    },
+    "high|high|mass_ratio|shifted_reverse|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -3.808574780023367,
+        0.5394198427032415,
+        0.938106759441251
+      ],
+      "median_gain_vs_free_pole": 0.16385742542490717,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        18.38575355331394,
+        12.30851883927091,
+        25.564738226277534,
+        10.352052293780378
+      ],
+      "worse_than_linear": [
+        "0004"
+      ]
+    },
+    "high|lower|source|shifted_reverse|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 7,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -7.943505953014467,
+        0.8335621170365177,
+        0.9544386626028383
+      ],
+      "median_gain_vs_free_pole": 0.4155437250322502,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        18.38575355331394,
+        7.691997978950592,
+        25.564738226277534,
+        10.352052293780378
+      ],
+      "worse_than_linear": [
+        "0004"
+      ]
+    },
+    "high|lower|mass_ratio|shifted_reverse|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -3.817374585859463,
+        0.5357043855922496,
+        0.9377518308375024
+      ],
+      "median_gain_vs_free_pole": 0.15558420624959823,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        18.38575355331394,
+        12.34332512428659,
+        25.564738226277534,
+        10.352052293780378
+      ],
+      "worse_than_linear": [
+        "0004"
+      ]
+    },
+    "high|high|source|buffered_forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 2,
+      "better_than_free_q": 4,
+      "better_than_flipped": 9,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -3.662978091065672,
+        0.6793409052619208,
+        0.9819780268039983
+      ],
+      "median_gain_vs_free_pole": -7.973835131685861,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.5145141469895823,
+        0.21773237288112662,
+        0.30414434923925515,
+        0.08619849683119998
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "high|high|mass_ratio|buffered_forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 8,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 5,
+      "better_than_flipped": 9,
+      "rms_improvement_above_resolution_difference": 8,
+      "gain_vs_linear_min_median_max": [
+        -4.536234359166409,
+        0.7856995474039428,
+        0.9215971331228182
+      ],
+      "median_gain_vs_free_pole": -5.949781354464481,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.5145141469895823,
+        0.20245968618599175,
+        0.30414434923925515,
+        0.08619849683119998
+      ],
+      "worse_than_linear": [
+        "0011",
+        "0012"
+      ]
+    },
+    "high|lower|source|buffered_forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 2,
+      "better_than_free_q": 4,
+      "better_than_flipped": 9,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -3.6681503060170373,
+        0.6801158084784749,
+        0.9820409464414958
+      ],
+      "median_gain_vs_free_pole": -7.950352252589099,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.5145141469895823,
+        0.21744264029545768,
+        0.30414434923925515,
+        0.08619849683119998
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "high|lower|mass_ratio|buffered_forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 8,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 5,
+      "better_than_flipped": 9,
+      "rms_improvement_above_resolution_difference": 8,
+      "gain_vs_linear_min_median_max": [
+        -4.552410738437131,
+        0.7876555889958945,
+        0.9209459889865745
+      ],
+      "median_gain_vs_free_pole": -5.956007445367218,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.5145141469895823,
+        0.20254026620793178,
+        0.30414434923925515,
+        0.08619849683119998
+      ],
+      "worse_than_linear": [
+        "0011",
+        "0012"
+      ]
+    },
+    "high|high|source|buffered_forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.48718791196530054,
+        0.8886662703171759,
+        0.9899632637445605
+      ],
+      "median_gain_vs_free_pole": -0.6343207468326851,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2826549046267658,
+        0.06461909298999799,
+        0.10851665288692491,
+        0.06606815743419525
+      ],
+      "worse_than_linear": []
+    },
+    "high|high|mass_ratio|buffered_forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 5,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.2613685006940879,
+        0.7340548271704894,
+        0.8151710828497796
+      ],
+      "median_gain_vs_free_pole": -1.9969730228804492,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2826549046267658,
+        0.13364923302884602,
+        0.10851665288692491,
+        0.06606815743419525
+      ],
+      "worse_than_linear": []
+    },
+    "high|lower|source|buffered_forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.48578482666474365,
+        0.8893011611371306,
+        0.9898459831811247
+      ],
+      "median_gain_vs_free_pole": -0.6421767286890062,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2826549046267658,
+        0.06484386450992063,
+        0.10851665288692491,
+        0.06606815743419525
+      ],
+      "worse_than_linear": []
+    },
+    "high|lower|mass_ratio|buffered_forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 5,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.25608282038911623,
+        0.7268629449424029,
+        0.8100092357117232
+      ],
+      "median_gain_vs_free_pole": -2.0225583811513665,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2826549046267658,
+        0.13545289136577693,
+        0.10851665288692491,
+        0.06606815743419525
+      ],
+      "worse_than_linear": []
+    },
+    "high|high|source|buffered_forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 5,
+      "better_than_free_q": 8,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.12617881669466813,
+        0.778323373443734,
+        0.9679809223858749
+      ],
+      "median_gain_vs_free_pole": -0.28943519853247013,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.42163710241175717,
+        0.1326061545042997,
+        0.1813853298604085,
+        0.15994641226003367
+      ],
+      "worse_than_linear": []
+    },
+    "high|high|mass_ratio|buffered_forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 2,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -0.13828236576596598,
+        0.6567768018151108,
+        0.7499722310382185
+      ],
+      "median_gain_vs_free_pole": -0.7816624137928435,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.42163710241175717,
+        0.23700224808876574,
+        0.1813853298604085,
+        0.15994641226003367
+      ],
+      "worse_than_linear": [
+        "0010"
+      ]
+    },
+    "high|lower|source|buffered_forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 5,
+      "better_than_free_q": 8,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.12311262481833496,
+        0.7789742677875062,
+        0.9679926862095971
+      ],
+      "median_gain_vs_free_pole": -0.29493312013291373,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.42163710241175717,
+        0.13285840177792138,
+        0.1813853298604085,
+        0.15994641226003367
+      ],
+      "worse_than_linear": []
+    },
+    "high|lower|mass_ratio|buffered_forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 2,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -0.14682222660124666,
+        0.6551427509309289,
+        0.743272233303327
+      ],
+      "median_gain_vs_free_pole": -0.7963617860890008,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.42163710241175717,
+        0.23847577011882257,
+        0.1813853298604085,
+        0.15994641226003367
+      ],
+      "worse_than_linear": [
+        "0010"
+      ]
+    },
+    "lower|high|source|forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 8,
+      "better_than_free_pole": 2,
+      "better_than_free_q": 4,
+      "better_than_flipped": 9,
+      "rms_improvement_above_resolution_difference": 8,
+      "gain_vs_linear_min_median_max": [
+        -3.025252608428013,
+        0.6642993383877674,
+        0.9849182500379137
+      ],
+      "median_gain_vs_free_pole": -15.295699754254088,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.410404172406189,
+        0.1856399655204411,
+        0.20940749177137663,
+        0.05793367078182088
+      ],
+      "worse_than_linear": [
+        "0011",
+        "0012"
+      ]
+    },
+    "lower|high|mass_ratio|forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 8,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 2,
+      "better_than_flipped": 9,
+      "rms_improvement_above_resolution_difference": 7,
+      "gain_vs_linear_min_median_max": [
+        -3.7434941024707467,
+        0.76009265961801,
+        0.907246301592424
+      ],
+      "median_gain_vs_free_pole": -13.440687439940081,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.410404172406189,
+        0.18299536440349048,
+        0.20940749177137663,
+        0.05793367078182088
+      ],
+      "worse_than_linear": [
+        "0011",
+        "0012"
+      ]
+    },
+    "lower|lower|source|forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 8,
+      "better_than_free_pole": 2,
+      "better_than_free_q": 4,
+      "better_than_flipped": 9,
+      "rms_improvement_above_resolution_difference": 8,
+      "gain_vs_linear_min_median_max": [
+        -3.0292638320877376,
+        0.6650945719004394,
+        0.9850046983617197
+      ],
+      "median_gain_vs_free_pole": -15.25213370581511,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.410404172406189,
+        0.18542488565140547,
+        0.20940749177137663,
+        0.05793367078182088
+      ],
+      "worse_than_linear": [
+        "0011",
+        "0012"
+      ]
+    },
+    "lower|lower|mass_ratio|forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 8,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 2,
+      "better_than_flipped": 9,
+      "rms_improvement_above_resolution_difference": 7,
+      "gain_vs_linear_min_median_max": [
+        -3.756649119038057,
+        0.7620065662311147,
+        0.9039294979266674
+      ],
+      "median_gain_vs_free_pole": -13.45440761731559,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.410404172406189,
+        0.1830191995032541,
+        0.20940749177137663,
+        0.05793367078182088
+      ],
+      "worse_than_linear": [
+        "0011",
+        "0012"
+      ]
+    },
+    "lower|high|source|forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.3597527882271494,
+        0.8582693375577511,
+        0.9880241080367198
+      ],
+      "median_gain_vs_free_pole": -2.107537933270299,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2017263867221874,
+        0.045391458682185984,
+        0.0749775830656218,
+        0.043204341310721976
+      ],
+      "worse_than_linear": []
+    },
+    "lower|high|mass_ratio|forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 4,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.13094358865718814,
+        0.7302362298480538,
+        0.8049573283553042
+      ],
+      "median_gain_vs_free_pole": -4.18280020231075,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2017263867221874,
+        0.09704964222254903,
+        0.0749775830656218,
+        0.043204341310721976
+      ],
+      "worse_than_linear": []
+    },
+    "lower|lower|source|forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.3578812206183095,
+        0.8589246884833517,
+        0.9879378311072551
+      ],
+      "median_gain_vs_free_pole": -2.113361807595285,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2017263867221874,
+        0.04555126489214302,
+        0.0749775830656218,
+        0.043204341310721976
+      ],
+      "worse_than_linear": []
+    },
+    "lower|lower|mass_ratio|forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 3,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.12392621048018992,
+        0.7230029397904388,
+        0.7998885537551241
+      ],
+      "median_gain_vs_free_pole": -4.253552485150658,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2017263867221874,
+        0.09825273919012217,
+        0.0749775830656218,
+        0.043204341310721976
+      ],
+      "worse_than_linear": []
+    },
+    "lower|high|source|forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 4,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -0.18488128592825848,
+        0.7583278557440578,
+        0.9594923969870885
+      ],
+      "median_gain_vs_free_pole": -1.05276407232056,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2670024381626506,
+        0.09453295422954905,
+        0.10558302426235108,
+        0.08989928519379561
+      ],
+      "worse_than_linear": [
+        "0010"
+      ]
+    },
+    "lower|high|mass_ratio|forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 1,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -0.5104287208755571,
+        0.6327085537876282,
+        0.7468680466670113
+      ],
+      "median_gain_vs_free_pole": -1.8275383475581903,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2670024381626506,
+        0.16298252302744853,
+        0.10558302426235108,
+        0.08989928519379561
+      ],
+      "worse_than_linear": [
+        "0010"
+      ]
+    },
+    "lower|lower|source|forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 4,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -0.188954439546551,
+        0.7589658042768712,
+        0.9595132110131536
+      ],
+      "median_gain_vs_free_pole": -1.061693152492844,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2670024381626506,
+        0.09468765611146204,
+        0.10558302426235108,
+        0.08989928519379561
+      ],
+      "worse_than_linear": [
+        "0010"
+      ]
+    },
+    "lower|lower|mass_ratio|forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 1,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -0.5210342063859716,
+        0.6307989088812304,
+        0.7397664170553373
+      ],
+      "median_gain_vs_free_pole": -1.8501779283571405,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2670024381626506,
+        0.16390666491017974,
+        0.10558302426235108,
+        0.08989928519379561
+      ],
+      "worse_than_linear": [
+        "0010"
+      ]
+    },
+    "lower|high|source|reverse|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 7,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -1.7659615079681608,
+        0.9208722546334583,
+        0.9728323693103137
+      ],
+      "median_gain_vs_free_pole": 0.6414394237757648,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        1.823471955974317,
+        0.5252303732182289,
+        0.6622483773090606,
+        1.0932645273689965
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "lower|high|mass_ratio|reverse|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 5,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -2.8799665362222715,
+        0.8174305853356902,
+        0.9531925877638594
+      ],
+      "median_gain_vs_free_pole": 0.37734415157520873,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        1.823471955974317,
+        0.7933893543339878,
+        0.6622483773090606,
+        1.0932645273689965
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "lower|lower|source|reverse|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 7,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -1.7738614489066546,
+        0.9212879872710652,
+        0.972686553300617
+      ],
+      "median_gain_vs_free_pole": 0.6433865708398383,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        1.823471955974317,
+        0.52626358148448,
+        0.6622483773090606,
+        1.0932645273689965
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "lower|lower|mass_ratio|reverse|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 5,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -2.9024002144011845,
+        0.8156612014369639,
+        0.9523159954714855
+      ],
+      "median_gain_vs_free_pole": 0.3578234126852601,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        1.823471955974317,
+        0.8057251018511491,
+        0.6622483773090606,
+        1.0932645273689965
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "lower|high|source|reverse|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 8,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.6019172483658297,
+        0.9053737044803056,
+        0.9833904235929566
+      ],
+      "median_gain_vs_free_pole": 0.7971512168770023,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.882903555265441,
+        7.060308962912102,
+        13.064529602160823,
+        16.051826986064604
+      ],
+      "worse_than_linear": []
+    },
+    "lower|high|mass_ratio|reverse|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 7,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.4833636374462271,
+        0.8066198460156706,
+        0.9051974362978075
+      ],
+      "median_gain_vs_free_pole": 0.5442697502016154,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.882903555265441,
+        8.195315229944562,
+        13.064529602160823,
+        16.051826986064604
+      ],
+      "worse_than_linear": []
+    },
+    "lower|lower|source|reverse|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 8,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.6023353461990619,
+        0.9048154931469381,
+        0.983944762308578
+      ],
+      "median_gain_vs_free_pole": 0.7969926434742675,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.882903555265441,
+        7.068298862343068,
+        13.064529602160823,
+        16.051826986064604
+      ],
+      "worse_than_linear": []
+    },
+    "lower|lower|mass_ratio|reverse|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 7,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.4803930535325893,
+        0.8007354915762284,
+        0.9009416284186084
+      ],
+      "median_gain_vs_free_pole": 0.5364067081942681,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.882903555265441,
+        8.228229983462823,
+        13.064529602160823,
+        16.051826986064604
+      ],
+      "worse_than_linear": []
+    },
+    "lower|high|source|reverse|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 7,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 7,
+      "gain_vs_linear_min_median_max": [
+        -5.527453694822958,
+        0.6632736362441667,
+        0.9945053336051493
+      ],
+      "median_gain_vs_free_pole": 0.540117604160732,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.74832566940567,
+        9.773048141094737,
+        25.15563828668125,
+        11.089346933246613
+      ],
+      "worse_than_linear": [
+        "0005",
+        "0006",
+        "0010"
+      ]
+    },
+    "lower|high|mass_ratio|reverse|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 7,
+      "better_than_free_pole": 7,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 7,
+      "gain_vs_linear_min_median_max": [
+        -2.2393778415132437,
+        0.44093470201858465,
+        0.9427250715939611
+      ],
+      "median_gain_vs_free_pole": 0.34959962737862643,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.74832566940567,
+        11.129204015347,
+        25.15563828668125,
+        11.089346933246613
+      ],
+      "worse_than_linear": [
+        "0005",
+        "0006",
+        "0010"
+      ]
+    },
+    "lower|lower|source|reverse|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 7,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 7,
+      "gain_vs_linear_min_median_max": [
+        -5.5288682995010925,
+        0.6623761203906633,
+        0.9943480440165963
+      ],
+      "median_gain_vs_free_pole": 0.5385939710575969,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.74832566940567,
+        9.74699429665206,
+        25.15563828668125,
+        11.089346933246613
+      ],
+      "worse_than_linear": [
+        "0005",
+        "0006",
+        "0010"
+      ]
+    },
+    "lower|lower|mass_ratio|reverse|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 7,
+      "better_than_free_pole": 7,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 7,
+      "gain_vs_linear_min_median_max": [
+        -2.2463124935128835,
+        0.4370362322079952,
+        0.9410583311823616
+      ],
+      "median_gain_vs_free_pole": 0.3444673479147779,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.74832566940567,
+        11.265217387714737,
+        25.15563828668125,
+        11.089346933246613
+      ],
+      "worse_than_linear": [
+        "0005",
+        "0006",
+        "0010"
+      ]
+    },
+    "lower|high|source|shifted_forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 4,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -1.6660722862392179,
+        0.8713416086654202,
+        0.9857200641682019
+      ],
+      "median_gain_vs_free_pole": -7.819320619812512,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2690755160866028,
+        0.06031931306483855,
+        0.08947067952792784,
+        0.02774937787179197
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "lower|high|mass_ratio|shifted_forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 3,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -2.704441461635747,
+        0.8248354204579145,
+        0.9185314759024419
+      ],
+      "median_gain_vs_free_pole": -14.27346291494813,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2690755160866028,
+        0.09549807055113246,
+        0.08947067952792784,
+        0.02774937787179197
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "lower|lower|source|shifted_forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 4,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -1.671872797671612,
+        0.8719846802712317,
+        0.9856944272342604
+      ],
+      "median_gain_vs_free_pole": -7.881448872254957,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2690755160866028,
+        0.06023989507686327,
+        0.08947067952792784,
+        0.02774937787179197
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "lower|lower|mass_ratio|shifted_forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 3,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -2.7244087805810473,
+        0.8189724243750702,
+        0.9169121013077683
+      ],
+      "median_gain_vs_free_pole": -14.264671182257665,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.2690755160866028,
+        0.09708471998698184,
+        0.08947067952792784,
+        0.02774937787179197
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "lower|high|source|shifted_forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 7,
+      "better_than_free_q": 5,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.47385024827766864,
+        0.9394961987631498,
+        0.9831752211028895
+      ],
+      "median_gain_vs_free_pole": 0.4888357862344396,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.14169095550207894,
+        0.03481759615096447,
+        0.028625406568821603,
+        0.057005351523242334
+      ],
+      "worse_than_linear": []
+    },
+    "lower|high|mass_ratio|shifted_forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 1,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.29296083607334955,
+        0.7503773648756895,
+        0.8904738738342011
+      ],
+      "median_gain_vs_free_pole": -0.132730957729281,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.14169095550207894,
+        0.07094238132192793,
+        0.028625406568821603,
+        0.057005351523242334
+      ],
+      "worse_than_linear": []
+    },
+    "lower|lower|source|shifted_forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 7,
+      "better_than_free_q": 5,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.4731985856405484,
+        0.9390305462011248,
+        0.9833374261510816
+      ],
+      "median_gain_vs_free_pole": 0.49179234947814604,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.14169095550207894,
+        0.03488272263702809,
+        0.028625406568821603,
+        0.057005351523242334
+      ],
+      "worse_than_linear": []
+    },
+    "lower|lower|mass_ratio|shifted_forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 1,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.28782173977844094,
+        0.7462588410976765,
+        0.8887294120495423
+      ],
+      "median_gain_vs_free_pole": -0.15212712135924933,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.14169095550207894,
+        0.071877119643325,
+        0.028625406568821603,
+        0.057005351523242334
+      ],
+      "worse_than_linear": []
+    },
+    "lower|high|source|shifted_forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 8,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        0.08370161888151428,
+        0.9086993735793967,
+        0.9744201291729448
+      ],
+      "median_gain_vs_free_pole": 0.4601339924905701,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.17904332944342297,
+        0.05214815755180885,
+        0.11337041906608376,
+        0.10539979139777408
+      ],
+      "worse_than_linear": []
+    },
+    "lower|high|mass_ratio|shifted_forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 5,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 8,
+      "gain_vs_linear_min_median_max": [
+        -0.17200569545384692,
+        0.6844125404875365,
+        0.9165395675651256
+      ],
+      "median_gain_vs_free_pole": -0.021937444746090773,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.17904332944342297,
+        0.09642858730047651,
+        0.11337041906608376,
+        0.10539979139777408
+      ],
+      "worse_than_linear": [
+        "0010"
+      ]
+    },
+    "lower|lower|source|shifted_forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 8,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        0.08289119444185122,
+        0.9089451592894744,
+        0.974544506493746
+      ],
+      "median_gain_vs_free_pole": 0.45754490720241864,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.17904332944342297,
+        0.05222117664607402,
+        0.11337041906608376,
+        0.10539979139777408
+      ],
+      "worse_than_linear": []
+    },
+    "lower|lower|mass_ratio|shifted_forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 5,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 8,
+      "gain_vs_linear_min_median_max": [
+        -0.17909339932728274,
+        0.6786857596332646,
+        0.915320978344271
+      ],
+      "median_gain_vs_free_pole": -0.032921845634349634,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.17904332944342297,
+        0.09763268579723905,
+        0.11337041906608376,
+        0.10539979139777408
+      ],
+      "worse_than_linear": [
+        "0010"
+      ]
+    },
+    "lower|high|source|shifted_reverse|440_441": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 9,
+      "better_than_free_q": 7,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.7454977976750854,
+        0.9434808524438842,
+        0.9913013397831018
+      ],
+      "median_gain_vs_free_pole": 0.9636512254692196,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        1.2468111951367837,
+        0.3266862209599629,
+        0.6199798326772956,
+        1.658199902428317
+      ],
+      "worse_than_linear": []
+    },
+    "lower|high|mass_ratio|shifted_reverse|440_441": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 9,
+      "better_than_free_q": 5,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.5116016831897591,
+        0.8919621324821556,
+        0.9295651696237659
+      ],
+      "median_gain_vs_free_pole": 0.8179505707549231,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        1.2468111951367837,
+        0.4954213422098842,
+        0.6199798326772956,
+        1.658199902428317
+      ],
+      "worse_than_linear": []
+    },
+    "lower|lower|source|shifted_reverse|440_441": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 9,
+      "better_than_free_q": 7,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.7442938429069161,
+        0.9431377391813682,
+        0.9911911288395411
+      ],
+      "median_gain_vs_free_pole": 0.9635943255666259,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        1.2468111951367837,
+        0.32693695225537256,
+        0.6199798326772956,
+        1.658199902428317
+      ],
+      "worse_than_linear": []
+    },
+    "lower|lower|mass_ratio|shifted_reverse|440_441": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 9,
+      "better_than_free_q": 5,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.5067729826813134,
+        0.8883804286802568,
+        0.9264124145367671
+      ],
+      "median_gain_vs_free_pole": 0.8102660530138264,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        1.2468111951367837,
+        0.5016632827498966,
+        0.6199798326772956,
+        1.658199902428317
+      ],
+      "worse_than_linear": []
+    },
+    "lower|high|source|shifted_reverse|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 8,
+      "better_than_free_q": 9,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.3991426393891949,
+        0.8841722296906734,
+        0.9730474880833274
+      ],
+      "median_gain_vs_free_pole": 0.823686217059924,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.34675657633533,
+        5.65234095161706,
+        10.340569672293846,
+        11.507164243951163
+      ],
+      "worse_than_linear": []
+    },
+    "lower|high|mass_ratio|shifted_reverse|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 8,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.422512501372617,
+        0.7657244403602294,
+        0.9919621108179628
+      ],
+      "median_gain_vs_free_pole": 0.8481964380552686,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.34675657633533,
+        6.783864829294114,
+        10.340569672293846,
+        11.507164243951163
+      ],
+      "worse_than_linear": []
+    },
+    "lower|lower|source|shifted_reverse|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 8,
+      "better_than_free_q": 9,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.4006015092338775,
+        0.8843129444887958,
+        0.9727943428895051
+      ],
+      "median_gain_vs_free_pole": 0.8245019275728347,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.34675657633533,
+        5.664981674409512,
+        10.340569672293846,
+        11.507164243951163
+      ],
+      "worse_than_linear": []
+    },
+    "lower|lower|mass_ratio|shifted_reverse|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 8,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.4108252851965949,
+        0.7595259374658322,
+        0.9917649958734586
+      ],
+      "median_gain_vs_free_pole": 0.8455589210813517,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        15.34675657633533,
+        6.826261821768634,
+        10.340569672293846,
+        11.507164243951163
+      ],
+      "worse_than_linear": []
+    },
+    "lower|high|source|shifted_reverse|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 8,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -63.92092330530478,
+        0.815965456788694,
+        0.954205466115254
+      ],
+      "median_gain_vs_free_pole": 0.5569898215388001,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        18.343117645360117,
+        7.675473899367587,
+        25.39329402584042,
+        10.550373856032989
+      ],
+      "worse_than_linear": [
+        "0004"
+      ]
+    },
+    "lower|high|mass_ratio|shifted_reverse|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -38.095188701896646,
+        0.5356031711450446,
+        0.937030153469331
+      ],
+      "median_gain_vs_free_pole": 0.12898230954970547,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        18.343117645360117,
+        11.84156625114343,
+        25.39329402584042,
+        10.550373856032989
+      ],
+      "worse_than_linear": [
+        "0004"
+      ]
+    },
+    "lower|lower|source|shifted_reverse|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 8,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -63.79211000815236,
+        0.8148932433111367,
+        0.9546061248289561
+      ],
+      "median_gain_vs_free_pole": 0.5564675164396649,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        18.343117645360117,
+        7.687783208208687,
+        25.39329402584042,
+        10.550373856032989
+      ],
+      "worse_than_linear": [
+        "0004"
+      ]
+    },
+    "lower|lower|mass_ratio|shifted_reverse|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 6,
+      "better_than_free_q": 10,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -38.10566161030371,
+        0.5316759135879703,
+        0.9366535406137766
+      ],
+      "median_gain_vs_free_pole": 0.11376971617620402,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        18.343117645360117,
+        11.876224926056935,
+        25.39329402584042,
+        10.550373856032989
+      ],
+      "worse_than_linear": [
+        "0004"
+      ]
+    },
+    "lower|high|source|buffered_forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 2,
+      "better_than_free_q": 4,
+      "better_than_flipped": 9,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -3.6504917926533444,
+        0.6805625126511456,
+        0.9818974233153279
+      ],
+      "median_gain_vs_free_pole": -8.009127330852035,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.5114374717528523,
+        0.21917225716603117,
+        0.3050947535648957,
+        0.08637729763569375
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "lower|high|mass_ratio|buffered_forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 8,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 5,
+      "better_than_flipped": 9,
+      "rms_improvement_above_resolution_difference": 8,
+      "gain_vs_linear_min_median_max": [
+        -4.519415424346,
+        0.7864257991138579,
+        0.9223487001528969
+      ],
+      "median_gain_vs_free_pole": -6.000875196345991,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.5114374717528523,
+        0.20366689430020168,
+        0.3050947535648957,
+        0.08637729763569375
+      ],
+      "worse_than_linear": [
+        "0011",
+        "0012"
+      ]
+    },
+    "lower|lower|source|buffered_forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 2,
+      "better_than_free_q": 4,
+      "better_than_flipped": 9,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -3.655639455348064,
+        0.6813373023853642,
+        0.9819557646424568
+      ],
+      "median_gain_vs_free_pole": -7.985426540110464,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.5114374717528523,
+        0.2188829305462136,
+        0.3050947535648957,
+        0.08637729763569375
+      ],
+      "worse_than_linear": [
+        "0012"
+      ]
+    },
+    "lower|lower|mass_ratio|buffered_forward|440_441": {
+      "sources": 10,
+      "better_than_linear": 8,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 5,
+      "better_than_flipped": 9,
+      "rms_improvement_above_resolution_difference": 8,
+      "gain_vs_linear_min_median_max": [
+        -4.535510217952778,
+        0.7883719974520095,
+        0.9216699344427514
+      ],
+      "median_gain_vs_free_pole": -6.008852389518859,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.5114374717528523,
+        0.20374349183937962,
+        0.3050947535648957,
+        0.08637729763569375
+      ],
+      "worse_than_linear": [
+        "0011",
+        "0012"
+      ]
+    },
+    "lower|high|source|buffered_forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.4877012208768654,
+        0.8896838748263252,
+        0.989800111082238
+      ],
+      "median_gain_vs_free_pole": -0.7768069104131463,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.28332168792088636,
+        0.0646373044743496,
+        0.10850084870888765,
+        0.06284906564784372
+      ],
+      "worse_than_linear": []
+    },
+    "lower|high|mass_ratio|buffered_forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 5,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.2538671401358906,
+        0.7332340232834209,
+        0.8152584667211493
+      ],
+      "median_gain_vs_free_pole": -2.1922785700871463,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.28332168792088636,
+        0.1330785029781498,
+        0.10850084870888765,
+        0.06284906564784372
+      ],
+      "worse_than_linear": []
+    },
+    "lower|lower|source|buffered_forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 6,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.4863020597647848,
+        0.8903159051844074,
+        0.9896799925712875
+      ],
+      "median_gain_vs_free_pole": -0.785547036522882,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.28332168792088636,
+        0.06486094811618183,
+        0.10850084870888765,
+        0.06284906564784372
+      ],
+      "worse_than_linear": []
+    },
+    "lower|lower|mass_ratio|buffered_forward|440_441_442": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 0,
+      "better_than_free_q": 4,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.24854681876195528,
+        0.7260275301265826,
+        0.810082792320764
+      ],
+      "median_gain_vs_free_pole": -2.219800336825818,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.28332168792088636,
+        0.13487729769101708,
+        0.10850084870888765,
+        0.06284906564784372
+      ],
+      "worse_than_linear": []
+    },
+    "lower|high|source|buffered_forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 8,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.12156904898780618,
+        0.7795624447678697,
+        0.9685159361932831
+      ],
+      "median_gain_vs_free_pole": -0.40410171772734205,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.4188192023214903,
+        0.13291642347114738,
+        0.1750378865475217,
+        0.15632828134568877
+      ],
+      "worse_than_linear": []
+    },
+    "lower|high|mass_ratio|buffered_forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 2,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -0.1446235534631921,
+        0.6574620059002965,
+        0.7492842439478062
+      ],
+      "median_gain_vs_free_pole": -0.9747201191304221,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.4188192023214903,
+        0.23657952481203104,
+        0.1750378865475217,
+        0.15632828134568877
+      ],
+      "worse_than_linear": [
+        "0010"
+      ]
+    },
+    "lower|lower|source|buffered_forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 10,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 8,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 10,
+      "gain_vs_linear_min_median_max": [
+        0.11850693928019196,
+        0.7802118177696741,
+        0.9685262256959465
+      ],
+      "median_gain_vs_free_pole": -0.4104038377559803,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.4188192023214903,
+        0.13317129545723858,
+        0.1750378865475217,
+        0.15632828134568877
+      ],
+      "worse_than_linear": []
+    },
+    "lower|lower|mass_ratio|buffered_forward|440_441_442_540": {
+      "sources": 10,
+      "better_than_linear": 9,
+      "better_than_free_pole": 4,
+      "better_than_free_q": 2,
+      "better_than_flipped": 10,
+      "rms_improvement_above_resolution_difference": 9,
+      "gain_vs_linear_min_median_max": [
+        -0.1532052094533609,
+        0.6558148171259794,
+        0.7441753494501839
+      ],
+      "median_gain_vs_free_pole": -0.9913774117498169,
+      "median_errors_linear_fixed_free_q_free_pole": [
+        0.4188192023214903,
+        0.23805129165924788,
+        0.1750378865475217,
+        0.15632828134568877
+      ],
+      "worse_than_linear": [
+        "0010"
+      ]
+    }
+  },
+  "synthetic": {
+    "linear_only|source|forward": {
+      "sources": 10,
+      "max_abs_recovered_assumed_q_coupling": 2.693225744519147e-16,
+      "max_abs_coupling_error": 2.693225744519147e-16,
+      "max_fixed_q_error": 1.8283767033039204e-15,
+      "frozen_nr_better_than_linear": 0,
+      "better_than_linear": null,
+      "median_gain_vs_linear": null,
+      "free_pole_better_than_fixed": null
+    },
+    "linear_only|source|reverse": {
+      "sources": 10,
+      "max_abs_recovered_assumed_q_coupling": 2.693225744519147e-16,
+      "max_abs_coupling_error": 2.693225744519147e-16,
+      "max_fixed_q_error": 4.160190304637567e-13,
+      "frozen_nr_better_than_linear": 0,
+      "better_than_linear": null,
+      "median_gain_vs_linear": null,
+      "free_pole_better_than_fixed": null
+    },
+    "linear_only|mass_ratio|forward": {
+      "sources": 10,
+      "max_abs_recovered_assumed_q_coupling": 2.6140674648939625e-16,
+      "max_abs_coupling_error": 2.6140674648939625e-16,
+      "max_fixed_q_error": 1.797284874165972e-15,
+      "frozen_nr_better_than_linear": 0,
+      "better_than_linear": null,
+      "median_gain_vs_linear": null,
+      "free_pole_better_than_fixed": null
+    },
+    "linear_only|mass_ratio|reverse": {
+      "sources": 10,
+      "max_abs_recovered_assumed_q_coupling": 2.6140674648939625e-16,
+      "max_abs_coupling_error": 2.6140674648939625e-16,
+      "max_fixed_q_error": 5.386863339099996e-13,
+      "frozen_nr_better_than_linear": 0,
+      "better_than_linear": null,
+      "median_gain_vs_linear": null,
+      "free_pole_better_than_fixed": null
+    },
+    "planted|source|forward": {
+      "sources": 10,
+      "max_abs_recovered_assumed_q_coupling": 0.1499999999999995,
+      "max_abs_coupling_error": 6.172496182650946e-16,
+      "max_fixed_q_error": 2.206423037533189e-15,
+      "frozen_nr_better_than_linear": 10,
+      "better_than_linear": 10,
+      "median_gain_vs_linear": 1.0,
+      "free_pole_better_than_fixed": null
+    },
+    "planted|source|reverse": {
+      "sources": 10,
+      "max_abs_recovered_assumed_q_coupling": 0.1499999999999995,
+      "max_abs_coupling_error": 6.172496182650946e-16,
+      "max_fixed_q_error": 2.744098313593204e-13,
+      "frozen_nr_better_than_linear": 10,
+      "better_than_linear": 10,
+      "median_gain_vs_linear": 1.0,
+      "free_pole_better_than_fixed": null
+    },
+    "planted|mass_ratio|forward": {
+      "sources": 10,
+      "max_abs_recovered_assumed_q_coupling": 0.1499999999999994,
+      "max_abs_coupling_error": 5.689893001203927e-16,
+      "max_fixed_q_error": 2.0367876084994818e-15,
+      "frozen_nr_better_than_linear": 10,
+      "better_than_linear": 10,
+      "median_gain_vs_linear": 1.0,
+      "free_pole_better_than_fixed": null
+    },
+    "planted|mass_ratio|reverse": {
+      "sources": 10,
+      "max_abs_recovered_assumed_q_coupling": 0.1499999999999994,
+      "max_abs_coupling_error": 5.689893001203927e-16,
+      "max_fixed_q_error": 3.637432718200358e-13,
+      "frozen_nr_better_than_linear": 10,
+      "better_than_linear": 10,
+      "median_gain_vs_linear": 1.0,
+      "free_pole_better_than_fixed": null
+    },
+    "detuned|source|forward": {
+      "sources": 10,
+      "max_abs_recovered_assumed_q_coupling": 0.05136449734301473,
+      "max_abs_coupling_error": null,
+      "max_fixed_q_error": 0.027774067628307246,
+      "frozen_nr_better_than_linear": 0,
+      "better_than_linear": 10,
+      "median_gain_vs_linear": 0.9198774897357261,
+      "free_pole_better_than_fixed": 10
+    },
+    "detuned|source|reverse": {
+      "sources": 10,
+      "max_abs_recovered_assumed_q_coupling": 0.05136449734301473,
+      "max_abs_coupling_error": null,
+      "max_fixed_q_error": 2.181520997374681,
+      "frozen_nr_better_than_linear": 0,
+      "better_than_linear": 10,
+      "median_gain_vs_linear": 0.8939647380584066,
+      "free_pole_better_than_fixed": 10
+    },
+    "detuned|mass_ratio|forward": {
+      "sources": 10,
+      "max_abs_recovered_assumed_q_coupling": 0.054019104645564565,
+      "max_abs_coupling_error": null,
+      "max_fixed_q_error": 0.023008469215156757,
+      "frozen_nr_better_than_linear": 0,
+      "better_than_linear": 10,
+      "median_gain_vs_linear": 0.9449954650725554,
+      "free_pole_better_than_fixed": 10
+    },
+    "detuned|mass_ratio|reverse": {
+      "sources": 10,
+      "max_abs_recovered_assumed_q_coupling": 0.054019104645564565,
+      "max_abs_coupling_error": null,
+      "max_fixed_q_error": 2.3210873920846375,
+      "frozen_nr_better_than_linear": 0,
+      "better_than_linear": 10,
+      "median_gain_vs_linear": 0.8798441770956671,
+      "free_pole_better_than_fixed": 10
+    }
+  },
+  "invariance_checks": {
+    "azimuth_ratio_abs_error": 1.1949462321924152e-16,
+    "amplitude_epoch_ratio_abs_error": 1.7225376107857806e-16,
+    "fixed_model_alternative_solve_abs_error": 5.551115123125783e-17
+  },
+  "independent_primary_solvers": {
+    "max_absolute_fixed_error_difference": 2.4424906541753444e-15,
+    "max_absolute_free_pole_error_difference": 8.601121155582536e-08,
+    "independent_free_pole_optimizer": "Direct complex least squares; seeded differential evolution; real QR evaluation.",
+    "fixed_better_than_alternate_free_pole_source_group": [
+      4,
+      0
+    ]
+  }
+}

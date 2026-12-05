@@ -1,0 +1,77 @@
+{
+  "modifications": "Only h22 and h44 retained, peak-centered and resampled; Kerr frequencies added.",
+  "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+  "qnm": "0.4.4",
+  "qnm_paper": "https://arxiv.org/abs/1908.10377",
+  "simulations": [
+    {
+      "sxs_id": "0305",
+      "waveform": "center-of-mass corrected strain, Lev6, extrapolation N2",
+      "mass_unit_factor": 1.000016001308,
+      "remnant_mass": 0.952032939704,
+      "remnant_spin": 0.6920851868180025,
+      "native_t_peak_h22": 3692.720792841391,
+      "source": "https://zenodo.org/records/1215528",
+      "authors": "SXS Collaboration (Kidder et al.)",
+      "files": [
+        {
+          "name": "SXS_0305_full.h5",
+          "url": "https://zenodo.org/api/records/1215528/files/SXS:BBH:0305/Lev6/rhOverM_Asymptotic_GeometricUnits_CoM.h5/content",
+          "md5": "287f9cf45c3fede8db7154fcd9ffd51c"
+        },
+        {
+          "name": "SXS_0305_meta.json",
+          "url": "https://zenodo.org/api/records/1215528/files/SXS:BBH:0305/Lev6/metadata.json/content",
+          "md5": "a12bdea8cdc64fdde6917c34674413c8"
+        }
+      ],
+      "tau_q_in_final_mass_units": 6.166225754246823
+    },
+    {
+      "sxs_id": "2420",
+      "waveform": "superrest CCE Bondi mass-aspect contribution to strain; excludes null-memory term",
+      "mass_unit_factor": 0.9999896247960001,
+      "remnant_mass": 0.945502783778,
+      "remnant_spin": 0.746403828362,
+      "native_t_peak_h22": 31.800004366379948,
+      "source": "https://zenodo.org/records/15086488",
+      "authors": "M. Giesler et al.",
+      "files": [
+        {
+          "name": "SXS_BBH_2420_rhOverM_BondiCce_R0207_superrest_mass_aspect_contribution.h5",
+          "url": "https://zenodo.org/records/15086488/files/SXS_BBH_2420_rhOverM_BondiCce_R0207_superrest_mass_aspect_contribution.h5?download=1",
+          "md5": "9b33b4f9284a48ce6219c370dd87f31d"
+        },
+        {
+          "name": "SXS_BBH_2420_metadata.txt",
+          "url": "https://zenodo.org/records/15086488/files/SXS_BBH_2420_metadata.txt?download=1",
+          "md5": "e2e7b67609fcd2bacd401ae5fb644eef"
+        }
+      ],
+      "tau_q_in_final_mass_units": 6.346609810391534
+    },
+    {
+      "sxs_id": "2423",
+      "waveform": "superrest CCE Bondi mass-aspect contribution to strain; excludes null-memory term",
+      "mass_unit_factor": 1.000108605733,
+      "remnant_mass": 0.906132389374,
+      "remnant_spin": 0.9190945008990001,
+      "native_t_peak_h22": 0.6344302742631451,
+      "source": "https://zenodo.org/records/15086488",
+      "authors": "M. Giesler et al.",
+      "files": [
+        {
+          "name": "SXS_BBH_2423_rhOverM_BondiCce_R0219_superrest_mass_aspect_contribution.h5",
+          "url": "https://zenodo.org/records/15086488/files/SXS_BBH_2423_rhOverM_BondiCce_R0219_superrest_mass_aspect_contribution.h5?download=1",
+          "md5": "3dcac6661afeedc78f0a107eb5061448"
+        },
+        {
+          "name": "SXS_BBH_2423_metadata.txt",
+          "url": "https://zenodo.org/records/15086488/files/SXS_BBH_2423_metadata.txt?download=1",
+          "md5": "3ba479c44dd418a10c593a94858db24c"
+        }
+      ],
+      "tau_q_in_final_mass_units": 8.155387409164934
+    }
+  ]
+}

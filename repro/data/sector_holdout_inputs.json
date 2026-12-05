@@ -1,0 +1,856 @@
+{
+  "normalization": "Stored strains are r h_lm/M_ref. For the test multiply every mode by M_ref/M_f.",
+  "extra_omega": "s=-2 prograde Kerr frequencies, exp(-i omega u), remnant-mass units.",
+  "extra_lower_omega_order": [
+    "220",
+    "221",
+    "222",
+    "440",
+    "441"
+  ],
+  "extraction": "Same inertial-frame conversion, |h22| peak and resampling as prepare_extcce.py.",
+  "qnm": "0.4.4",
+  "sxs": "2026.0.8",
+  "records": [
+    {
+      "case": "0001",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 292,
+      "q_reference": 1.0000000086440006,
+      "q_family": 1,
+      "remnant": 0.951619189699,
+      "mass_scale": 0.999999929152,
+      "spin": 0.686441922817,
+      "omega_extra": {
+        "442": [
+          1.1171257969857054,
+          -0.4268768932064086
+        ],
+        "540": [
+          1.331161165559342,
+          -0.08628825635061904
+        ]
+      },
+      "peak_coordinate": 5976.3386716138675,
+      "record": 10783245,
+      "doi": "10.5281/zenodo.10783245",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0292_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783245/files/Lev5/rhOverM_BondiCce_R0292_CoM.h5/content",
+          "md5": "9416659d1d9fbf6477019fcfcfb1e87d"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0292_CoM.json",
+          "url": "https://zenodo.org/api/records/10783245/files/Lev5/rhOverM_BondiCce_R0292_CoM.json/content",
+          "md5": "2eb99891af28ceb4f648037e06807ca3"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783245/files/Lev5/metadata.json/content",
+          "md5": "cb414e8e5425644b737f708eb1325067"
+        }
+      }
+    },
+    {
+      "case": "0001",
+      "resolution": "lower",
+      "lev": 4,
+      "radius": 292,
+      "q_reference": 1.0000000086440006,
+      "q_family": 1,
+      "remnant": 0.951618689097,
+      "mass_scale": 0.999999929152,
+      "spin": 0.68643641943,
+      "omega_extra": {
+        "442": [
+          1.1171208794811986,
+          -0.4268781372004316
+        ],
+        "540": [
+          1.3311566842047802,
+          -0.08628848158858668
+        ]
+      },
+      "peak_coordinate": 5976.159123790154,
+      "record": 10783245,
+      "doi": "10.5281/zenodo.10783245",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev4/rhOverM_BondiCce_R0292_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783245/files/Lev4/rhOverM_BondiCce_R0292_CoM.h5/content",
+          "md5": "d5d90195f7053d93651046c2567d18d6"
+        },
+        "wave.json": {
+          "key": "Lev4/rhOverM_BondiCce_R0292_CoM.json",
+          "url": "https://zenodo.org/api/records/10783245/files/Lev4/rhOverM_BondiCce_R0292_CoM.json/content",
+          "md5": "456c48ccd450f298772191e3087035e5"
+        },
+        "metadata.json": {
+          "key": "Lev4/metadata.json",
+          "url": "https://zenodo.org/api/records/10783245/files/Lev4/metadata.json/content",
+          "md5": "e6b073b3e175458e165e9567eac02f7d"
+        }
+      }
+    },
+    {
+      "case": "0002",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 261,
+      "q_reference": 1.00000000095,
+      "q_family": 1,
+      "remnant": 0.945511134141,
+      "mass_scale": 1.000000024565,
+      "spin": 0.746428620809,
+      "omega_extra": {
+        "442": [
+          1.1756665321675204,
+          -0.41113002566771945
+        ],
+        "540": [
+          1.3842592064346821,
+          -0.08340876979126555
+        ]
+      },
+      "peak_coordinate": 4965.434805768461,
+      "record": 10783515,
+      "doi": "10.5281/zenodo.10783515",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0261_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783515/files/Lev5/rhOverM_BondiCce_R0261_CoM.h5/content",
+          "md5": "4981bf81a4c62073c55e31461023d96e"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0261_CoM.json",
+          "url": "https://zenodo.org/api/records/10783515/files/Lev5/rhOverM_BondiCce_R0261_CoM.json/content",
+          "md5": "9da27830cdff65fdb0b1fe51570786cb"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783515/files/Lev5/metadata.json/content",
+          "md5": "941bc7fbe3b7f72bea9b2595b8fb6b10"
+        }
+      }
+    },
+    {
+      "case": "0002",
+      "resolution": "lower",
+      "lev": 4,
+      "radius": 261,
+      "q_reference": 1.00000000095,
+      "q_family": 1,
+      "remnant": 0.945510539816,
+      "mass_scale": 1.000000024565,
+      "spin": 0.746424090753,
+      "omega_extra": {
+        "442": [
+          1.1756616900242387,
+          -0.41113140529893993
+        ],
+        "540": [
+          1.3842548365412517,
+          -0.0834090242869962
+        ]
+      },
+      "peak_coordinate": 4965.256419629385,
+      "record": 10783515,
+      "doi": "10.5281/zenodo.10783515",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev4/rhOverM_BondiCce_R0261_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783515/files/Lev4/rhOverM_BondiCce_R0261_CoM.h5/content",
+          "md5": "fed69fe95355ca0264277216508da598"
+        },
+        "wave.json": {
+          "key": "Lev4/rhOverM_BondiCce_R0261_CoM.json",
+          "url": "https://zenodo.org/api/records/10783515/files/Lev4/rhOverM_BondiCce_R0261_CoM.json/content",
+          "md5": "c4e2d8847c0bb25ee68a3c4741906d6a"
+        },
+        "metadata.json": {
+          "key": "Lev4/metadata.json",
+          "url": "https://zenodo.org/api/records/10783515/files/Lev4/metadata.json/content",
+          "md5": "631e27a1e4a8cdf4b08253a4bdab5be7"
+        }
+      }
+    },
+    {
+      "case": "0003",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 250,
+      "q_reference": 1.0000000033019931,
+      "q_family": 1,
+      "remnant": 0.937592147782,
+      "mass_scale": 1.000002074533,
+      "spin": 0.803761187632,
+      "omega_extra": {
+        "442": [
+          1.2435964741379486,
+          -0.390531994689358
+        ],
+        "540": [
+          1.4451562513414946,
+          -0.07957462284191402
+        ]
+      },
+      "peak_coordinate": 4819.568488275177,
+      "record": 10783526,
+      "doi": "10.5281/zenodo.10783526",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0250_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783526/files/Lev5/rhOverM_BondiCce_R0250_CoM.h5/content",
+          "md5": "a7346fb7a537a5d3929917eeadce61bc"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0250_CoM.json",
+          "url": "https://zenodo.org/api/records/10783526/files/Lev5/rhOverM_BondiCce_R0250_CoM.json/content",
+          "md5": "923f5aa6dc7d9c2f48493615ef5a7b0f"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783526/files/Lev5/metadata.json/content",
+          "md5": "ecc0330f7b56a0a4532680180f0364d6"
+        }
+      }
+    },
+    {
+      "case": "0003",
+      "resolution": "lower",
+      "lev": 4,
+      "radius": 250,
+      "q_reference": 1.0000000033019931,
+      "q_family": 1,
+      "remnant": 0.937590733424,
+      "mass_scale": 1.000002074533,
+      "spin": 0.803756829604,
+      "omega_extra": {
+        "442": [
+          1.2435907264399877,
+          -0.3905338422023028
+        ],
+        "540": [
+          1.4451511354725215,
+          -0.07957496950793076
+        ]
+      },
+      "peak_coordinate": 4819.414209369509,
+      "record": 10783526,
+      "doi": "10.5281/zenodo.10783526",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev4/rhOverM_BondiCce_R0250_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783526/files/Lev4/rhOverM_BondiCce_R0250_CoM.h5/content",
+          "md5": "3f1cad313a7df2625f2927e8d109884c"
+        },
+        "wave.json": {
+          "key": "Lev4/rhOverM_BondiCce_R0250_CoM.json",
+          "url": "https://zenodo.org/api/records/10783526/files/Lev4/rhOverM_BondiCce_R0250_CoM.json/content",
+          "md5": "9150aeb3e29259cb95cf93c1b08d526e"
+        },
+        "metadata.json": {
+          "key": "Lev4/metadata.json",
+          "url": "https://zenodo.org/api/records/10783526/files/Lev4/metadata.json/content",
+          "md5": "f395480b25b104b97805a54414e85b1e"
+        }
+      }
+    },
+    {
+      "case": "0004",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 236,
+      "q_reference": 1.0000000053199436,
+      "q_family": 1,
+      "remnant": 0.926848035701,
+      "mass_scale": 1.000010596984,
+      "spin": 0.857808919072,
+      "omega_extra": {
+        "442": [
+          1.3243098740070192,
+          -0.36285749823587565
+        ],
+        "540": [
+          1.5162981617883318,
+          -0.07433714636969621
+        ]
+      },
+      "peak_coordinate": 4612.156896436869,
+      "record": 10783534,
+      "doi": "10.5281/zenodo.10783534",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0236_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783534/files/Lev5/rhOverM_BondiCce_R0236_CoM.h5/content",
+          "md5": "81baf0418a63b89fd2a48d41ed0646b9"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0236_CoM.json",
+          "url": "https://zenodo.org/api/records/10783534/files/Lev5/rhOverM_BondiCce_R0236_CoM.json/content",
+          "md5": "b83ec19764939b0b9bf2649aa86319cd"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783534/files/Lev5/metadata.json/content",
+          "md5": "5cafb7daf8a6f8c194db1127489f2d09"
+        }
+      }
+    },
+    {
+      "case": "0004",
+      "resolution": "lower",
+      "lev": 4,
+      "radius": 236,
+      "q_reference": 1.0000000053199436,
+      "q_family": 1,
+      "remnant": 0.926846294054,
+      "mass_scale": 1.000010596984,
+      "spin": 0.857805255003,
+      "omega_extra": {
+        "442": [
+          1.3243036370781383,
+          -0.36285976981179047
+        ],
+        "540": [
+          1.5162927221728804,
+          -0.07433757956099843
+        ]
+      },
+      "peak_coordinate": 4611.917721333079,
+      "record": 10783534,
+      "doi": "10.5281/zenodo.10783534",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev4/rhOverM_BondiCce_R0236_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783534/files/Lev4/rhOverM_BondiCce_R0236_CoM.h5/content",
+          "md5": "3e15935cddac44f8d563331b0e72d7b3"
+        },
+        "wave.json": {
+          "key": "Lev4/rhOverM_BondiCce_R0236_CoM.json",
+          "url": "https://zenodo.org/api/records/10783534/files/Lev4/rhOverM_BondiCce_R0236_CoM.json/content",
+          "md5": "676eb6c8ef4bded331e4629da1d7ef3e"
+        },
+        "metadata.json": {
+          "key": "Lev4/metadata.json",
+          "url": "https://zenodo.org/api/records/10783534/files/Lev4/metadata.json/content",
+          "md5": "46f4a374bae33cc576eb70f3fa6f2d47"
+        }
+      }
+    },
+    {
+      "case": "0005",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 274,
+      "q_reference": 1.0000000021399997,
+      "q_family": 1,
+      "remnant": 0.951587720863,
+      "mass_scale": 1.000000141168,
+      "spin": 0.686299702021,
+      "omega_extra": {
+        "442": [
+          1.1169987404908452,
+          -0.4269090307526691
+        ],
+        "540": [
+          1.3310453770690351,
+          -0.08629407505735424
+        ]
+      },
+      "peak_coordinate": 5155.526789914878,
+      "record": 10783547,
+      "doi": "10.5281/zenodo.10783547",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0274_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783547/files/Lev5/rhOverM_BondiCce_R0274_CoM.h5/content",
+          "md5": "18fc4e37c55cdc2d93d1f2be061da0d1"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0274_CoM.json",
+          "url": "https://zenodo.org/api/records/10783547/files/Lev5/rhOverM_BondiCce_R0274_CoM.json/content",
+          "md5": "0de43bf11ddfcef4f4cb934e56b08286"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783547/files/Lev5/metadata.json/content",
+          "md5": "878f1dc8bbcea4f26a49ccb493eb65b4"
+        }
+      }
+    },
+    {
+      "case": "0005",
+      "resolution": "lower",
+      "lev": 4,
+      "radius": 274,
+      "q_reference": 1.0000000021399997,
+      "q_family": 1,
+      "remnant": 0.951590264939,
+      "mass_scale": 1.000000141168,
+      "spin": 0.686294106831,
+      "omega_extra": {
+        "442": [
+          1.1169937428954746,
+          -0.4269102946580435
+        ],
+        "540": [
+          1.3310408226402453,
+          -0.0862943038900019
+        ]
+      },
+      "peak_coordinate": 5155.328757354708,
+      "record": 10783547,
+      "doi": "10.5281/zenodo.10783547",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev4/rhOverM_BondiCce_R0274_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783547/files/Lev4/rhOverM_BondiCce_R0274_CoM.h5/content",
+          "md5": "df4f45a99e6d4a5b2aee983b8c8353e1"
+        },
+        "wave.json": {
+          "key": "Lev4/rhOverM_BondiCce_R0274_CoM.json",
+          "url": "https://zenodo.org/api/records/10783547/files/Lev4/rhOverM_BondiCce_R0274_CoM.json/content",
+          "md5": "713b0b733141b0eee72afd213a715ca8"
+        },
+        "metadata.json": {
+          "key": "Lev4/metadata.json",
+          "url": "https://zenodo.org/api/records/10783547/files/Lev4/metadata.json/content",
+          "md5": "165f6b4b27627b8d82611a47627001fd"
+        }
+      }
+    },
+    {
+      "case": "0006",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 273,
+      "q_reference": 1.0000002941874941,
+      "q_family": 1,
+      "remnant": 0.951494964439,
+      "mass_scale": 1.0000018663499999,
+      "spin": 0.685872904094,
+      "omega_extra": {
+        "442": [
+          1.1166177454275554,
+          -0.4270053460255774
+        ],
+        "540": [
+          1.3306981573189414,
+          -0.0863115119527012
+        ]
+      },
+      "peak_coordinate": 5153.312649782785,
+      "record": 10783566,
+      "doi": "10.5281/zenodo.10783566",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0273_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783566/files/Lev5/rhOverM_BondiCce_R0273_CoM.h5/content",
+          "md5": "61134bae97815bd553e4765114e50bba"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0273_CoM.json",
+          "url": "https://zenodo.org/api/records/10783566/files/Lev5/rhOverM_BondiCce_R0273_CoM.json/content",
+          "md5": "6e13b514a08d9069b20ff03c132ed970"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783566/files/Lev5/metadata.json/content",
+          "md5": "9f095253d9348178431f08056624264c"
+        }
+      }
+    },
+    {
+      "case": "0006",
+      "resolution": "lower",
+      "lev": 4,
+      "radius": 273,
+      "q_reference": 1.0000002941874941,
+      "q_family": 1,
+      "remnant": 0.95149482619,
+      "mass_scale": 1.0000018663499999,
+      "spin": 0.685868080545,
+      "omega_extra": {
+        "442": [
+          1.116613442060175,
+          -0.42700643345755523
+        ],
+        "540": [
+          1.3306942353329374,
+          -0.08631170880746296
+        ]
+      },
+      "peak_coordinate": 5153.145991389992,
+      "record": 10783566,
+      "doi": "10.5281/zenodo.10783566",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev4/rhOverM_BondiCce_R0273_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783566/files/Lev4/rhOverM_BondiCce_R0273_CoM.h5/content",
+          "md5": "e9ea14cb5f63eae788cabcd973edafdb"
+        },
+        "wave.json": {
+          "key": "Lev4/rhOverM_BondiCce_R0273_CoM.json",
+          "url": "https://zenodo.org/api/records/10783566/files/Lev4/rhOverM_BondiCce_R0273_CoM.json/content",
+          "md5": "3eef07e48ecd23d97d7231dad0f22fcc"
+        },
+        "metadata.json": {
+          "key": "Lev4/metadata.json",
+          "url": "https://zenodo.org/api/records/10783566/files/Lev4/metadata.json/content",
+          "md5": "6ae54dad232ab6229f28f0b1d3505293"
+        }
+      }
+    },
+    {
+      "case": "0007",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 270,
+      "q_reference": 1.0000013778652452,
+      "q_family": 1,
+      "remnant": 0.951341646915,
+      "mass_scale": 1.0000099457929998,
+      "spin": 0.685153400758,
+      "omega_extra": {
+        "442": [
+          1.1159764585636598,
+          -0.42716728251219765
+        ],
+        "540": [
+          1.3301136759503833,
+          -0.08634082348920494
+        ]
+      },
+      "peak_coordinate": 5112.016541879751,
+      "record": 10783575,
+      "doi": "10.5281/zenodo.10783575",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0270_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783575/files/Lev5/rhOverM_BondiCce_R0270_CoM.h5/content",
+          "md5": "d0f0b7e6809d5aa21786630fd7827a1e"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0270_CoM.json",
+          "url": "https://zenodo.org/api/records/10783575/files/Lev5/rhOverM_BondiCce_R0270_CoM.json/content",
+          "md5": "8d05b383d44dbc017b5c660b8b0ce768"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783575/files/Lev5/metadata.json/content",
+          "md5": "fd8181068f4b88ec82fe9956f6165a80"
+        }
+      }
+    },
+    {
+      "case": "0007",
+      "resolution": "lower",
+      "lev": 4,
+      "radius": 270,
+      "q_reference": 1.0000013778652452,
+      "q_family": 1,
+      "remnant": 0.951340604915,
+      "mass_scale": 1.0000099457929998,
+      "spin": 0.68514805175,
+      "omega_extra": {
+        "442": [
+          1.1159716957376224,
+          -0.4271684843649409
+        ],
+        "540": [
+          1.3301093348079314,
+          -0.08634104100680054
+        ]
+      },
+      "peak_coordinate": 5111.760567921505,
+      "record": 10783575,
+      "doi": "10.5281/zenodo.10783575",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev4/rhOverM_BondiCce_R0270_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783575/files/Lev4/rhOverM_BondiCce_R0270_CoM.h5/content",
+          "md5": "46619d572221270a22af865b03973de9"
+        },
+        "wave.json": {
+          "key": "Lev4/rhOverM_BondiCce_R0270_CoM.json",
+          "url": "https://zenodo.org/api/records/10783575/files/Lev4/rhOverM_BondiCce_R0270_CoM.json/content",
+          "md5": "1e31b1e315fb8bf4ddecbf5525a569ee"
+        },
+        "metadata.json": {
+          "key": "Lev4/metadata.json",
+          "url": "https://zenodo.org/api/records/10783575/files/Lev4/metadata.json/content",
+          "md5": "4c302a8314758100b2b30d335ca2478c"
+        }
+      }
+    },
+    {
+      "case": "0010",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 235,
+      "q_reference": 3.9999904313800387,
+      "q_family": 4,
+      "remnant": 0.977923534854,
+      "mass_scale": 0.999998090356,
+      "spin": 0.471626482505,
+      "omega_extra": {
+        "442": [
+          0.9660331116661648,
+          -0.4587156840861457
+        ],
+        "540": [
+          1.1921736274573014,
+          -0.09186486873581326
+        ]
+      },
+      "peak_coordinate": 4836.489774469979,
+      "record": 10783609,
+      "doi": "10.5281/zenodo.10783609",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0235_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783609/files/Lev5/rhOverM_BondiCce_R0235_CoM.h5/content",
+          "md5": "3c4dfcf23192b4435f2a4759e3fb60e2"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0235_CoM.json",
+          "url": "https://zenodo.org/api/records/10783609/files/Lev5/rhOverM_BondiCce_R0235_CoM.json/content",
+          "md5": "0648b36148507e92ae0f492c0758ff1e"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783609/files/Lev5/metadata.json/content",
+          "md5": "191f3a2e7ef8656454f498fd076f5b8b"
+        }
+      }
+    },
+    {
+      "case": "0010",
+      "resolution": "lower",
+      "lev": 4,
+      "radius": 235,
+      "q_reference": 3.9999904313800387,
+      "q_family": 4,
+      "remnant": 0.977913595064,
+      "mass_scale": 0.999998090356,
+      "spin": 0.47164618676,
+      "omega_extra": {
+        "442": [
+          0.9660442092639838,
+          -0.4587138230210097
+        ],
+        "540": [
+          1.1921839120027078,
+          -0.09186455952369114
+        ]
+      },
+      "peak_coordinate": 4836.645013872972,
+      "record": 10783609,
+      "doi": "10.5281/zenodo.10783609",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev4/rhOverM_BondiCce_R0235_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783609/files/Lev4/rhOverM_BondiCce_R0235_CoM.h5/content",
+          "md5": "56e2b7fbd0c33e06c8cce9c7dd22a691"
+        },
+        "wave.json": {
+          "key": "Lev4/rhOverM_BondiCce_R0235_CoM.json",
+          "url": "https://zenodo.org/api/records/10783609/files/Lev4/rhOverM_BondiCce_R0235_CoM.json/content",
+          "md5": "532d621e22e2d6d5c9785812c6276dd1"
+        },
+        "metadata.json": {
+          "key": "Lev4/metadata.json",
+          "url": "https://zenodo.org/api/records/10783609/files/Lev4/metadata.json/content",
+          "md5": "ce7de00348fa43cc226e82609f82108f"
+        }
+      }
+    },
+    {
+      "case": "0011",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 222,
+      "q_reference": 3.9999905190868943,
+      "q_family": 4,
+      "remnant": 0.970266329552,
+      "mass_scale": 1.000005686838,
+      "spin": 0.6859858528020021,
+      "omega_extra": {
+        "442": [
+          1.1167185296703885,
+          -0.42697987561190864
+        ],
+        "540": [
+          1.3307900089415752,
+          -0.08630690102773743
+        ]
+      },
+      "peak_coordinate": 3934.6839090555504,
+      "record": 10783616,
+      "doi": "10.5281/zenodo.10783616",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0222_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783616/files/Lev5/rhOverM_BondiCce_R0222_CoM.h5/content",
+          "md5": "954f62f620a88fe651543ef58a15d475"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0222_CoM.json",
+          "url": "https://zenodo.org/api/records/10783616/files/Lev5/rhOverM_BondiCce_R0222_CoM.json/content",
+          "md5": "68a61886d6a38097e9da72b032a91718"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783616/files/Lev5/metadata.json/content",
+          "md5": "e6fbdf0fe3d995f6bec21d380e5e6717"
+        }
+      }
+    },
+    {
+      "case": "0011",
+      "resolution": "lower",
+      "lev": 4,
+      "radius": 222,
+      "q_reference": 3.9999905190868943,
+      "q_family": 4,
+      "remnant": 0.970258437858,
+      "mass_scale": 1.000005686838,
+      "spin": 0.6860108135300024,
+      "omega_extra": {
+        "442": [
+          1.1167408063353481,
+          -0.4269742450503753
+        ],
+        "540": [
+          1.3308103110135432,
+          -0.08630588170102733
+        ]
+      },
+      "peak_coordinate": 3909.9860722995945,
+      "record": 10783616,
+      "doi": "10.5281/zenodo.10783616",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev4/rhOverM_BondiCce_R0222_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783616/files/Lev4/rhOverM_BondiCce_R0222_CoM.h5/content",
+          "md5": "41b8965d1bbacd6385e6610327a9acad"
+        },
+        "wave.json": {
+          "key": "Lev4/rhOverM_BondiCce_R0222_CoM.json",
+          "url": "https://zenodo.org/api/records/10783616/files/Lev4/rhOverM_BondiCce_R0222_CoM.json/content",
+          "md5": "de78871f508ca5e50ae42be4c1f1e9ec"
+        },
+        "metadata.json": {
+          "key": "Lev4/metadata.json",
+          "url": "https://zenodo.org/api/records/10783616/files/Lev4/metadata.json/content",
+          "md5": "8529ea2470f95c9c989fa8391858fa11"
+        }
+      }
+    },
+    {
+      "case": "0012",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 223,
+      "q_reference": 3.999983234990287,
+      "q_family": 4,
+      "remnant": 0.972005514662,
+      "mass_scale": 1.000005611303,
+      "spin": 0.6719898333080015,
+      "omega_extra": {
+        "442": [
+          1.104460077674536,
+          -0.4300368084923459
+        ],
+        "540": [
+          1.3196080017172556,
+          -0.08685907020089585
+        ]
+      },
+      "peak_coordinate": 3972.6106517526887,
+      "record": 10783631,
+      "doi": "10.5281/zenodo.10783631",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0223_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783631/files/Lev5/rhOverM_BondiCce_R0223_CoM.h5/content",
+          "md5": "0af70767c8277e296ea4f8471169edda"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0223_CoM.json",
+          "url": "https://zenodo.org/api/records/10783631/files/Lev5/rhOverM_BondiCce_R0223_CoM.json/content",
+          "md5": "edf34c980f9835cdac7111f9d958e103"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783631/files/Lev5/metadata.json/content",
+          "md5": "7f92c2ba697751c03bf55daaefb1e22d"
+        }
+      }
+    },
+    {
+      "case": "0012",
+      "resolution": "lower",
+      "lev": 4,
+      "radius": 223,
+      "q_reference": 3.999983234990287,
+      "q_family": 4,
+      "remnant": 0.971998149447,
+      "mass_scale": 1.000005611303,
+      "spin": 0.6720133783540017,
+      "omega_extra": {
+        "442": [
+          1.104480319491075,
+          -0.4300318290346308
+        ],
+        "540": [
+          1.319626482494478,
+          -0.08685817283876077
+        ]
+      },
+      "peak_coordinate": 3972.6414719726317,
+      "record": 10783631,
+      "doi": "10.5281/zenodo.10783631",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev4/rhOverM_BondiCce_R0223_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783631/files/Lev4/rhOverM_BondiCce_R0223_CoM.h5/content",
+          "md5": "6fb0d75ec76d8bf8086c0757ba60420a"
+        },
+        "wave.json": {
+          "key": "Lev4/rhOverM_BondiCce_R0223_CoM.json",
+          "url": "https://zenodo.org/api/records/10783631/files/Lev4/rhOverM_BondiCce_R0223_CoM.json/content",
+          "md5": "be3297b4e8dcbbd84bd120afc9212b80"
+        },
+        "metadata.json": {
+          "key": "Lev4/metadata.json",
+          "url": "https://zenodo.org/api/records/10783631/files/Lev4/metadata.json/content",
+          "md5": "076e2ef1e1965f0db9b9395b930ca840"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "coarse_band_unfiltered_variance": 8.205273380108545e-41,
+  "lag_step_M": 0.25,
+  "lag_count": 384,
+  "quadrature_24_vs_36": {
+    "max_absolute_lag": 3.267565672688935e-14,
+    "relative_covariance_operator_norm": 5.341404623414319e-10
+  },
+  "upper_limit_32_vs_64_cycles_per_M": {
+    "max_absolute_lag": 6.536363850173643e-08,
+    "relative_covariance_operator_norm": 7.815959404313206e-05
+  },
+  "upper_limit_64_vs_128_cycles_per_M": {
+    "max_absolute_lag": 2.037928936715616e-09,
+    "relative_covariance_operator_norm": 3.6280451736223787e-06
+  },
+  "upper_limit_128_vs_256_cycles_per_M": {
+    "max_absolute_lag": 6.383205075621845e-11,
+    "relative_covariance_operator_norm": 2.967281660343467e-08
+  },
+  "upper_limit_256_vs_512_cycles_per_M": {
+    "max_absolute_lag": 2.0183854587685346e-12,
+    "relative_covariance_operator_norm": 1.2750789880758374e-09
+  },
+  "filtered_variance_over_original_variance": 3.0626241188557013,
+  "condition_number_fine": 772598.4202513944,
+  "production_comparison": {
+    "max_absolute_lag": 3.392534697610472e-08,
+    "relative_covariance_operator_norm": 4.2003165202515035e-08
+  },
+  "production_normalized_shape": {
+    "max_absolute_lag": 1.0956402451967051e-11,
+    "relative_covariance_operator_norm": 3.092822469259416e-08
+  }
+}

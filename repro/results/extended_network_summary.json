@@ -1,0 +1,93 @@
+{
+  "setting": "High-resolution extended 22-column nuisance model, 10 ExtCCE sources, starts 12/16/20 M_f, two sight lines and inclinations 60/90 deg. The shared A/E gap starts at 3 tau for each width.",
+  "costs": "Squared whitened residual costs at native strain normalization. Use the same full_snr200_factor for every term in a cell to obtain SNR-200 units. Observed costs whiten with the retained covariance.",
+  "denominator": "Both shares are fractions of actual lost independent information lambda_full-lambda_observed. The direct numerator is lambda_full minus the observed cost with full-data nuisance coefficients. The refit numerator is that frozen cost minus the reoptimized observed cost.",
+  "matrix_check": "Independently evaluate b^T (J_F,J_O,conditional innovation,refitting release) b. The largest absolute discrepancy among the four scalar costs is divided by lambda_full per cell.",
+  "aggregation": "Each cell has equal weight within its width. Each source-omission row removes all twelve geometries of one waveform before re-aggregation. The descriptive quantiles use linear interpolation.",
+  "by_mask": {
+    "tau": {
+      "cells": 120,
+      "retained_fraction": {
+        "min": 0.41777484786663477,
+        "q1": 0.6886292639457922,
+        "median": 0.7786485887760968,
+        "q3": 0.8546313700357063,
+        "max": 0.9585430418155698
+      },
+      "direct_share_of_lost": {
+        "min": 0.10984503087183706,
+        "q1": 0.2185021661129236,
+        "median": 0.25000132940570446,
+        "q3": 0.319102916859053,
+        "max": 0.6942906205933255
+      },
+      "refit_share_of_lost": {
+        "min": 0.30570937940667453,
+        "q1": 0.6808970831409469,
+        "median": 0.7499986705942956,
+        "q3": 0.7814978338870764,
+        "max": 0.8901549691281629
+      },
+      "positive_direct": 120,
+      "positive_refit": 120,
+      "refit_share_above_half": 98,
+      "max_abs_difference_over_lambda_full": 1.7678825454573571e-12,
+      "max_matrix_identity_error_relative_to_J_full": 4.87515200734395e-12,
+      "max_abs_retained_difference_vs_original_csv": 2.4646951146678475e-14,
+      "omit_one_source_refit_share_median_range": [
+        0.7404275683214082,
+        0.7613092165678954
+      ],
+      "omit_one_source_refit_share_above_half_range": [
+        86,
+        94
+      ],
+      "omit_one_source_retention_median_range": [
+        0.7657682644616042,
+        0.7930231088110348
+      ]
+    },
+    "190s": {
+      "cells": 120,
+      "retained_fraction": {
+        "min": 0.1360440401033933,
+        "q1": 0.3283892046738751,
+        "median": 0.43569251325778924,
+        "q3": 0.47376213678707624,
+        "max": 0.7814064561520483
+      },
+      "direct_share_of_lost": {
+        "min": 0.09542001909994553,
+        "q1": 0.16572823559519326,
+        "median": 0.3135102677161361,
+        "q3": 0.5042745128917593,
+        "max": 0.7905503856565125
+      },
+      "refit_share_of_lost": {
+        "min": 0.20944961434348758,
+        "q1": 0.49572548710824066,
+        "median": 0.6864897322838639,
+        "q3": 0.8342717644048068,
+        "max": 0.9045799809000544
+      },
+      "positive_direct": 120,
+      "positive_refit": 120,
+      "refit_share_above_half": 89,
+      "max_abs_difference_over_lambda_full": 1.2943306241539376e-12,
+      "max_matrix_identity_error_relative_to_J_full": 1.0967747741973696e-12,
+      "max_abs_retained_difference_vs_original_csv": 1.7985612998927536e-14,
+      "omit_one_source_refit_share_median_range": [
+        0.6681510466393896,
+        0.7137688518123243
+      ],
+      "omit_one_source_refit_share_above_half_range": [
+        77,
+        83
+      ],
+      "omit_one_source_retention_median_range": [
+        0.4183121211631027,
+        0.4378671907102595
+      ]
+    }
+  }
+}

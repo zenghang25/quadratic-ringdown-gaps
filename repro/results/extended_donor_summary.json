@@ -1,0 +1,198 @@
+{
+  "calibration": "Window start/stop uses half-open intervals in M_f after each source's h22 peak. Donors use the original extended spherical h44 fit including 540, 2 omega_220 and an offset, with the 220/221/222 plus offset h22 fit. All amplitudes refer to u=16 M_f.",
+  "fixed_target": "Refit each donor's coupling in its 32-M_f window. For every target, average over the other sources (or all sources outside its mass-ratio family), predict the child from the target h22 fit on [12,28), fit 440/441/442 plus a constant to target h44 on [12,28), score only [28,44). All inputs are high resolution. The three competitors use the same target folds and samples.",
+  "scoring": "Lower relative L2 validation error wins. Each fold/window has ten equally weighted target sources. Each ratio and difference is formed within the same held-out target before taking the median.",
+  "donor_window_only": {
+    "12-44": {
+      "source": {
+        "target_sources": 10,
+        "median_fixed_error": 0.09141816121828783,
+        "linear": {
+          "wins": 9,
+          "median_comparator_error": 0.2009221168517593,
+          "median_paired_difference_fixed_minus_rival": -0.11718167671011452,
+          "median_paired_ratio_fixed_over_rival": 0.564743269696824
+        },
+        "free_pole": {
+          "wins": 0,
+          "median_comparator_error": 0.04511222411140155,
+          "median_paired_difference_fixed_minus_rival": 0.032093272973210366,
+          "median_paired_ratio_fixed_over_rival": 2.2098161562839067
+        },
+        "free_amplitude": {
+          "wins": 5,
+          "median_comparator_error": 0.07496753387607764,
+          "median_paired_difference_fixed_minus_rival": 0.0060797542444063005,
+          "median_paired_ratio_fixed_over_rival": 1.1327091983110922
+        }
+      },
+      "mass_ratio": {
+        "target_sources": 10,
+        "median_fixed_error": 0.11302629478023937,
+        "linear": {
+          "wins": 7,
+          "median_comparator_error": 0.2009221168517593,
+          "median_paired_difference_fixed_minus_rival": -0.09351848824377042,
+          "median_paired_ratio_fixed_over_rival": 0.5599899745938515
+        },
+        "free_pole": {
+          "wins": 0,
+          "median_comparator_error": 0.04511222411140155,
+          "median_paired_difference_fixed_minus_rival": 0.0646606039026753,
+          "median_paired_ratio_fixed_over_rival": 2.729925889675889
+        },
+        "free_amplitude": {
+          "wins": 1,
+          "median_comparator_error": 0.07496753387607764,
+          "median_paired_difference_fixed_minus_rival": 0.039832930766573446,
+          "median_paired_ratio_fixed_over_rival": 1.6853086440273395
+        }
+      }
+    },
+    "16-48": {
+      "source": {
+        "target_sources": 10,
+        "median_fixed_error": 0.04534753922503188,
+        "linear": {
+          "wins": 10,
+          "median_comparator_error": 0.2009221168517593,
+          "median_paired_difference_fixed_minus_rival": -0.16215199315882983,
+          "median_paired_ratio_fixed_over_rival": 0.377886169720524
+        },
+        "free_pole": {
+          "wins": 4,
+          "median_comparator_error": 0.04511222411140155,
+          "median_paired_difference_fixed_minus_rival": 0.01569641746353976,
+          "median_paired_ratio_fixed_over_rival": 1.740826306422565
+        },
+        "free_amplitude": {
+          "wins": 6,
+          "median_comparator_error": 0.07496753387607764,
+          "median_paired_difference_fixed_minus_rival": -0.02642364293835823,
+          "median_paired_ratio_fixed_over_rival": 0.8610757334131938
+        }
+      },
+      "mass_ratio": {
+        "target_sources": 10,
+        "median_fixed_error": 0.09733325320465293,
+        "linear": {
+          "wins": 10,
+          "median_comparator_error": 0.2009221168517593,
+          "median_paired_difference_fixed_minus_rival": -0.10494869805280836,
+          "median_paired_ratio_fixed_over_rival": 0.5179746367789789
+        },
+        "free_pole": {
+          "wins": 0,
+          "median_comparator_error": 0.04511222411140155,
+          "median_paired_difference_fixed_minus_rival": 0.04869502633481626,
+          "median_paired_ratio_fixed_over_rival": 2.166286850550785
+        },
+        "free_amplitude": {
+          "wins": 4,
+          "median_comparator_error": 0.07496753387607764,
+          "median_paired_difference_fixed_minus_rival": 0.018340289864393233,
+          "median_paired_ratio_fixed_over_rival": 1.4711397509931015
+        }
+      }
+    },
+    "20-52": {
+      "source": {
+        "target_sources": 10,
+        "median_fixed_error": 0.04412072503882393,
+        "linear": {
+          "wins": 10,
+          "median_comparator_error": 0.2009221168517593,
+          "median_paired_difference_fixed_minus_rival": -0.16268253909089786,
+          "median_paired_ratio_fixed_over_rival": 0.3945923817778543
+        },
+        "free_pole": {
+          "wins": 3,
+          "median_comparator_error": 0.04511222411140155,
+          "median_paired_difference_fixed_minus_rival": 0.004648687182523306,
+          "median_paired_ratio_fixed_over_rival": 1.1857550696688293
+        },
+        "free_amplitude": {
+          "wins": 6,
+          "median_comparator_error": 0.07496753387607764,
+          "median_paired_difference_fixed_minus_rival": -0.011770404111077479,
+          "median_paired_ratio_fixed_over_rival": 0.9649440656212591
+        }
+      },
+      "mass_ratio": {
+        "target_sources": 10,
+        "median_fixed_error": 0.09239151567596304,
+        "linear": {
+          "wins": 10,
+          "median_comparator_error": 0.2009221168517593,
+          "median_paired_difference_fixed_minus_rival": -0.11197905689103754,
+          "median_paired_ratio_fixed_over_rival": 0.48389787178209026
+        },
+        "free_pole": {
+          "wins": 0,
+          "median_comparator_error": 0.04511222411140155,
+          "median_paired_difference_fixed_minus_rival": 0.03663546294981073,
+          "median_paired_ratio_fixed_over_rival": 1.6897443582984901
+        },
+        "free_amplitude": {
+          "wins": 5,
+          "median_comparator_error": 0.07496753387607764,
+          "median_paired_difference_fixed_minus_rival": 0.001677598197611976,
+          "median_paired_ratio_fixed_over_rival": 1.2593314310357322
+        }
+      }
+    }
+  },
+  "max_abs_difference_from_primary_forward_on_original_calibration_window": {
+    "fixed": 0.0,
+    "linear": 0.0,
+    "free_pole": 0.0,
+    "free_amplitude": 0.0
+  },
+  "shifted_target_description": "Separate archived shifted_forward scores from sector_holdout_scores.csv at original donor window [16,48), target fit [16,32), test [32,48).",
+  "shifted_target_with_original_donors": {
+    "source": {
+      "target_sources": 10,
+      "median_fixed_error": 0.03542026888013057,
+      "linear": {
+        "wins": 10,
+        "median_comparator_error": 0.14123378181365304,
+        "median_paired_difference_fixed_minus_rival": -0.10700977663898453,
+        "median_paired_ratio_fixed_over_rival": 0.2477438167460196
+      },
+      "free_pole": {
+        "wins": 6,
+        "median_comparator_error": 0.05618899364565689,
+        "median_paired_difference_fixed_minus_rival": -0.013780725020794563,
+        "median_paired_ratio_fixed_over_rival": 0.7138029281205486
+      },
+      "free_amplitude": {
+        "wins": 5,
+        "median_comparator_error": 0.02809147630281012,
+        "median_paired_difference_fixed_minus_rival": 4.3457923015346664e-05,
+        "median_paired_ratio_fixed_over_rival": 0.951423033652494
+      }
+    },
+    "mass_ratio": {
+      "target_sources": 10,
+      "median_fixed_error": 0.07124677137770757,
+      "linear": {
+        "wins": 10,
+        "median_comparator_error": 0.14123378181365304,
+        "median_paired_difference_fixed_minus_rival": -0.07114338361436526,
+        "median_paired_ratio_fixed_over_rival": 0.5018073691019875
+      },
+      "free_pole": {
+        "wins": 4,
+        "median_comparator_error": 0.05618899364565689,
+        "median_paired_difference_fixed_minus_rival": 0.0062369229405539305,
+        "median_paired_ratio_fixed_over_rival": 1.2468548328519644
+      },
+      "free_amplitude": {
+        "wins": 1,
+        "median_comparator_error": 0.02809147630281012,
+        "median_paired_difference_fixed_minus_rival": 0.016611829018218966,
+        "median_paired_ratio_fixed_over_rival": 1.7369890862602664
+      }
+    }
+  }
+}

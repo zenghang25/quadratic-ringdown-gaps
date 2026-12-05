@@ -1,0 +1,164 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{stix2}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{pgfplots}
+\usepgfplotslibrary{groupplots,fillbetween}
+\pgfplotsset{compat=1.18}
+
+\definecolor{prdblue}{HTML}{244868}
+\definecolor{prdteal}{HTML}{007A72}
+\definecolor{prdorange}{HTML}{B34D20}
+\definecolor{prdgray}{HTML}{65727A}
+\definecolor{prdgrid}{HTML}{DEE3E5}
+\definecolor{fillblue}{HTML}{C7DCE7}
+\definecolor{fillteal}{HTML}{9DC6BA}
+\definecolor{fillorange}{HTML}{EFD0AE}
+
+\pgfplotsset{
+  prd axis/.style={
+    axis x line*=bottom,
+    axis y line*=left,
+    axis line style={line width=0.68pt, color=black!85},
+    tick align=outside,
+    tick style={line width=0.58pt, color=black!80},
+    major tick length=2.6pt,
+    minor tick length=1.4pt,
+    ymajorgrids=true,
+    grid style={color=prdgrid, line width=0.55pt},
+    label style={font=\fontsize{8.9}{10.2}\selectfont},
+    tick label style={font=\fontsize{7.9}{9.0}\selectfont},
+    title style={font=\fontsize{9.2}{10.6}\selectfont, at={(0.5,1.03)}, anchor=south},
+    legend style={draw=none, fill=white, fill opacity=0.86, text opacity=1.0,
+                  inner sep=1.4pt, font=\fontsize{7.2}{8.3}\selectfont,
+                  cells={anchor=west}, row sep=-1pt},
+  }
+}
+
+\begin{document}
+
+\begin{tikzpicture}
+\begin{groupplot}[
+  group style={
+    group size=2 by 2,
+    horizontal sep=2.25cm,
+    vertical sep=2.10cm,
+  },
+  width=7.55cm,
+  height=4.80cm,
+  prd axis,
+]
+
+% --- (a) Two-channel gap-position scan ---
+\nextgroupplot[
+  title={(a)\ \ Two-channel gap-position scan (190-s gap)},
+  xlabel={Gap start after fit onset [$\tau_Q$]},
+  ylabel={Percentage (\%)},
+  xmin=0, xmax=5, ymin=0, ymax=104,
+  xtick={0,1,2,3,4,5},
+  ytick={0,25,50,75,100},
+  legend style={at={(0.98,0.02)}, anchor=south east, font=\fontsize{7.0}{8.0}\selectfont},
+]
+\addplot[prdgray, dashed, line width=0.65pt, forget plot] coordinates {(0,50) (5,50)};
+\addplot[prdgray, dotted, line width=0.7pt, forget plot] coordinates {(3,0) (3,104)};
+\addplot[name path=pa_elo, draw=none, forget plot] coordinates {(0.0000,1.2574) (0.5000,11.2512) (1.0000,9.4069) (1.5000,35.9856) (2.0000,42.4946) (2.5000,35.2366) (3.0000,32.8389) (3.5000,23.7646) (4.0000,30.4729) (4.5000,46.6101) (5.0000,57.4318)};
+\addplot[name path=pa_ehi, draw=none, forget plot] coordinates {(0.0000,1.9856) (0.5000,13.6448) (1.0000,16.9021) (1.5000,58.8801) (2.0000,61.0011) (2.5000,57.8374) (3.0000,47.3762) (3.5000,43.1240) (4.0000,68.4489) (4.5000,80.3464) (5.0000,77.0548)};
+\addplot[fillblue, opacity=0.40, forget plot] fill between[of=pa_elo and pa_ehi];
+\addplot[name path=pa_rlo, draw=none, forget plot] coordinates {(0.0000,73.2492) (0.5000,79.3684) (1.0000,83.9530) (1.5000,73.3730) (2.0000,73.2565) (2.5000,64.0011) (3.0000,49.5725) (3.5000,45.8664) (4.0000,25.1307) (4.5000,20.2380) (5.0000,24.6387)};
+\addplot[name path=pa_rhi, draw=none, forget plot] coordinates {(0.0000,84.3471) (0.5000,87.1921) (1.0000,88.4215) (1.5000,85.3222) (2.0000,85.8629) (2.5000,81.3863) (3.0000,83.4272) (3.5000,85.3575) (4.0000,83.2091) (4.5000,64.7093) (5.0000,72.2825)};
+\addplot[fillorange, opacity=0.35, forget plot] fill between[of=pa_rlo and pa_rhi];
+
+\addplot[prdteal, dashed, line width=1.15pt] coordinates {(0.0000,1.5831) (0.5000,48.9395) (1.0000,84.0458) (1.5000,88.5571) (2.0000,94.3107) (2.5000,96.1021) (3.0000,97.4869) (3.5000,98.0939) (4.0000,98.5744) (4.5000,98.7753) (5.0000,99.0159)};
+\addlegendentry{Isolated $\eta_Q$}
+\addplot[prdblue, line width=1.3pt, mark=*, mark size=1.45pt] coordinates {(0.0000,1.5413) (0.5000,12.1761) (1.0000,11.9946) (1.5000,48.1952) (2.0000,51.7514) (2.5000,49.0260) (3.0000,43.5693) (3.5000,32.3930) (4.0000,40.3746) (4.5000,59.8511) (5.0000,63.7885)};
+\addlegendentry{Distinguishable $\eta_\perp$}
+\addplot[prdorange, line width=1.3pt, mark=square*, mark size=1.4pt] coordinates {(0.0000,76.7661) (0.5000,82.4304) (1.0000,86.2283) (1.5000,81.1856) (2.0000,77.9412) (2.5000,76.9327) (3.0000,68.6490) (3.5000,56.0416) (4.0000,50.0730) (4.5000,37.6823) (5.0000,32.9344)};
+\addlegendentry{Refitting share $f_{\rm refit}$}
+
+% --- (b) Two-channel gap-duration scan ---
+\nextgroupplot[
+  title={(b)\ \ Gap-duration scan (start at $3\tau_Q$)},
+  xlabel={Shared gap width [s]},
+  ylabel={Percentage (\%)},
+  xmin=22, xmax=308, ymin=0, ymax=104,
+  xtick={30,90,150,190,240,300},
+  ytick={0,25,50,75,100},
+  legend style={at={(0.03,0.03)}, anchor=south west, font=\fontsize{7.0}{8.0}\selectfont},
+]
+\addplot[prdgray, dashed, line width=0.65pt, forget plot] coordinates {(22,50) (308,50)};
+\addplot[prdgray, dotted, line width=0.7pt, forget plot] coordinates {(190,0) (190,104)};
+\addplot[name path=pb_elo, draw=none, forget plot] coordinates {(30.0000,89.7593) (60.0000,80.4270) (90.0000,68.9984) (120.0000,62.5148) (150.0000,50.6996) (190.0000,32.8389) (240.0000,14.3961) (300.0000,6.4538)};
+\addplot[name path=pb_ehi, draw=none, forget plot] coordinates {(30.0000,97.0110) (60.0000,91.8442) (90.0000,87.4693) (120.0000,80.2816) (150.0000,69.6869) (190.0000,47.3762) (240.0000,24.8698) (300.0000,11.2426)};
+\addplot[fillblue, opacity=0.42, forget plot] fill between[of=pb_elo and pb_ehi];
+
+\addplot[prdteal, dashed, line width=1.15pt] coordinates {(30.0000,98.2799) (60.0000,97.5658) (90.0000,97.5131) (120.0000,97.5017) (150.0000,97.4910) (190.0000,97.4869) (240.0000,97.4843) (300.0000,97.4834)};
+\addlegendentry{Isolated $\eta_Q$}
+\addplot[prdblue, line width=1.3pt, mark=*, mark size=1.5pt] coordinates {(30.0000,93.2365) (60.0000,86.8518) (90.0000,78.7485) (120.0000,71.2893) (150.0000,62.5682) (190.0000,43.5693) (240.0000,17.0897) (300.0000,7.9714)};
+\addlegendentry{Distinguishable $\eta_\perp$}
+\addplot[prdorange, line width=1.3pt, mark=square*, mark size=1.45pt] coordinates {(30.0000,61.5955) (60.0000,65.3537) (90.0000,74.9899) (120.0000,70.1326) (150.0000,65.0883) (190.0000,68.6490) (240.0000,67.2625) (300.0000,60.6640)};
+\addlegendentry{Refitting share $f_{\rm refit}$}
+
+% --- (c) Spectator-mode Gaussian prior sweep ---
+\nextgroupplot[
+  title={(c)\ \ Spectator-mode Gaussian prior (190-s gap)},
+  xlabel={Prior width $\sigma_{\rm spec}/|a_{220}|$},
+  ylabel={Percentage (\%)},
+  xmin=-0.35, xmax=6.35, ymin=0, ymax=104,
+  xtick={0,1,2,3,4,5,6},
+  xticklabels={$\infty$,$1$,$0.3$,$0.1$,$0.03$,$0.01$,$0$},
+  ytick={0,25,50,75,100},
+  legend columns=2,
+  legend style={at={(0.50,0.98)}, anchor=north, column sep=6pt, font=\fontsize{7.0}{8.0}\selectfont},
+]
+\addplot[prdgray, dashed, line width=0.65pt, forget plot] coordinates {(-0.35,50) (6.35,50)};
+\addplot[prdorange, line width=1.3pt, mark=square*, mark size=1.55pt] coordinates {(0.0000,68.6490) (1.0000,68.6928) (2.0000,69.1235) (3.0000,73.0901) (4.0000,67.0531) (5.0000,58.3798) (6.0000,14.8888)};
+\addlegendentry{$f_{\rm refit}$ ($\rho=1000$)}
+\addplot[prdblue, line width=1.3pt, mark=*, mark size=1.55pt] coordinates {(0.0000,43.5693) (1.0000,43.5753) (2.0000,43.9096) (3.0000,44.7339) (4.0000,42.6678) (5.0000,48.7915) (6.0000,62.1372)};
+\addlegendentry{$\eta_\perp$ ($\rho=1000$)}
+\addplot[prdorange, dashed, line width=1.1pt, mark=square, mark size=1.55pt] coordinates {(0.0000,68.6490) (1.0000,70.2628) (2.0000,72.1774) (3.0000,62.3814) (4.0000,53.6131) (5.0000,46.4059) (6.0000,14.8888)};
+\addlegendentry{$f_{\rm refit}$ ($\rho=200$)}
+\addplot[prdblue, dashed, line width=1.1pt, mark=o, mark size=1.55pt] coordinates {(0.0000,43.5693) (1.0000,44.4044) (2.0000,44.5524) (3.0000,43.0951) (4.0000,52.9185) (5.0000,59.9771) (6.0000,62.1372)};
+\addlegendentry{$\eta_\perp$ ($\rho=200$)}
+
+% --- (d) Upstream single-link & staggered masks ---
+\nextgroupplot[
+  title={(d)\ \ Upstream link preservation and staggered gaps},
+  xlabel={Distinguishable retention $\eta_\perp$ (\%)},
+  xmin=22, xmax=110, ymin=-0.7, ymax=7.7,
+  xtick={25,50,75,100},
+  ytick={0,1,2,3,4,5,6,7},
+  yticklabels={{Stagger 45 s},{Shared $A,E$},{Stagger 95 s},{Arm 2--3 ($X_2$)},{Stagger 190 s},{Arm 1--2 ($Z_2$)},{Arm 3--1 ($Y_2$)},{$A$ only ($E$ ok)}},
+  ymajorgrids=false,
+  xmajorgrids=true,
+  grid style={color=prdgrid, line width=0.55pt},
+  yticklabel style={font=\fontsize{7.3}{8.4}\selectfont},
+]
+\addplot[prdorange, dashed, line width=0.72pt, forget plot] coordinates {(43.569,-0.7) (43.569,7.7)};
+\addplot[prdgray, line width=1.65pt, forget plot] coordinates {(32.02,0) (49.67,0)};
+\addplot[only marks, mark=*, mark size=1.95pt, prdgray, forget plot] coordinates {(37.35,0)};
+\node[anchor=west, font=\fontsize{7.0}{8.2}\selectfont, text=prdgray] at (axis cs:51.17,0) {37.4\%};
+\addplot[prdorange, line width=1.65pt, forget plot] coordinates {(32.84,1) (47.38,1)};
+\addplot[only marks, mark=*, mark size=1.95pt, prdorange, forget plot] coordinates {(43.57,1)};
+\node[anchor=west, font=\fontsize{7.0}{8.2}\selectfont, text=prdorange] at (axis cs:48.88,1) {43.6\%};
+\addplot[prdgray, line width=1.65pt, forget plot] coordinates {(41.36,2) (72.40,2)};
+\addplot[only marks, mark=*, mark size=1.95pt, prdgray, forget plot] coordinates {(51.12,2)};
+\node[anchor=west, font=\fontsize{7.0}{8.2}\selectfont, text=prdgray] at (axis cs:73.90,2) {51.1\%};
+\addplot[prdteal, line width=1.65pt, forget plot] coordinates {(63.29,3) (78.16,3)};
+\addplot[only marks, mark=*, mark size=1.95pt, prdteal, forget plot] coordinates {(70.13,3)};
+\node[anchor=west, font=\fontsize{7.0}{8.2}\selectfont, text=prdteal] at (axis cs:79.66,3) {70.1\%};
+\addplot[prdblue, line width=1.65pt, forget plot] coordinates {(65.99,4) (80.68,4)};
+\addplot[only marks, mark=*, mark size=1.95pt, prdblue, forget plot] coordinates {(70.74,4)};
+\node[anchor=west, font=\fontsize{7.0}{8.2}\selectfont, text=prdblue] at (axis cs:82.18,4) {70.7\%};
+\addplot[prdteal, line width=1.65pt, forget plot] coordinates {(69.38,5) (86.23,5)};
+\addplot[only marks, mark=*, mark size=1.95pt, prdteal, forget plot] coordinates {(77.47,5)};
+\node[anchor=west, font=\fontsize{7.0}{8.2}\selectfont, text=prdteal] at (axis cs:87.73,5) {77.5\%};
+\addplot[prdteal, line width=1.65pt, forget plot] coordinates {(73.37,6) (87.33,6)};
+\addplot[only marks, mark=*, mark size=1.95pt, prdteal, forget plot] coordinates {(78.96,6)};
+\node[anchor=west, font=\fontsize{7.0}{8.2}\selectfont, text=prdteal] at (axis cs:88.83,6) {79.0\%};
+\addplot[prdblue, line width=1.65pt, forget plot] coordinates {(82.03,7) (96.33,7)};
+\addplot[only marks, mark=*, mark size=1.95pt, prdblue, forget plot] coordinates {(89.14,7)};
+\node[anchor=west, font=\fontsize{7.0}{8.2}\selectfont, text=prdblue] at (axis cs:97.83,7) {89.1\%};
+\end{groupplot}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+replay/
+scalar_raw/
+extcce_raw/
+repro/results/gap_scan.png
+RUN_ENVIRONMENT.json
+diagnostics/stress_tests/fig_tex/*.aux
+diagnostics/stress_tests/fig_tex/*.log
+diagnostics/stress_tests/fig_tex/*.pdf

@@ -1,0 +1,104 @@
+{
+  "seed": 251203,
+  "response_relative_error": 3.256857770916517e-10,
+  "network_block_identity_relative_error": 2.9103613450567705e-13,
+  "condition_covariance": 501433.1266824748,
+  "noise_mc": [
+    {
+      "family": "core",
+      "mask": "none",
+      "kind": "in_family_null",
+      "n": 8192,
+      "exceedances": 88,
+      "predicted": 0.010000000000000004
+    },
+    {
+      "family": "core",
+      "mask": "none",
+      "kind": "controlled_signal",
+      "n": 8192,
+      "exceedances": 6539,
+      "predicted": 0.7999999999968596
+    },
+    {
+      "family": "core",
+      "mask": "none",
+      "kind": "angular_null",
+      "n": 8192,
+      "exceedances": 8192,
+      "predicted": 1.0
+    },
+    {
+      "family": "core",
+      "mask": "tau",
+      "kind": "in_family_null",
+      "n": 8192,
+      "exceedances": 88,
+      "predicted": 0.010000000000000004
+    },
+    {
+      "family": "core",
+      "mask": "tau",
+      "kind": "controlled_signal",
+      "n": 8192,
+      "exceedances": 3404,
+      "predicted": 0.41528985875340624
+    },
+    {
+      "family": "core",
+      "mask": "tau",
+      "kind": "angular_null",
+      "n": 8192,
+      "exceedances": 8192,
+      "predicted": 1.0
+    },
+    {
+      "family": "extended",
+      "mask": "none",
+      "kind": "in_family_null",
+      "n": 8192,
+      "exceedances": 86,
+      "predicted": 0.010000000000000004
+    },
+    {
+      "family": "extended",
+      "mask": "none",
+      "kind": "controlled_signal",
+      "n": 8192,
+      "exceedances": 6598,
+      "predicted": 0.7999999999981083
+    },
+    {
+      "family": "extended",
+      "mask": "none",
+      "kind": "angular_null",
+      "n": 8192,
+      "exceedances": 164,
+      "predicted": 0.019035929711977536
+    },
+    {
+      "family": "extended",
+      "mask": "tau",
+      "kind": "in_family_null",
+      "n": 8192,
+      "exceedances": 96,
+      "predicted": 0.010000000000000004
+    },
+    {
+      "family": "extended",
+      "mask": "tau",
+      "kind": "controlled_signal",
+      "n": 8192,
+      "exceedances": 3237,
+      "predicted": 0.38272909308563413
+    },
+    {
+      "family": "extended",
+      "mask": "tau",
+      "kind": "angular_null",
+      "n": 8192,
+      "exceedances": 175,
+      "predicted": 0.01897415152575048
+    }
+  ]
+}

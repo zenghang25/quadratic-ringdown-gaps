@@ -1,0 +1,18 @@
+path,role,bytes,sha256
+repro/tdi.py,"KERR order, spin-weighted spherical harmonics, TDI taps and finite-arm modal/strain responses, covariance and original injection columns",6123,29ba0bac961df76c2a4d14ace55840511fd82925dba7484cb8899fccd0c026aa
+repro/experiment.py,"Instrument(0.5): time sampling, shared masks and whitening",10331,0906f2d96a2c8f64e44be13a9efe3df41a9f2529c65b62f451cd184306e2f1d3
+repro/geometry.py,"fit_design: normalized SVD regression, residual and coefficients",2856,d91b89589316f9043f5a3b21f5605cf73092327d4b39dee15fedfea3ac585c28
+repro/pilot.py,"module-level dependency imported by experiment.py, including constants and numerical package imports",13154,3b9c951dd028ea57a77276dc6d2f5fb9a8495fd4fc9d9ffccd8e9a43f51f306b
+repro/results/network.csv,"baseline per-cell regression, noncentrality and angular rejection records checked against baseline",1190704,2fa777169313ab3bdf81660fbd76913da728449ec05bcd086b5275611adfb5c6
+repro/results/overtone442_cells.csv,baseline nine_original refitting shares checked against baseline,1176511,1df3f0a75ce1d78e1b4fbc51d1db5528a652bfb3b7dcaa64225a881b06c4ba27
+repro/prepare_extcce.py,input provenance only: generation of archived omega and domega for the baseline waveforms,6596,1694ca301f601dfaf0206f9ab49af3a61825932b515f0699648c3e013ae34de0
+repro/data/extcce/ext_0001_high.npz,high-resolution source metadata and waveform input for 0001,333483,2c4dba00f6dcc18e1f8f13ecb277dde400d21e0c5a9356c806040c1975ee1963
+repro/data/extcce/ext_0002_high.npz,high-resolution source metadata and waveform input for 0002,329468,ad9843a7f637de789006d6ce46a914f6337988a4730114c3e93fa8fa6fcaa806
+repro/data/extcce/ext_0003_high.npz,high-resolution source metadata and waveform input for 0003,328696,b83e1a37dbd9853787a4b85c5578abc1205c54e9342356c43331603697f7ce25
+repro/data/extcce/ext_0004_high.npz,high-resolution source metadata and waveform input for 0004,330132,e5fc503021d031dd425e442e2bf7d7539bb59e3151df55bc79fa2d107695eccd
+repro/data/extcce/ext_0005_high.npz,high-resolution source metadata and waveform input for 0005,321447,da25d6e91beb4e033bc76e780a6d354b64eb5efea1fa9a221040b9a6106e953b
+repro/data/extcce/ext_0006_high.npz,high-resolution source metadata and waveform input for 0006,317091,b3bdf9907b1ae410fc0f521453db8763febc1872c2248631ba0a1fdedf8ff90c
+repro/data/extcce/ext_0007_high.npz,high-resolution source metadata and waveform input for 0007,317519,503e326318b1e5be057cddb01c49c94d66324a9e5b42c134b4b499dc49fc28d3
+repro/data/extcce/ext_0010_high.npz,high-resolution source metadata and waveform input for 0010,325900,60b977bddd44b93a9da1ffbda50ccbc02a7b8379b5d13b54bd4bc472912ee2bd
+repro/data/extcce/ext_0011_high.npz,high-resolution source metadata and waveform input for 0011,330255,71ce6935fd148875ba01d02e488750eaa47d613dc467f976b70ba7419f47f919
+repro/data/extcce/ext_0012_high.npz,high-resolution source metadata and waveform input for 0012,328035,1ca74c41d0d7e7a3f029609111f9f87a13f92513cf3692a020d100b22f37b5ba

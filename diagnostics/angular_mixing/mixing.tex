@@ -1,0 +1,30 @@
+\subsection{Angular mixing of the linear Kerr modes}
+\label{app:mixing}
+
+\begin{table*}[t]
+\caption{\label{tab:mixing}Angular prescription for the nine-mode background with the shared late 190-s gap. The target is the fixed quadratic waveform \(Qb\). The first two columns of numbers are medians of the individual retained fractions and refitting shares. The next two are medians of the absolute target noncentralities on the complete (\(F\)) and gapped (\(O\)) records, at the distance giving the complete numerical strain a network SNR of 200. The last column counts configurations in which refitting contributes more than half the distinguishable squared SNR lost.}
+\begin{ruledtabular}\begin{tabular}{lrrrrr}
+Linear response & \(\eta_\perp\) (\%) & \(f_{\rm refit}\) (\%) & \(\lambda_F\) & \(\lambda_O\) & \(f_{\rm refit}>1/2\)\\
+\colrule
+Single spherical component & 43.5693 & 68.6490 & 0.2191215 & 0.09574045 & 89/120\\
+Mixed, original tangents & 42.2767 & 67.9174 & 0.1980062 & 0.08783101 & 96/120\\
+Mixed, updated tangents & 42.2058 & 67.5252 & 0.1994411 & 0.08606433 & 96/120\\
+\end{tabular}\end{ruledtabular}
+\end{table*}
+
+Let \(C_{\ell'}\) denote the coefficients of a spin-weight \(-2\) spheroidal harmonic in the spherical basis at \(c=\chi\omega_{\ell mn}\), with \(\omega_{\ell mn}\) in remnant-mass units. For each positive-\(m\) Kerr mode we build its response from the spherical components
+\begin{equation}
+H_{\ell mn}^{\rm mix} =
+ \sum_{\ell'=\max(2,|m|)}^{4}
+ \frac{C_{\ell'}}{C_{\ell}} H_{\ell'm}^{\rm sph}(\omega_{\ell mn}).
+\label{eq:angularmix}
+\end{equation}
+Here \(H^{\rm sph}\) includes the common time dependence and the finite-arm response. Anchoring the coefficient of the parent spherical component to one preserves the source-fit convention for the complex excitation. The negative-\(m\) strain follows \(h_{\ell',-m}=(-1)^{\ell'}h_{\ell'm}^{*}\), with the parity of the expanded degree. Only \(\ell'=4\) is retained for \(|m|=4\). The angular solver~\cite{Stein2019} follows the eigenpair from \(c=0\) in four steps. Increasing the solver cutoff from 12 to 18 checks the retained coefficients. The response in Eq.~\eqref{eq:angularmix} still ends at \(\ell'=4\).
+
+We first replace the free linear-mode columns by Eq.~\eqref{eq:angularmix} while keeping the two original mass and spin tangents. We then recompute the tangents about the mixed waveform using the four active linear excitations of the reference injection. For the log-mass derivative the detector frequency changes at fixed dimensionless \(c\). For the spin derivative both the frequency and \(c\) change. Both central differences use a step of \(10^{-4}\). The target quadratures, their excitation, the distance and the gap are the same for all three fits.
+
+
+
+At \(60^\circ\) the count above one half rises from 29/60 in the spherical fit to 36/60 in the updated mixed fit. All seven upward crossings end between 50.01\% and 51.70\%. At \(90^\circ\) all 60 configurations exceed one half under both prescriptions. At this inclination the free complex amplitudes can absorb the change in the linear angular responses when the original tangents are retained. Updating the tangent columns can change the result even at \(90^\circ\).
+
+Table~\ref{tab:mixing} summarizes each design separately. The median \emph{paired} change in refitting share from the spherical fit to the updated mixed fit is \(+0.55\) percentage points. Its largest increase, 9.64 points, occurs for ExtCCE:0004 at \(20M\), \(60^\circ\) and the first sky position. Across the 120 paired configurations the change in retention ranges from \(-3.57\) to \(+4.12\) percentage points. These inclination-dependent changes describe a finite set of waveforms and geometries.

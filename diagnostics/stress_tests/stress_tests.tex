@@ -1,0 +1,46 @@
+\subsection{Nonlinear profiling, Gaussian priors, and link-outage tables}
+\label{app:stress}
+
+\begin{table*}[t]
+\caption{\label{tab:stress}Stress-test summary for the two-channel nine-mode LISA \(A,E\) model at \(M_{f,z}=3\times10^6\Msun\) and gaps starting at \(3\qtime\). Panel (a) compares local Kerr-tangent retention \(\eta_\perp^{\rm tan}\) against bounded continuous variable-projection nonlinear \((M_{f,z},\chi_f)\) profiling \(\eta_\perp^{\rm NL}\) (\(0.94\le M_{f,z}/M_{f,z}^{\rm ref}\le1.06\), \(|\delta\chi_f|\le0.055\)) across all 24 configurations of ExtCCE:0001 (\(q=1\)) and ExtCCE:0010 (\(q=4\)). Panel (b) applies exact zero-mean Gaussian priors \(\Lambda_0=\operatorname{diag}(0,\Sigma_p^{-1})\) on the constrained nuisance block \(a_p\) across the 120 reference configurations (shared 190-s gap) at \(\rho_{\rm NR}=1000\); the final two columns report the prior-marginalized Gaussian-predictive power \(\Pr\{{\chi^2_2}(\lambda_{D,\Lambda})>9.21034\}\) (drawing \(a_p\sim\mathcal{N}(0,\Sigma_p)\) with unconstrained nuisance parameters profiled out, giving exact \(1\%\) marginal false-alarm rate). Panel (c) compares naive shared post-TDI \(A,E\) masking against staggered masks and fixed effective 190-s output masks preserving one uncorrupted Michelson variable (\(X_2,Y_2\), or \(Z_2\)) under the exact joint covariance, with \(\eta_\perp\) normalized to complete \(A,E\) \(\lambda_F\).}
+\begin{ruledtabular}\begin{tabular}{lrrrrr}
+\multicolumn{6}{l}{\textit{(a) Bounded nonlinear \((M_{f,z},\chi_f)\) variable projection vs.\ local Kerr tangents (\(N=24\) per row)}}\\
+Model and gap & Med.\ \(\eta_\perp^{\rm tan}\) (\%) & Med.\ \(\eta_\perp^{\rm NL}\) (\%) & Med.\ \(|\Delta\eta_\perp|\) (pp) & Med.\ \(\Delta\chi^2_{\rm NL}/\lambda_F\) & Med.\ \(\Delta\chi^2_{\rm NL}/\lambda_O\)\\
+\colrule
+Four modes, \(\tau_Q\) gap (NL vs.\ tan.) & 62.03 & 60.83 & 0.36 & 1.003 & 1.002\\
+Four modes, 190-s gap (NL vs.\ tan.) & 33.32 & 33.87 & 0.13 & 1.003 & 1.004\\
+Nine modes, \(\tau_Q\) gap (NL vs.\ tan.) & 73.24 & 70.17 & 1.40 & 1.005 & 0.996\\
+Nine modes, 190-s gap (NL vs.\ tan.) & 38.04 & 30.30 & 1.70 & 1.005 & 0.968\\
+\end{tabular}\end{ruledtabular}
+\smallskip
+\begin{ruledtabular}\begin{tabular}{lrrrrr}
+\multicolumn{6}{l}{\textit{(b) Exact Gaussian nuisance priors on the shared 190-s gap (\(\rho_{\rm NR}=1000\), \(N=120\); prior-marginal power)}}\\
+Prior prescription & Med.\ \(\eta_\perp\) (\%) & Med.\ \(f_{\rm refit}\) (\%) & \(f_{\rm refit}>1/2\) & Full power (\%) & Gap power (\%)\\
+\colrule
+Unconstrained nine modes + tangents & 43.57 & 68.65 & 89/120 & 30.76 & 10.51\\
+Spectator prior \(\sigma_{\rm spec}=0.1\,|a_{220}|\) & 44.73 & 73.09 & 88/120 & 31.13 & 11.75\\
+Spectator prior \(\sigma_{\rm spec}=0.03\,|a_{220}|\) & 42.67 & 67.05 & 95/120 & 33.52 & 13.13\\
+Spectator prior \(\sigma_{\rm spec}=0.01\,|a_{220}|\) & 48.79 & 58.38 & 93/120 & 48.39 & 21.60\\
+Four modes + tangents (\(\sigma_{\rm spec}=0\)) & 62.14 & 14.89 & 0/120 & 100.00 & 99.98\\
+\colrule
+Kerr prior \(\sigma_{\ln M}=\sigma_\chi=10^{-2}\) & 43.64 & 67.97 & 85/120 & 32.10 & 11.71\\
+Kerr prior \(\sigma_{\ln M}=\sigma_\chi=10^{-3}\) & 41.39 & 66.26 & 75/120 & 36.35 & 11.84\\
+Exact Kerr parameters (\(\sigma_{\rm Kerr}=0\)) & 40.42 & 66.50 & 64/120 & 37.50 & 11.86\\
+\end{tabular}\end{ruledtabular}
+\smallskip
+\begin{ruledtabular}\begin{tabular}{lrrrrrr}
+\multicolumn{7}{l}{\textit{(c) Single-link Michelson preservation and staggered 190-s output masks (\(N=120\))}}\\
+Outage / mask architecture & Q1 \(\eta_\perp\) (\%) & Med.\ \(\eta_\perp\) (\%) & Q3 \(\eta_\perp\) (\%) & Med.\ \(\eta_\perp^{-1/2}\) & Med.\ \(f_{\rm refit}\) (\%) & \(f_{\rm refit}>1/2\)\\
+\colrule
+Shared \(A,E\) gap (baseline) & 32.84 & 43.57 & 47.38 & 1.515 & 68.65 & 89/120\\
+Staggered \(A,E\) (45-s shift) & 32.02 & 37.35 & 49.67 & 1.636 & 58.00 & 72/120\\
+Staggered \(A,E\) (95-s shift) & 41.36 & 51.12 & 72.40 & 1.399 & 38.68 & 54/120\\
+Staggered \(A,E\) (190-s shift, disjoint) & 65.99 & 70.74 & 80.68 & 1.189 & 22.88 & 30/120\\
+Arm 2--3 outage (preserve \(X_2\)) & 63.29 & 70.13 & 78.16 & 1.194 & -- & --\\
+Arm 1--2 outage (preserve \(Z_2\)) & 69.38 & 77.47 & 86.23 & 1.136 & -- & --\\
+Arm 3--1 outage (preserve \(Y_2\)) & 73.37 & 78.96 & 87.33 & 1.125 & -- & --\\
+Channel \(A\) only (\(E\) uninterrupted) & 82.03 & 89.14 & 96.33 & 1.059 & 22.93 & 3/120\\
+\end{tabular}\end{ruledtabular}
+\end{table*}
+
+Table~\ref{tab:stress} documents the numerical details underlying Fig.~\ref{fig:stress} and Sec.~\ref{sec:stress}. In panel (a), bounded continuous variable projection over \((M_{f,z},\chi_f)\) (\(0.94\le M_{f,z}/M_{f,z}^{\rm ref}\le1.06\), \(|\delta\chi_f|\le0.055\)) interpolates the archived 17-point \texttt{qnm} spin tables (\(\pm0.06\)) by cubic splines while updating damped waveforms and retarded TDI-2 phases nonlinearly; median curvature ratios \(\Delta\chi^2_{\rm NL}/\lambda_D\) lie within \(0.968\)--\(1.005\), signed differences \(\eta_\perp^{\rm NL}-\eta_\perp^{\rm tan}\) for nine-mode 190-s fits span \(-18.1\) to \(+5.8\) pp, and 2/24 degenerate edge-on cases reach the \(|\delta\chi_f|=0.055\) box edge. In panel (b), the prior-augmented block-deletion identity (\(H_{D,\Lambda}=H_D+\Lambda_0\)) holds to relative matrix error \(\le1.6\times10^{-10}\). Because the regularized residual operator \(P_D=I-\widetilde X_D(H_D+\Lambda_0)^{-1}\widetilde X_D\tr\) is nonidempotent (\(P_D^2\neq P_D\)) for nonzero finite positive-semidefinite \(\Lambda_0\), the tabulated prior-marginalized power models the constrained nuisance subblock via \(a_p\sim\mathcal{N}(0,\Sigma_p)\) (covariance \(C+X_p\Sigma_p X_p\tr\), profiling unconstrained nuisance columns; exact \(1\%\) marginal false-alarm rate); conditioning instead on fixed zero spectator truth reduces the score noise variance and lowers the ensemble-median power at the same cutoff (though individual configurations can shift in either direction). At \(\rho_{\rm NR}=200\), spectator priors keep \(f_{\rm refit}>1/2\) in \(68/120\) configurations at \(\gamma=0.03\) (median \(53.61\%\)) and \(58/120\) (\(46.41\%\)) at \(\gamma=0.01\). Across loud LISA SNRs without priors, fixed \(\rho_{\rm NR}=1000\) (\(2000\)) drops median nine-mode power from \(30.76\%\) to \(10.51\%\) (\(96.24\%\) to \(58.91\%\)) on the reference set, and from \(20.19\%\) to \(8.28\%\) (\(86.34\%\) to \(47.80\%\)) isotropically; matched \(80\%\) complete-record power drops to \(34.88\%\) (IQR \(24.2\%\)--\(38.7\%\)) on the reference set and \(38.05\%\) isotropically. In panel (c), rotating the complete basis into vertex-aligned orthogonal channels \((A_3,E_3)\) leaves \(\lambda_F\) invariant to \(4.8\times10^{-11}\), and the joint covariance of \([A_3(O),E_3(O),Z_2(G)]\) (with three channel offsets) has condition numbers spanning \(3.88\times10^5\)--\(4.27\times10^5\) across the ten sources.

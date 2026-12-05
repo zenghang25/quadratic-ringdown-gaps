@@ -1,0 +1,460 @@
+{
+  "modes_omega": [
+    [
+      2,
+      2,
+      0
+    ],
+    [
+      2,
+      2,
+      1
+    ],
+    [
+      4,
+      4,
+      0
+    ],
+    [
+      4,
+      4,
+      1
+    ],
+    [
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      3,
+      3,
+      0
+    ],
+    [
+      3,
+      2,
+      0
+    ],
+    [
+      4,
+      3,
+      0
+    ]
+  ],
+  "derivation": "CoM-corrected full CCE strain, inertial frame, l=2..4, peak centered and resampled in remnant-mass time units.",
+  "records": [
+    {
+      "case": "0001",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 292,
+      "record": 10783245,
+      "doi": "10.5281/zenodo.10783245",
+      "creator": "SXS Collaboration",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0292_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783245/files/Lev5/rhOverM_BondiCce_R0292_CoM.h5/content",
+          "md5": "9416659d1d9fbf6477019fcfcfb1e87d"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0292_CoM.json",
+          "url": "https://zenodo.org/api/records/10783245/files/Lev5/rhOverM_BondiCce_R0292_CoM.json/content",
+          "md5": "2eb99891af28ceb4f648037e06807ca3"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783245/files/Lev5/metadata.json/content",
+          "md5": "cb414e8e5425644b737f708eb1325067"
+        }
+      },
+      "extract": "ext_0001_high.npz",
+      "remnant_mass": 0.951619189699,
+      "spin": 0.686441922817,
+      "mass_scale": 0.999999929152,
+      "peak_coordinate": 5976.3386716138675,
+      "sxs_version": "2026.0.8",
+      "qnm_version": "0.4.4"
+    },
+    {
+      "case": "0001",
+      "resolution": "lower",
+      "lev": 4,
+      "radius": 292,
+      "record": 10783245,
+      "doi": "10.5281/zenodo.10783245",
+      "creator": "SXS Collaboration",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev4/rhOverM_BondiCce_R0292_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783245/files/Lev4/rhOverM_BondiCce_R0292_CoM.h5/content",
+          "md5": "d5d90195f7053d93651046c2567d18d6"
+        },
+        "wave.json": {
+          "key": "Lev4/rhOverM_BondiCce_R0292_CoM.json",
+          "url": "https://zenodo.org/api/records/10783245/files/Lev4/rhOverM_BondiCce_R0292_CoM.json/content",
+          "md5": "456c48ccd450f298772191e3087035e5"
+        },
+        "metadata.json": {
+          "key": "Lev4/metadata.json",
+          "url": "https://zenodo.org/api/records/10783245/files/Lev4/metadata.json/content",
+          "md5": "e6b073b3e175458e165e9567eac02f7d"
+        }
+      },
+      "extract": "ext_0001_lower.npz",
+      "remnant_mass": 0.951618689097,
+      "spin": 0.68643641943,
+      "mass_scale": 0.999999929152,
+      "peak_coordinate": 5976.159123790154,
+      "sxs_version": "2026.0.8",
+      "qnm_version": "0.4.4"
+    },
+    {
+      "case": "0002",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 261,
+      "record": 10783515,
+      "doi": "10.5281/zenodo.10783515",
+      "creator": "SXS Collaboration",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0261_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783515/files/Lev5/rhOverM_BondiCce_R0261_CoM.h5/content",
+          "md5": "4981bf81a4c62073c55e31461023d96e"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0261_CoM.json",
+          "url": "https://zenodo.org/api/records/10783515/files/Lev5/rhOverM_BondiCce_R0261_CoM.json/content",
+          "md5": "9da27830cdff65fdb0b1fe51570786cb"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783515/files/Lev5/metadata.json/content",
+          "md5": "941bc7fbe3b7f72bea9b2595b8fb6b10"
+        }
+      },
+      "extract": "ext_0002_high.npz",
+      "remnant_mass": 0.945511134141,
+      "spin": 0.746428620809,
+      "mass_scale": 1.000000024565,
+      "peak_coordinate": 4965.434805768461,
+      "sxs_version": "2026.0.8",
+      "qnm_version": "0.4.4"
+    },
+    {
+      "case": "0003",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 250,
+      "record": 10783526,
+      "doi": "10.5281/zenodo.10783526",
+      "creator": "SXS Collaboration",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0250_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783526/files/Lev5/rhOverM_BondiCce_R0250_CoM.h5/content",
+          "md5": "a7346fb7a537a5d3929917eeadce61bc"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0250_CoM.json",
+          "url": "https://zenodo.org/api/records/10783526/files/Lev5/rhOverM_BondiCce_R0250_CoM.json/content",
+          "md5": "923f5aa6dc7d9c2f48493615ef5a7b0f"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783526/files/Lev5/metadata.json/content",
+          "md5": "ecc0330f7b56a0a4532680180f0364d6"
+        }
+      },
+      "extract": "ext_0003_high.npz",
+      "remnant_mass": 0.937592147782,
+      "spin": 0.803761187632,
+      "mass_scale": 1.000002074533,
+      "peak_coordinate": 4819.568488275177,
+      "sxs_version": "2026.0.8",
+      "qnm_version": "0.4.4"
+    },
+    {
+      "case": "0004",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 236,
+      "record": 10783534,
+      "doi": "10.5281/zenodo.10783534",
+      "creator": "SXS Collaboration",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0236_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783534/files/Lev5/rhOverM_BondiCce_R0236_CoM.h5/content",
+          "md5": "81baf0418a63b89fd2a48d41ed0646b9"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0236_CoM.json",
+          "url": "https://zenodo.org/api/records/10783534/files/Lev5/rhOverM_BondiCce_R0236_CoM.json/content",
+          "md5": "b83ec19764939b0b9bf2649aa86319cd"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783534/files/Lev5/metadata.json/content",
+          "md5": "5cafb7daf8a6f8c194db1127489f2d09"
+        }
+      },
+      "extract": "ext_0004_high.npz",
+      "remnant_mass": 0.926848035701,
+      "spin": 0.857808919072,
+      "mass_scale": 1.000010596984,
+      "peak_coordinate": 4612.156896436869,
+      "sxs_version": "2026.0.8",
+      "qnm_version": "0.4.4"
+    },
+    {
+      "case": "0005",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 274,
+      "record": 10783547,
+      "doi": "10.5281/zenodo.10783547",
+      "creator": "SXS Collaboration",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0274_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783547/files/Lev5/rhOverM_BondiCce_R0274_CoM.h5/content",
+          "md5": "18fc4e37c55cdc2d93d1f2be061da0d1"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0274_CoM.json",
+          "url": "https://zenodo.org/api/records/10783547/files/Lev5/rhOverM_BondiCce_R0274_CoM.json/content",
+          "md5": "0de43bf11ddfcef4f4cb934e56b08286"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783547/files/Lev5/metadata.json/content",
+          "md5": "878f1dc8bbcea4f26a49ccb493eb65b4"
+        }
+      },
+      "extract": "ext_0005_high.npz",
+      "remnant_mass": 0.951587720863,
+      "spin": 0.686299702021,
+      "mass_scale": 1.000000141168,
+      "peak_coordinate": 5155.526789914878,
+      "sxs_version": "2026.0.8",
+      "qnm_version": "0.4.4"
+    },
+    {
+      "case": "0006",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 273,
+      "record": 10783566,
+      "doi": "10.5281/zenodo.10783566",
+      "creator": "SXS Collaboration",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0273_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783566/files/Lev5/rhOverM_BondiCce_R0273_CoM.h5/content",
+          "md5": "61134bae97815bd553e4765114e50bba"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0273_CoM.json",
+          "url": "https://zenodo.org/api/records/10783566/files/Lev5/rhOverM_BondiCce_R0273_CoM.json/content",
+          "md5": "6e13b514a08d9069b20ff03c132ed970"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783566/files/Lev5/metadata.json/content",
+          "md5": "9f095253d9348178431f08056624264c"
+        }
+      },
+      "extract": "ext_0006_high.npz",
+      "remnant_mass": 0.951494964439,
+      "spin": 0.685872904094,
+      "mass_scale": 1.0000018663499999,
+      "peak_coordinate": 5153.312649782785,
+      "sxs_version": "2026.0.8",
+      "qnm_version": "0.4.4"
+    },
+    {
+      "case": "0007",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 270,
+      "record": 10783575,
+      "doi": "10.5281/zenodo.10783575",
+      "creator": "SXS Collaboration",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0270_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783575/files/Lev5/rhOverM_BondiCce_R0270_CoM.h5/content",
+          "md5": "d0f0b7e6809d5aa21786630fd7827a1e"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0270_CoM.json",
+          "url": "https://zenodo.org/api/records/10783575/files/Lev5/rhOverM_BondiCce_R0270_CoM.json/content",
+          "md5": "8d05b383d44dbc017b5c660b8b0ce768"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783575/files/Lev5/metadata.json/content",
+          "md5": "fd8181068f4b88ec82fe9956f6165a80"
+        }
+      },
+      "extract": "ext_0007_high.npz",
+      "remnant_mass": 0.951341646915,
+      "spin": 0.685153400758,
+      "mass_scale": 1.0000099457929998,
+      "peak_coordinate": 5112.016541879751,
+      "sxs_version": "2026.0.8",
+      "qnm_version": "0.4.4"
+    },
+    {
+      "case": "0010",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 235,
+      "record": 10783609,
+      "doi": "10.5281/zenodo.10783609",
+      "creator": "SXS Collaboration",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0235_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783609/files/Lev5/rhOverM_BondiCce_R0235_CoM.h5/content",
+          "md5": "3c4dfcf23192b4435f2a4759e3fb60e2"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0235_CoM.json",
+          "url": "https://zenodo.org/api/records/10783609/files/Lev5/rhOverM_BondiCce_R0235_CoM.json/content",
+          "md5": "0648b36148507e92ae0f492c0758ff1e"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783609/files/Lev5/metadata.json/content",
+          "md5": "191f3a2e7ef8656454f498fd076f5b8b"
+        }
+      },
+      "extract": "ext_0010_high.npz",
+      "remnant_mass": 0.977923534854,
+      "spin": 0.471626482505,
+      "mass_scale": 0.999998090356,
+      "peak_coordinate": 4836.489774469979,
+      "sxs_version": "2026.0.8",
+      "qnm_version": "0.4.4"
+    },
+    {
+      "case": "0010",
+      "resolution": "lower",
+      "lev": 4,
+      "radius": 235,
+      "record": 10783609,
+      "doi": "10.5281/zenodo.10783609",
+      "creator": "SXS Collaboration",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev4/rhOverM_BondiCce_R0235_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783609/files/Lev4/rhOverM_BondiCce_R0235_CoM.h5/content",
+          "md5": "56e2b7fbd0c33e06c8cce9c7dd22a691"
+        },
+        "wave.json": {
+          "key": "Lev4/rhOverM_BondiCce_R0235_CoM.json",
+          "url": "https://zenodo.org/api/records/10783609/files/Lev4/rhOverM_BondiCce_R0235_CoM.json/content",
+          "md5": "532d621e22e2d6d5c9785812c6276dd1"
+        },
+        "metadata.json": {
+          "key": "Lev4/metadata.json",
+          "url": "https://zenodo.org/api/records/10783609/files/Lev4/metadata.json/content",
+          "md5": "ce7de00348fa43cc226e82609f82108f"
+        }
+      },
+      "extract": "ext_0010_lower.npz",
+      "remnant_mass": 0.977913595064,
+      "spin": 0.47164618676,
+      "mass_scale": 0.999998090356,
+      "peak_coordinate": 4836.645013872972,
+      "sxs_version": "2026.0.8",
+      "qnm_version": "0.4.4"
+    },
+    {
+      "case": "0011",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 222,
+      "record": 10783616,
+      "doi": "10.5281/zenodo.10783616",
+      "creator": "SXS Collaboration",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0222_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783616/files/Lev5/rhOverM_BondiCce_R0222_CoM.h5/content",
+          "md5": "954f62f620a88fe651543ef58a15d475"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0222_CoM.json",
+          "url": "https://zenodo.org/api/records/10783616/files/Lev5/rhOverM_BondiCce_R0222_CoM.json/content",
+          "md5": "68a61886d6a38097e9da72b032a91718"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783616/files/Lev5/metadata.json/content",
+          "md5": "e6fbdf0fe3d995f6bec21d380e5e6717"
+        }
+      },
+      "extract": "ext_0011_high.npz",
+      "remnant_mass": 0.970266329552,
+      "spin": 0.6859858528020021,
+      "mass_scale": 1.000005686838,
+      "peak_coordinate": 3934.6839090555504,
+      "sxs_version": "2026.0.8",
+      "qnm_version": "0.4.4"
+    },
+    {
+      "case": "0012",
+      "resolution": "high",
+      "lev": 5,
+      "radius": 223,
+      "record": 10783631,
+      "doi": "10.5281/zenodo.10783631",
+      "creator": "SXS Collaboration",
+      "license": "cc-zero",
+      "files": {
+        "wave.h5": {
+          "key": "Lev5/rhOverM_BondiCce_R0223_CoM.h5",
+          "url": "https://zenodo.org/api/records/10783631/files/Lev5/rhOverM_BondiCce_R0223_CoM.h5/content",
+          "md5": "0af70767c8277e296ea4f8471169edda"
+        },
+        "wave.json": {
+          "key": "Lev5/rhOverM_BondiCce_R0223_CoM.json",
+          "url": "https://zenodo.org/api/records/10783631/files/Lev5/rhOverM_BondiCce_R0223_CoM.json/content",
+          "md5": "edf34c980f9835cdac7111f9d958e103"
+        },
+        "metadata.json": {
+          "key": "Lev5/metadata.json",
+          "url": "https://zenodo.org/api/records/10783631/files/Lev5/metadata.json/content",
+          "md5": "7f92c2ba697751c03bf55daaefb1e22d"
+        }
+      },
+      "extract": "ext_0012_high.npz",
+      "remnant_mass": 0.972005514662,
+      "spin": 0.6719898333080015,
+      "mass_scale": 1.000005611303,
+      "peak_coordinate": 3972.6106517526887,
+      "sxs_version": "2026.0.8",
+      "qnm_version": "0.4.4"
+    }
+  ]
+}
