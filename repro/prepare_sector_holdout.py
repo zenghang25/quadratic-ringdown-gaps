@@ -138,7 +138,7 @@ def build(cache, existing, output):
     payload = {"normalization": "Stored strains are r h_lm/M_ref. For the test multiply every mode by M_ref/M_f.",
                "extra_omega": "s=-2 prograde Kerr frequencies, exp(-i omega u), remnant-mass units.",
                "extra_lower_omega_order": ["220", "221", "222", "440", "441"],
-               "extraction": "Same inertial-frame conversion, |h22| peak and resampling as prepare_extcce.py.",
+               "extraction": "Same inertial-frame conversion, DC-subtracted |h22| peak, and resampling as prepare_extcce.py.",
                "qnm": qnm.__version__, "sxs": sxs.__version__, "records": records}
     (output / "sector_holdout_inputs.json").write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     print(f"Saved metadata/frequencies for {len(records)} extractions and eight additional paired-mode extracts.")

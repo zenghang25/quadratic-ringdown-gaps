@@ -46,7 +46,7 @@
       0
     ]
   ],
-  "derivation": "CoM-corrected full CCE strain, inertial frame, l=2..4, peak centered and resampled in remnant-mass time units.",
+  "derivation": "CoM-corrected full CCE strain, inertial frame, l=2..4, centered on the peak of |h22 - h22_late| (subtracting the final 50 M mean solely for peak location) and resampled in remnant-mass time units.",
   "records": [
     {
       "case": "0001",
@@ -78,9 +78,11 @@
       "remnant_mass": 0.951619189699,
       "spin": 0.686441922817,
       "mass_scale": 0.999999929152,
-      "peak_coordinate": 5976.3386716138675,
+      "peak_coordinate": 5981.145413421804,
       "sxs_version": "2026.0.8",
-      "qnm_version": "0.4.4"
+      "qnm_version": "0.4.4",
+      "peak_h22_dc_real": 0.007088928684913159,
+      "peak_h22_dc_imag": 0.0071209523101595515
     },
     {
       "case": "0001",
@@ -112,9 +114,11 @@
       "remnant_mass": 0.951618689097,
       "spin": 0.68643641943,
       "mass_scale": 0.999999929152,
-      "peak_coordinate": 5976.159123790154,
+      "peak_coordinate": 5980.922524572077,
       "sxs_version": "2026.0.8",
-      "qnm_version": "0.4.4"
+      "qnm_version": "0.4.4",
+      "peak_h22_dc_real": 0.0070895356976676815,
+      "peak_h22_dc_imag": 0.007119895889251194
     },
     {
       "case": "0002",
@@ -146,9 +150,11 @@
       "remnant_mass": 0.945511134141,
       "spin": 0.746428620809,
       "mass_scale": 1.000000024565,
-      "peak_coordinate": 4965.434805768461,
+      "peak_coordinate": 4964.240642891898,
       "sxs_version": "2026.0.8",
-      "qnm_version": "0.4.4"
+      "qnm_version": "0.4.4",
+      "peak_h22_dc_real": 0.00804596992305798,
+      "peak_h22_dc_imag": 0.007847407295587985
     },
     {
       "case": "0003",
@@ -180,9 +186,11 @@
       "remnant_mass": 0.937592147782,
       "spin": 0.803761187632,
       "mass_scale": 1.000002074533,
-      "peak_coordinate": 4819.568488275177,
+      "peak_coordinate": 4824.719169647655,
       "sxs_version": "2026.0.8",
-      "qnm_version": "0.4.4"
+      "qnm_version": "0.4.4",
+      "peak_h22_dc_real": 0.008300572016815519,
+      "peak_h22_dc_imag": 0.007648181612313466
     },
     {
       "case": "0004",
@@ -214,9 +222,11 @@
       "remnant_mass": 0.926848035701,
       "spin": 0.857808919072,
       "mass_scale": 1.000010596984,
-      "peak_coordinate": 4612.156896436869,
+      "peak_coordinate": 4607.696744181531,
       "sxs_version": "2026.0.8",
-      "qnm_version": "0.4.4"
+      "qnm_version": "0.4.4",
+      "peak_h22_dc_real": 0.00888727687165779,
+      "peak_h22_dc_imag": 0.008020673700960991
     },
     {
       "case": "0005",
@@ -248,9 +258,11 @@
       "remnant_mass": 0.951587720863,
       "spin": 0.686299702021,
       "mass_scale": 1.000000141168,
-      "peak_coordinate": 5155.526789914878,
+      "peak_coordinate": 5152.311684763605,
       "sxs_version": "2026.0.8",
-      "qnm_version": "0.4.4"
+      "qnm_version": "0.4.4",
+      "peak_h22_dc_real": 0.007463680711592019,
+      "peak_h22_dc_imag": 0.007552930368387606
     },
     {
       "case": "0006",
@@ -282,9 +294,11 @@
       "remnant_mass": 0.951494964439,
       "spin": 0.685872904094,
       "mass_scale": 1.0000018663499999,
-      "peak_coordinate": 5153.312649782785,
+      "peak_coordinate": 5150.094518416228,
       "sxs_version": "2026.0.8",
-      "qnm_version": "0.4.4"
+      "qnm_version": "0.4.4",
+      "peak_h22_dc_real": 0.007496160806426173,
+      "peak_h22_dc_imag": 0.007250956250918504
     },
     {
       "case": "0007",
@@ -316,9 +330,11 @@
       "remnant_mass": 0.951341646915,
       "spin": 0.685153400758,
       "mass_scale": 1.0000099457929998,
-      "peak_coordinate": 5112.016541879751,
+      "peak_coordinate": 5116.3187901803385,
       "sxs_version": "2026.0.8",
-      "qnm_version": "0.4.4"
+      "qnm_version": "0.4.4",
+      "peak_h22_dc_real": 0.007642350203571651,
+      "peak_h22_dc_imag": 0.0071967598790995384
     },
     {
       "case": "0010",
@@ -350,9 +366,11 @@
       "remnant_mass": 0.977923534854,
       "spin": 0.471626482505,
       "mass_scale": 0.999998090356,
-      "peak_coordinate": 4836.489774469979,
+      "peak_coordinate": 4835.681106662913,
       "sxs_version": "2026.0.8",
-      "qnm_version": "0.4.4"
+      "qnm_version": "0.4.4",
+      "peak_h22_dc_real": 0.0053480813507699254,
+      "peak_h22_dc_imag": 0.005396519643506522
     },
     {
       "case": "0010",
@@ -384,9 +402,11 @@
       "remnant_mass": 0.977913595064,
       "spin": 0.47164618676,
       "mass_scale": 0.999998090356,
-      "peak_coordinate": 4836.645013872972,
+      "peak_coordinate": 4835.813237837542,
       "sxs_version": "2026.0.8",
-      "qnm_version": "0.4.4"
+      "qnm_version": "0.4.4",
+      "peak_h22_dc_real": 0.0053491139244444316,
+      "peak_h22_dc_imag": 0.00539560539685157
     },
     {
       "case": "0011",
@@ -418,9 +438,11 @@
       "remnant_mass": 0.970266329552,
       "spin": 0.6859858528020021,
       "mass_scale": 1.000005686838,
-      "peak_coordinate": 3934.6839090555504,
+      "peak_coordinate": 3932.40406217649,
       "sxs_version": "2026.0.8",
-      "qnm_version": "0.4.4"
+      "qnm_version": "0.4.4",
+      "peak_h22_dc_real": 0.004914790528669397,
+      "peak_h22_dc_imag": 0.005009873776147213
     },
     {
       "case": "0012",
@@ -452,9 +474,11 @@
       "remnant_mass": 0.972005514662,
       "spin": 0.6719898333080015,
       "mass_scale": 1.000005611303,
-      "peak_coordinate": 3972.6106517526887,
+      "peak_coordinate": 3976.69879631576,
       "sxs_version": "2026.0.8",
-      "qnm_version": "0.4.4"
+      "qnm_version": "0.4.4",
+      "peak_h22_dc_real": 0.004984659954363707,
+      "peak_h22_dc_imag": 0.004996201708567379
     }
   ]
 }

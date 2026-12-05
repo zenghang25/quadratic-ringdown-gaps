@@ -91,6 +91,12 @@ def build_figure3():
     iso_ym = 100.0 * iso_s["refit_share_of_lost"]["median"]
     iso_yq1 = 100.0 * iso_s["refit_share_of_lost"]["q1"]
     iso_yq3 = 100.0 * iso_s["refit_share_of_lost"]["q3"]
+    iso_above = iso_s["refit_share_above_half"]
+    iso_total = iso_s["cells"]
+    iso_above_pct = 100.0 * iso_above / iso_total
+    ref_3e6 = gm["mass_scaling"]["by_mask"]["190s"]["3000000"]
+    ref_xm = 100.0 * ref_3e6["retained_fraction"]["median"]
+    ref_ym = 100.0 * ref_3e6["refit_share_of_lost"]["median"]
 
     # Panel (c) & (d): mass scaling (inst-only + Galactic foreground)
     masses = [1, 2, 3, 5, 10]
@@ -173,9 +179,9 @@ def build_figure3():
 \addplot[prdorange, line width=1.4pt, forget plot] coordinates {{({iso_xm:.3f},{iso_yq1:.3f}) ({iso_xm:.3f},{iso_yq3:.3f})}};
 \addplot[only marks, mark=diamond*, mark size=2.9pt, draw=white, line width=0.55pt, fill=prdorange] coordinates {{({iso_xm:.3f},{iso_ym:.3f})}};
 \addlegendentry{{Isotropic median (IQR)}}
-\addplot[only marks, mark=square*, mark size=2.15pt, draw=prdblue, line width=0.75pt, fill=white] coordinates {{(43.569,68.649)}};
+\addplot[only marks, mark=square*, mark size=2.15pt, draw=prdblue, line width=0.75pt, fill=white] coordinates {{({ref_xm:.3f},{ref_ym:.3f})}};
 \addlegendentry{{Reference 120 median}}
-\node[anchor=north east, font=\fontsize{{7.4}}{{8.5}}\selectfont, text=prdorange!90!black] at (axis cs:96.5,97.5) {{487/600 (81.2\%) $>50\%$}};
+\node[anchor=north east, font=\fontsize{{7.4}}{{8.5}}\selectfont, text=prdorange!90!black] at (axis cs:96.5,97.5) {{{iso_above}/{iso_total} ({iso_above_pct:.1f}\%) $>50\%$}};
 
 % --- (c) Mass scaling: retention ---
 \nextgroupplot[

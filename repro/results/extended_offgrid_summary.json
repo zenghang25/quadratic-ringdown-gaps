@@ -10,14 +10,14 @@
   "maxima": "Pointwise limits are two-sided exact 95% intervals. For each bank separately, the maximum of the 180 one-sided upper limits with tail 0.05/180 gives a familywise 95% bound for these 180 finite null truths, conditional on the frozen cutoff.",
   "original_families": "The same worst count among the 32 original holdouts enters both corrections. K=109 covers all 77+32 original truths per bank. K=32 covers the holdouts alone. The 32-point mean power weights each held-out truth once. The separately observed calibration mixture samples one of 77 calibration truths per trial.",
   "direct_statistic_check_seed": 19420717,
-  "max_compressed_vs_direct_statistic_difference": 3.328040065753157e-10,
+  "max_compressed_vs_direct_statistic_difference": 3.652074198612354e-10,
   "banks": {
     "5x5": {
-      "frozen_envelope_threshold": 17.614011173265055,
+      "frozen_envelope_threshold": 15.466276668453583,
       "additional_180": {
-        "max_null_hits": 187,
+        "max_null_hits": 211,
         "n_trials_per_truth": 32768,
-        "max_null_rate": 0.005706787109375,
+        "max_null_rate": 0.006439208984375,
         "max_locations": [
           {
             "relative_remnant_mass": 0.965,
@@ -25,72 +25,72 @@
           }
         ],
         "pointwise_interval_for_maximizing_truth": [
-          0.004919996337176128,
-          0.006583037283381554
+          0.005601895290758189,
+          0.0073657262395909655
         ],
-        "simultaneous_one_sided_upper95_family180": 0.007288165130887894,
+        "simultaneous_one_sided_upper95_family180": 0.008108960608932701,
         "n_point_estimates_above_1pct": 0,
         "n_adjusted_upper_bounds_above_1pct": 0
       },
       "original_finite_validation": {
         "n_original_calibration_truths": 77,
         "n_original_holdout_truths": 32,
-        "original_holdout_max_null_hits": 77,
+        "original_holdout_max_null_hits": 91,
         "n_trials_per_truth": 32768,
-        "original_holdout_max_null_rate": 0.002349853515625,
-        "max_relative_remnant_mass": 0.985,
+        "original_holdout_max_null_rate": 0.002777099609375,
+        "max_relative_remnant_mass": 0.96,
         "max_spin_offset": 0.0225,
-        "holdout_max_upper95_using_all_109": 0.003374699169407555,
-        "holdout_max_upper95_using_only_32_holdouts": 0.0032544154341982577,
-        "equal_weight_mean_power_32_holdout_truths": 0.28717803955078125,
+        "holdout_max_upper95_using_all_109": 0.003878334173898998,
+        "holdout_max_upper95_using_only_32_holdouts": 0.0037498190726055728,
+        "equal_weight_mean_power_32_holdout_truths": 0.023090362548828125,
         "random_equal_weight_calibration_mixture": {
           "n_calibration_truths": 77,
           "n_trials": 32768,
-          "positive_hits": 9331,
-          "power": 0.284759521484375,
-          "pointwise_power_lo95": 0.279877120056384,
-          "pointwise_power_hi95": 0.28968010174603
+          "positive_hits": 780,
+          "power": 0.0238037109375,
+          "pointwise_power_lo95": 0.02218027380897113,
+          "pointwise_power_hi95": 0.025512293310065076
         }
       }
     },
     "9x9": {
-      "frozen_envelope_threshold": 11.630580737180894,
+      "frozen_envelope_threshold": 10.89248191673712,
       "additional_180": {
-        "max_null_hits": 168,
+        "max_null_hits": 192,
         "n_trials_per_truth": 32768,
-        "max_null_rate": 0.005126953125,
+        "max_null_rate": 0.005859375,
         "max_locations": [
           {
             "relative_remnant_mass": 0.965,
-            "spin_offset": 0.045
+            "spin_offset": 0.03
           }
         ],
         "pointwise_interval_for_maximizing_truth": [
-          0.004382549895171138,
-          0.0059610366758425706
+          0.005061798111899063,
+          0.006746356074173332
         ],
-        "simultaneous_one_sided_upper95_family180": 0.0066342041914626915,
+        "simultaneous_one_sided_upper95_family180": 0.007459618286098522,
         "n_point_estimates_above_1pct": 0,
         "n_adjusted_upper_bounds_above_1pct": 0
       },
       "original_finite_validation": {
         "n_original_calibration_truths": 77,
         "n_original_holdout_truths": 32,
-        "original_holdout_max_null_hits": 248,
+        "original_holdout_max_null_hits": 261,
         "n_trials_per_truth": 32768,
-        "original_holdout_max_null_rate": 0.007568359375,
+        "original_holdout_max_null_rate": 0.007965087890625,
         "max_relative_remnant_mass": 0.96,
         "max_spin_offset": 0.0375,
-        "holdout_max_upper95_using_all_109": 0.009289294502756486,
-        "holdout_max_upper95_using_only_32_holdouts": 0.00909388122260974,
-        "equal_weight_mean_power_32_holdout_truths": 0.5170602798461914,
+        "holdout_max_upper95_using_all_109": 0.009726566347077293,
+        "holdout_max_upper95_using_only_32_holdouts": 0.00952677279397237,
+        "equal_weight_mean_power_32_holdout_truths": 0.06798553466796875,
         "random_equal_weight_calibration_mixture": {
           "n_calibration_truths": 77,
           "n_trials": 32768,
-          "positive_hits": 17240,
-          "power": 0.526123046875,
-          "pointwise_power_lo95": 0.5206993799074469,
-          "pointwise_power_hi95": 0.5315420820330212
+          "positive_hits": 2212,
+          "power": 0.0675048828125,
+          "pointwise_power_lo95": 0.06481152230461527,
+          "pointwise_power_hi95": 0.07027520993333122
         }
       }
     }

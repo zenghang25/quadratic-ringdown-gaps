@@ -101,14 +101,19 @@ def build_extract(identifier, cache, output):
     time = np.arange(-4.0, 124.0001, 0.125)
     with h5py.File(strain) as hdf:
         group = hdf["Extrapolated_N2.dir"] if identifier == "0305" else hdf
-        # Ignore the start of a simulation when locating the merger peak.
+        # Exclude initial junk radiation (if present) and require at least 130 M of post-peak ringdown.
         h22 = group["Y_l2_m2.dat"][:]
-        late = h22[:, 0] > h22[-1, 0] - 600
+        t_raw = h22[:, 0]
         z = h22[:, 1] + 1j * h22[:, 2]
-        peak = np.flatnonzero(late)[int(np.argmax(abs(z[late])))]
-        peak_spline = CubicSpline(h22[:, 0], z)
-        t_peak = minimize_scalar(lambda t: -abs(peak_spline(t)), method="bounded",
-                                 bounds=(h22[peak - 1, 0], h22[peak + 1, 0])).x
+        dc22 = np.mean(z[t_raw > t_raw[-1] - 50.0])
+        min_start = t_raw[0] + (500.0 if identifier == "0305" else 50.0)
+        valid = (t_raw > min_start) & (t_raw < t_raw[-1] - 130.0)
+        peak = np.flatnonzero(valid)[int(np.argmax(np.abs(z[valid] - dc22)))]
+        peak_spline = CubicSpline(t_raw, z)
+        t_peak = float(minimize_scalar(lambda a: -abs(peak_spline(a) - dc22), method="bounded",
+                                       bounds=(t_raw[peak - 1], t_raw[peak + 1])).x)
+        if abs(peak_spline(t_peak) - dc22) < 0.30:
+            raise ValueError(f"Suspiciously small |h22| merger peak for SXS:BBH:{identifier}")
         times = t_peak + time * remnant / mass_scale
         series = {}
         for ell in (2, 4):

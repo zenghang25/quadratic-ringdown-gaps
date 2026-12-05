@@ -24,8 +24,8 @@
     9.913919742973366e-17,
     5.223370006083644e-16,
     7.982722767229856e-16,
-    4.973178710975742e-12,
-    1.1530409108958788e-11,
+    1.7780931948855669e-12,
+    2.6301216570285034e-12,
     1.101683671314243e-15,
     6.53843919693862e-16,
     9.055876645319503e-16,
@@ -38,14 +38,14 @@
     9.208616746006353e-16,
     1.2546529272764672e-15,
     5.377623534520982e-16,
-    2.4439735972745032e-15,
-    2.472881793972017e-15
+    2.457960805052533e-15,
+    2.1922542968135542e-15
   ],
   "max_offsets_and_modal_relative_error": 7.993605777301064e-15,
-  "log_mass_tangent_relative_error": 4.973178710975742e-12,
-  "spin_tangent_relative_error": 1.1530409108958788e-11,
-  "full_nr_relative_error": 2.4439735972745032e-15,
-  "angular_control_relative_error": 2.472881793972017e-15,
+  "log_mass_tangent_relative_error": 1.7780931948855669e-12,
+  "spin_tangent_relative_error": 2.6301216570285034e-12,
+  "full_nr_relative_error": 2.457960805052533e-15,
+  "angular_control_relative_error": 2.1922542968135542e-15,
   "largest_pre_fit_lookback_M": 5.638157879321654,
   "largest_analytic_mode_growth_over_this_lookback": 10.558583720109112
 }

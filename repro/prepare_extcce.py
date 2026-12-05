@@ -89,11 +89,18 @@ def extract(entry, cache, output):
     h = np.asarray(w.data)
     modes = [(l, m) for l in range(2, 5) for m in range(-l, l + 1)]
     h = h[:, [w.index(l, m) for l, m in modes]]
-    late = np.flatnonzero(t > t[-1] - 600)
-    pos = late[np.argmax(abs(h[late, modes.index((2, 2))]))]
+    i22 = modes.index((2, 2))
+    # Subtract the constant late-time asymptotic offset in h22 (BMS frame/memory offset)
+    # strictly when locating the merger peak, while preserving the unmodified CCE strain h.
+    tail = t > t[-1] - 50.0
+    dc22 = np.mean(h[tail, i22])
+    valid = np.flatnonzero((t > t[0] + 200.0) & (t < t[-1] - 150.0))
+    pos = valid[np.argmax(np.abs(h[valid, i22] - dc22))]
     spline = CubicSpline(t, h, axis=0)
-    peak = minimize_scalar(lambda a: -abs(spline(a)[modes.index((2, 2))]),
-                           bounds=(t[pos-1], t[pos+1]), method="bounded").x
+    peak = float(minimize_scalar(lambda a: -abs(spline(a)[i22] - dc22),
+                                 bounds=(t[pos - 1], t[pos + 1]), method="bounded").x)
+    if abs(spline(peak)[i22] - dc22) < 0.20:
+        raise ValueError(f"Suspiciously small DC-subtracted |h22| peak for {entry['case']}")
     u = np.arange(-5.0, 124.0001, 0.125)
     coord = peak + u * mf / mass_scale
     if coord.min() < t.min() or coord.max() > t.max():
@@ -107,27 +114,47 @@ def extract(entry, cache, output):
     np.savez_compressed(output / name, t=u, h=spline(coord), modes=np.array(modes),
                         omega=freqs, domega=slopes, spin=chi, remnant=mf)
     entry.update({"extract": name, "remnant_mass": mf, "spin": chi, "mass_scale": mass_scale,
-                  "peak_coordinate": peak, "sxs_version": sxs.__version__, "qnm_version": qnm.__version__})
-    print(f"Extracted {name}: {chi:.5f}", flush=True)
+                  "peak_coordinate": peak,
+                  "peak_h22_dc_real": float(dc22.real), "peak_h22_dc_imag": float(dc22.imag),
+                  "sxs_version": sxs.__version__, "qnm_version": qnm.__version__})
+    print(f"Extracted {name}: chi={chi:.5f} peak={peak:.3f} |dc22|={abs(dc22):.4e}", flush=True)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cache", type=Path, default=Path(tempfile.gettempdir()) / "extcce-ringdown-waveforms")
     parser.add_argument("--download-only", action="store_true")
+    parser.add_argument("--offline", action="store_true",
+                        help="Verify and rebuild from existing sources.json and local --cache without network access.")
     args = parser.parse_args()
     args.cache.mkdir(parents=True, exist_ok=True)
     out = HERE / "data" / "extcce"
     out.mkdir(parents=True, exist_ok=True)
     manifest_file = out / "sources.json"
     cached = out / "pinned.json"
-    records = RECORDS if not cached.exists() else json.loads(cached.read_text())
-    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-        futures = [pool.submit(download, case, args.cache, record) for case, record in records.items()]
-        entries = [entry for future in futures for entry in future.result()]
-    (args.cache / "downloads.json").write_text(json.dumps(entries, indent=2), encoding="utf-8")
+    if args.offline and manifest_file.is_file():
+        entries = json.loads(manifest_file.read_text(encoding="utf-8"))["records"]
+        for entry in entries:
+            folder = args.cache / (entry["case"] + "_" + entry["resolution"])
+            for name, info in entry["files"].items():
+                path = folder / name
+                if not path.is_file() or hashlib.md5(path.read_bytes()).hexdigest() != info["md5"]:
+                    raise ValueError(f"Missing or checksum-mismatched cached file: {path}")
+    else:
+        records = RECORDS if not cached.exists() else json.loads(cached.read_text())
+        with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+            futures = [pool.submit(download, case, args.cache, record) for case, record in records.items()]
+            entries = [entry for future in futures for entry in future.result()]
+        (args.cache / "downloads.json").write_text(json.dumps(entries, indent=2), encoding="utf-8")
     if not args.download_only:
         for entry in entries:
             extract(entry, args.cache, out)
-        cached.write_text(json.dumps({e["case"]: e["record"] for e in entries}, indent=2), encoding="utf-8")
-        manifest_file.write_text(json.dumps({"modes_omega": MODELS, "derivation": "CoM-corrected full CCE strain, inertial frame, l=2..4, peak centered and resampled in remnant-mass time units.", "records": entries}, indent=2), encoding="utf-8")
+        if not args.offline:
+            cached.write_text(json.dumps({e["case"]: e["record"] for e in entries}, indent=2), encoding="utf-8")
+        manifest_file.write_text(json.dumps({
+            "modes_omega": MODELS,
+            "derivation": ("CoM-corrected full CCE strain, inertial frame, l=2..4, centered on the peak of "
+                           "|h22 - h22_late| (subtracting the final 50 M mean solely for peak location) and "
+                           "resampled in remnant-mass time units."),
+            "records": entries,
+        }, indent=2) + "\n", encoding="utf-8")

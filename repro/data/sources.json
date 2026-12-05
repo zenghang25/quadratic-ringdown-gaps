@@ -10,7 +10,7 @@
       "mass_unit_factor": 1.000016001308,
       "remnant_mass": 0.952032939704,
       "remnant_spin": 0.6920851868180025,
-      "native_t_peak_h22": 3692.720792841391,
+      "native_t_peak_h22": 3692.714916736174,
       "source": "https://zenodo.org/records/1215528",
       "authors": "SXS Collaboration (Kidder et al.)",
       "files": [
@@ -33,7 +33,7 @@
       "mass_unit_factor": 0.9999896247960001,
       "remnant_mass": 0.945502783778,
       "remnant_spin": 0.746403828362,
-      "native_t_peak_h22": 31.800004366379948,
+      "native_t_peak_h22": 0.048496449981175915,
       "source": "https://zenodo.org/records/15086488",
       "authors": "M. Giesler et al.",
       "files": [
@@ -56,7 +56,7 @@
       "mass_unit_factor": 1.000108605733,
       "remnant_mass": 0.906132389374,
       "remnant_spin": 0.9190945008990001,
-      "native_t_peak_h22": 0.6344302742631451,
+      "native_t_peak_h22": 0.6343346426589223,
       "source": "https://zenodo.org/records/15086488",
       "authors": "M. Giesler et al.",
       "files": [

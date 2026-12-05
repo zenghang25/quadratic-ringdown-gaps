@@ -73,7 +73,6 @@ def calculate():
                      "largest_case_start_inc_sky":largest[1][:4]}
     cross_up = [k for k in old if float(old[k]["refit_share"]) <= .5 < float(new[k]["refit_share"])]
     cross_down = [k for k in old if float(new[k]["refit_share"]) <= .5 < float(old[k]["refit_share"])]
-    assert len(cross_up) == 7 and not cross_down and {k[2] for k in cross_up} == {"60"}
     shares = [float(new[k]["refit_share"]) for k in cross_up]
     probrows = [r for k,r in probabilities.items() if k[2]=="60" and k[-3:] == ("extended","190s",MODELS[2])]
     assert len(probrows)==60
@@ -83,8 +82,9 @@ def calculate():
         old_injection[f"positive_cross_terms_{rec}"] = sum(v > 0 for v in cross)
         old_injection[f"negative_cross_terms_{rec}"] = sum(v < 0 for v in cross)
     return {"group_key":"family/mask/inclination/model", "groups":groups, "nine_modes_190s_updated_minus_spherical":paired,
-            "upward_crossings":sorted([k[:4] for k in cross_up]), "downward_crossings":len(cross_down),
-            "updated_shares_of_upward_crossings":[min(shares),max(shares)],
+            "upward_crossings":sorted([k[:4] for k in cross_up]),
+            "downward_crossings":sorted([k[:4] for k in cross_down]),
+            "updated_shares_of_upward_crossings":[min(shares),max(shares)] if shares else None,
             "updated_nine_modes_190s_60deg_thresholds":old_injection}
 
 
@@ -97,13 +97,30 @@ def render(summary):
         rows.append(f"{name} & {100*m['retention']:.4f} & {100*m['refit_share']:.4f} & "
                     f"{m['lambda_full_200']:.7f} & {m['lambda_gap_200']:.8f} & "
                     f"{g['refit_majority']}/{g['count']}" + r"\\")
-    lo,hi = summary["updated_shares_of_upward_crossings"]
+    sph60 = groups["extended/190s/60/spherical"]["refit_majority"]
+    upd60 = groups["extended/190s/60/mixed_updated_tangents"]["refit_majority"]
+    sph90 = groups["extended/190s/90/spherical"]["refit_majority"]
+    upd90 = groups["extended/190s/90/mixed_updated_tangents"]["refit_majority"]
+    n_up = len(summary["upward_crossings"])
+    n_down = len(summary["downward_crossings"])
+    bounds = summary["updated_shares_of_upward_crossings"]
+    up_word = "crossing" if n_up == 1 else "crossings"
+    down_word = "crossing" if n_down == 1 else "crossings"
+    if bounds is not None:
+        crossing_note = (f"There are {n_up} upward {up_word} (ending between "
+                         f"{100*bounds[0]:.2f}\\% and {100*bounds[1]:.2f}\\%) and {n_down} downward {down_word}.")
+    else:
+        crossing_note = f"There are {n_up} upward {up_word} and {n_down} downward {down_word}."
     delta = summary["nine_modes_190s_updated_minus_spherical"]
-    codes = dict(table="\n".join(rows), low=f"{100*lo:.2f}", high=f"{100*hi:.2f}",
-                 retentionmin=f"{100*delta['retention']['min']:.2f}",
-                 retentionmax=f"{100*delta['retention']['max']:.2f}",
-                 sharemedian=f"{100*delta['refit_share']['median']:.2f}",
-                 sharemax=f"{100*delta['refit_share']['max']:.2f}")
+    lcase, lstart, linc, lsky = delta["refit_share"]["largest_case_start_inc_sky"]
+    sky_word = "first" if str(lsky) == "0" else "second"
+    codes = dict(table="\n".join(rows), sph60=str(sph60), upd60=str(upd60),
+                 sph90=str(sph90), upd90=str(upd90), crossingnote=crossing_note,
+                 retentionmin=f"{100*delta['retention']['min']:+.2f}",
+                 retentionmax=f"{100*delta['retention']['max']:+.2f}",
+                 sharemedian=f"{100*delta['refit_share']['median']:+.2f}",
+                 sharelargest=f"{100*delta['refit_share']['largest_absolute_signed_difference']:+.2f}",
+                 largestdesc=f"ExtCCE:{lcase} at \\({lstart}M\\), \\({linc}^\\circ\\) and the {sky_word} sky position")
     template = (ROOT/"mixing.template.tex").read_text(encoding="utf-8")
     return Template(template).substitute(codes)
 

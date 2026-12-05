@@ -8,7 +8,7 @@
     "440",
     "441"
   ],
-  "extraction": "Same inertial-frame conversion, |h22| peak and resampling as prepare_extcce.py.",
+  "extraction": "Same inertial-frame conversion, DC-subtracted |h22| peak, and resampling as prepare_extcce.py.",
   "qnm": "0.4.4",
   "sxs": "2026.0.8",
   "records": [
@@ -32,7 +32,7 @@
           -0.08628825635061904
         ]
       },
-      "peak_coordinate": 5976.3386716138675,
+      "peak_coordinate": 5981.145413421804,
       "record": 10783245,
       "doi": "10.5281/zenodo.10783245",
       "license": "cc-zero",
@@ -74,7 +74,7 @@
           -0.08628848158858668
         ]
       },
-      "peak_coordinate": 5976.159123790154,
+      "peak_coordinate": 5980.922524572077,
       "record": 10783245,
       "doi": "10.5281/zenodo.10783245",
       "license": "cc-zero",
@@ -116,7 +116,7 @@
           -0.08340876979126555
         ]
       },
-      "peak_coordinate": 4965.434805768461,
+      "peak_coordinate": 4964.240642891898,
       "record": 10783515,
       "doi": "10.5281/zenodo.10783515",
       "license": "cc-zero",
@@ -158,7 +158,7 @@
           -0.0834090242869962
         ]
       },
-      "peak_coordinate": 4965.256419629385,
+      "peak_coordinate": 4963.964804189869,
       "record": 10783515,
       "doi": "10.5281/zenodo.10783515",
       "license": "cc-zero",
@@ -200,7 +200,7 @@
           -0.07957462284191402
         ]
       },
-      "peak_coordinate": 4819.568488275177,
+      "peak_coordinate": 4824.719169647655,
       "record": 10783526,
       "doi": "10.5281/zenodo.10783526",
       "license": "cc-zero",
@@ -242,7 +242,7 @@
           -0.07957496950793076
         ]
       },
-      "peak_coordinate": 4819.414209369509,
+      "peak_coordinate": 4824.576301900271,
       "record": 10783526,
       "doi": "10.5281/zenodo.10783526",
       "license": "cc-zero",
@@ -284,7 +284,7 @@
           -0.07433714636969621
         ]
       },
-      "peak_coordinate": 4612.156896436869,
+      "peak_coordinate": 4607.696744181531,
       "record": 10783534,
       "doi": "10.5281/zenodo.10783534",
       "license": "cc-zero",
@@ -326,7 +326,7 @@
           -0.07433757956099843
         ]
       },
-      "peak_coordinate": 4611.917721333079,
+      "peak_coordinate": 4607.60669248259,
       "record": 10783534,
       "doi": "10.5281/zenodo.10783534",
       "license": "cc-zero",
@@ -368,7 +368,7 @@
           -0.08629407505735424
         ]
       },
-      "peak_coordinate": 5155.526789914878,
+      "peak_coordinate": 5152.311684763605,
       "record": 10783547,
       "doi": "10.5281/zenodo.10783547",
       "license": "cc-zero",
@@ -410,7 +410,7 @@
           -0.0862943038900019
         ]
       },
-      "peak_coordinate": 5155.328757354708,
+      "peak_coordinate": 5152.08283089186,
       "record": 10783547,
       "doi": "10.5281/zenodo.10783547",
       "license": "cc-zero",
@@ -452,7 +452,7 @@
           -0.0863115119527012
         ]
       },
-      "peak_coordinate": 5153.312649782785,
+      "peak_coordinate": 5150.094518416228,
       "record": 10783566,
       "doi": "10.5281/zenodo.10783566",
       "license": "cc-zero",
@@ -494,7 +494,7 @@
           -0.08631170880746296
         ]
       },
-      "peak_coordinate": 5153.145991389992,
+      "peak_coordinate": 5149.822620726453,
       "record": 10783566,
       "doi": "10.5281/zenodo.10783566",
       "license": "cc-zero",
@@ -536,7 +536,7 @@
           -0.08634082348920494
         ]
       },
-      "peak_coordinate": 5112.016541879751,
+      "peak_coordinate": 5116.3187901803385,
       "record": 10783575,
       "doi": "10.5281/zenodo.10783575",
       "license": "cc-zero",
@@ -578,7 +578,7 @@
           -0.08634104100680054
         ]
       },
-      "peak_coordinate": 5111.760567921505,
+      "peak_coordinate": 5116.136384488864,
       "record": 10783575,
       "doi": "10.5281/zenodo.10783575",
       "license": "cc-zero",
@@ -620,7 +620,7 @@
           -0.09186486873581326
         ]
       },
-      "peak_coordinate": 4836.489774469979,
+      "peak_coordinate": 4835.681106662913,
       "record": 10783609,
       "doi": "10.5281/zenodo.10783609",
       "license": "cc-zero",
@@ -662,7 +662,7 @@
           -0.09186455952369114
         ]
       },
-      "peak_coordinate": 4836.645013872972,
+      "peak_coordinate": 4835.813237837542,
       "record": 10783609,
       "doi": "10.5281/zenodo.10783609",
       "license": "cc-zero",
@@ -704,7 +704,7 @@
           -0.08630690102773743
         ]
       },
-      "peak_coordinate": 3934.6839090555504,
+      "peak_coordinate": 3932.40406217649,
       "record": 10783616,
       "doi": "10.5281/zenodo.10783616",
       "license": "cc-zero",
@@ -746,7 +746,7 @@
           -0.08630588170102733
         ]
       },
-      "peak_coordinate": 3909.9860722995945,
+      "peak_coordinate": 3907.684187209001,
       "record": 10783616,
       "doi": "10.5281/zenodo.10783616",
       "license": "cc-zero",
@@ -788,7 +788,7 @@
           -0.08685907020089585
         ]
       },
-      "peak_coordinate": 3972.6106517526887,
+      "peak_coordinate": 3976.69879631576,
       "record": 10783631,
       "doi": "10.5281/zenodo.10783631",
       "license": "cc-zero",
@@ -830,7 +830,7 @@
           -0.08685817283876077
         ]
       },
-      "peak_coordinate": 3972.6414719726317,
+      "peak_coordinate": 3976.7309278911443,
       "record": 10783631,
       "doi": "10.5281/zenodo.10783631",
       "license": "cc-zero",

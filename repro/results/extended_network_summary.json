@@ -8,85 +8,85 @@
     "tau": {
       "cells": 120,
       "retained_fraction": {
-        "min": 0.41777484786663477,
-        "q1": 0.6886292639457922,
-        "median": 0.7786485887760968,
-        "q3": 0.8546313700357063,
-        "max": 0.9585430418155698
+        "min": 0.3617275001032557,
+        "q1": 0.6629633875922193,
+        "median": 0.7833304027355431,
+        "q3": 0.8495790492261031,
+        "max": 0.9454904671284332
       },
       "direct_share_of_lost": {
-        "min": 0.10984503087183706,
-        "q1": 0.2185021661129236,
-        "median": 0.25000132940570446,
-        "q3": 0.319102916859053,
-        "max": 0.6942906205933255
+        "min": 0.0715711879013041,
+        "q1": 0.2060748060782076,
+        "median": 0.25326637750536646,
+        "q3": 0.34225294310642923,
+        "max": 0.6845446984387201
       },
       "refit_share_of_lost": {
-        "min": 0.30570937940667453,
-        "q1": 0.6808970831409469,
-        "median": 0.7499986705942956,
-        "q3": 0.7814978338870764,
-        "max": 0.8901549691281629
+        "min": 0.31545530156127993,
+        "q1": 0.6577470568935708,
+        "median": 0.7467336224946335,
+        "q3": 0.7939251939217924,
+        "max": 0.9284288120986959
       },
       "positive_direct": 120,
       "positive_refit": 120,
-      "refit_share_above_half": 98,
-      "max_abs_difference_over_lambda_full": 1.7678825454573571e-12,
-      "max_matrix_identity_error_relative_to_J_full": 4.87515200734395e-12,
-      "max_abs_retained_difference_vs_original_csv": 2.4646951146678475e-14,
+      "refit_share_above_half": 101,
+      "max_abs_difference_over_lambda_full": 2.6151723243453384e-12,
+      "max_matrix_identity_error_relative_to_J_full": 3.8507100619196115e-12,
+      "max_abs_retained_difference_vs_original_csv": 2.2315482794965646e-14,
       "omit_one_source_refit_share_median_range": [
-        0.7404275683214082,
-        0.7613092165678954
+        0.7349537737214688,
+        0.7534928512782415
       ],
       "omit_one_source_refit_share_above_half_range": [
-        86,
-        94
+        89,
+        96
       ],
       "omit_one_source_retention_median_range": [
-        0.7657682644616042,
-        0.7930231088110348
+        0.7742193403138062,
+        0.8013938583311768
       ]
     },
     "190s": {
       "cells": 120,
       "retained_fraction": {
-        "min": 0.1360440401033933,
-        "q1": 0.3283892046738751,
-        "median": 0.43569251325778924,
-        "q3": 0.47376213678707624,
-        "max": 0.7814064561520483
+        "min": 0.08118875336694645,
+        "q1": 0.32973800761982064,
+        "median": 0.42261118862698455,
+        "q3": 0.4818220270856979,
+        "max": 0.7629504279180959
       },
       "direct_share_of_lost": {
-        "min": 0.09542001909994553,
-        "q1": 0.16572823559519326,
-        "median": 0.3135102677161361,
-        "q3": 0.5042745128917593,
-        "max": 0.7905503856565125
+        "min": 0.0931333492383577,
+        "q1": 0.16084134993954502,
+        "median": 0.2829568993805705,
+        "q3": 0.507045659430473,
+        "max": 0.7615522414266475
       },
       "refit_share_of_lost": {
-        "min": 0.20944961434348758,
-        "q1": 0.49572548710824066,
-        "median": 0.6864897322838639,
-        "q3": 0.8342717644048068,
-        "max": 0.9045799809000544
+        "min": 0.23844775857335254,
+        "q1": 0.492954340569527,
+        "median": 0.7170431006194296,
+        "q3": 0.839158650060455,
+        "max": 0.9068666507616423
       },
       "positive_direct": 120,
       "positive_refit": 120,
-      "refit_share_above_half": 89,
-      "max_abs_difference_over_lambda_full": 1.2943306241539376e-12,
-      "max_matrix_identity_error_relative_to_J_full": 1.0967747741973696e-12,
-      "max_abs_retained_difference_vs_original_csv": 1.7985612998927536e-14,
+      "refit_share_above_half": 88,
+      "max_abs_difference_over_lambda_full": 1.2265051800318712e-12,
+      "max_matrix_identity_error_relative_to_J_full": 9.170542817265011e-13,
+      "max_abs_retained_difference_vs_original_csv": 1.942890293094024e-14,
       "omit_one_source_refit_share_median_range": [
-        0.6681510466393896,
-        0.7137688518123243
+        0.7059583405780006,
+        0.7185345414940332
       ],
       "omit_one_source_refit_share_above_half_range": [
-        77,
-        83
+        76,
+        82
       ],
       "omit_one_source_retention_median_range": [
-        0.4183121211631027,
-        0.4378671907102595
+        0.4181949480024624,
+        0.42960623542657106
       ]
     }
   }
