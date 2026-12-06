@@ -10,7 +10,7 @@ The geometry, mass-scaling, and stress-test diagnostics extend the two-channel L
 
 ## Reproduce the results
 
-From the repository root, run the following command to reconstruct all reference and archived audit tables with the Python standard library. To verify the manuscript's tables directly against the numerical records, add `--tex path/to/main.tex`. The guide also lists the commands for the diagnostic suites and figures. [Reproduction guide](REPRODUCE.md)
+From the repository root, run the following command to reconstruct all reference and archived audit tables with the Python standard library. To verify Tables I, II(a), II(b), and V in `main.tex` directly against `repro/results/`, add `--tex path/to/main.tex` (Tables III and IV are generated directly by `diagnostics/stress_tests/render_stress_tables.py`). The guide also lists the commands for the diagnostic suites and figures. [Reproduction guide](REPRODUCE.md)
 
 ```bash
 python check_tables.py

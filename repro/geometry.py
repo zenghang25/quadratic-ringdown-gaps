@@ -23,9 +23,12 @@ def fit_design(x, y):
 
 
 def basis_and_info(x, q):
+    q_scale = np.linalg.norm(q, axis=0)
+    if np.any(q_scale == 0):
+        raise ArithmeticError("Zero target quadrature")
     residual, _, _ = fit_design(x, q)
     u, sv, _ = np.linalg.svd(residual, full_matrices=False)
-    if sv[-1] < sv[0] * 1e-10:
+    if sv[0] <= np.max(q_scale) * 1e-12 or sv[-1] <= sv[0] * 1e-10:
         raise ArithmeticError("Target quadratures have lost rank")
     return u, residual.T @ residual
 
